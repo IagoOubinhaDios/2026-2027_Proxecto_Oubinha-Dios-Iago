@@ -14,6 +14,7 @@
     - [Manual do Proxecto](#manual-do-proxecto)
   - [Defensa do Proxecto (criterios mínimos)](#defensa-do-proxecto-criterios-mínimos)
   - [Calendario de Entregas](#calendario-de-entregas)
+    - [Calendario xaneiro-marzo 2024](#calendario-xaneiro-marzo-2024)
   - [Como empezar o proxecto](#como-empezar-o-proxecto)
 
 ## Resumo
@@ -100,9 +101,9 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 ## Dinámica de Traballo
 
 > Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).
-O software que funcione será a nosa medida de progreso.
-Perseguiremos a excelencia técnica e o principio do bo deseño.
-En cada iteración do desenvolvemento farase unha "Review" ou demostración do software funcionando coa persoa titora.
+> O software que funcione será a nosa medida de progreso.
+> Perseguiremos a excelencia técnica e o principio do bo deseño.
+> En cada iteración do desenvolvemento farase unha "Review" ou demostración do software funcionando coa persoa titora.
 
 Non será necesario a esquematización formal do deseño (mediante UML ou outros diagramas). Valorarase especialmente a calidade da documentación integrada no código. Non se elimina a necesidade de documentar, pero si se valorara que a documentación técnica sexa moito más concisa pero precisa. Podes documentar o exercicio do teu deseño empregando fotografías, como esquemas que fagas nun encerado ou folio por exemplo.
 Será especialmente valorado o acertado emprego de patróns de deseño.
@@ -151,7 +152,18 @@ As puntuacións asignadas a cada un dos apartados do proxecto poderán modificar
 - Fase 5: [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md): semana 8.
 - Entrega da documentación e do software desenvolvido.
 - Defensa do proxecto.
-  
+
+### Calendario xaneiro-marzo 2024
+
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada.
+
+| Fase 1     | Fase 2     | Fase 3     | Fase 4  | Fase 5   | Entrega  | Defensa        |
+| ---------- | ---------- | ---------- | ------- | -------- | -------- | -------------- |
+| 22 xaneiro | 29 xaneiro | 5 febreiro | 4 marzo | 11 marzo | 18 marzo | Por determinar |
+|            |            |            |         |          |          |                |
+
+**A Data de defensa ainda non foi fixada**
+
 ## Como empezar o proxecto
 
 1. Lee este documento detidamente e consulta os ficheiros anexos.
