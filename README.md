@@ -55,7 +55,7 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
   - Uso de librerías JavaScript: Axios, D3.js, jQuery, MathJS, AOS..
   - Validación de formularios.
 - **Backend**
-  - Linguaxes (escoller): PHP, NodeJS, Ruby , etc.
+  - Linguaxes (escoller): PHP, NodeJS, Ruby , java, python, etc.
   - Uso da programación orientada a obxectos. Utilización de bases de datos SQL e/ou NonSQL: MySQL , MariaDB, PostgreSQL, MongoDB, Redis , etc.
   - Seguridade: validación de datos, control de inxección SQL e/ou NonSQL, Cross Site Scripting (XSS).
 
