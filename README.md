@@ -161,8 +161,6 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 | ---------- | ---------- | ---------- | ------- | -------- | -------- | -------- |
 | 22 xaneiro | 29 xaneiro | 5 febreiro | 4 marzo | 11 marzo | 17 marzo | 19 marzo |
 
-**A Data de defensa ainda non foi fixada**
-
 ## Como empezar o proxecto
 
 1. Lee este documento detidamente e consulta os ficheiros anexos.
