@@ -170,7 +170,7 @@ A defensa terá unha duracción máxima de 15 minutos, trala que o profesorado p
 
 Para a defensa do proyecto, previamente o alumnado porá a disposición do profesorado o contido do mesmo por medio da plataforma github. Para que todo o profesorado poida acceder o proxecto este estará nun repositorio público. O alumno enviará o titor/a o enlace do repositorio de github para que este o poña en coñecemento de todos os profesores do ciclo. O alumno deberá indicar na fase de [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md) os pasos para poder ver en funcionamento o proxecto.
 
-A data de entrega do proxecto está no apartado anterior.
+A data de entrega do proxecto está no apartado anterior. **A non entrega do proxecto nesta data significará que o alumno non entrega o proxecto, e polo tanto non asistirá a defensa do mesmo.**
 
 **Data:** 19 de marzo.
 
