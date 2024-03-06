@@ -172,11 +172,11 @@ Para a defensa do proyecto, previamente o alumnado porá a disposición do profe
 
 A data de entrega do proxecto está no apartado anterior.
 
-**Horas de defensa do proxecto**
-
 **Data:** 19 de marzo.
 
 **Lugar:** Aula 2ºDAW. Aula Info 12 - IS204.
+
+**Horas de defensa do proxecto**
 
 | Pablo | Victor |
 | ----- | ------ |
