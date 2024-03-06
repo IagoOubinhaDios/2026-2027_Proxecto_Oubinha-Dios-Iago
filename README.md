@@ -15,7 +15,7 @@
   - [Defensa do Proxecto (criterios mínimos)](#defensa-do-proxecto-criterios-mínimos)
   - [Calendario de Entregas](#calendario-de-entregas)
     - [Calendario xaneiro-marzo 2024](#calendario-xaneiro-marzo-2024)
-  - [Normas de presentación do proyecto](#normas-de-presentación-do-proyecto)
+  - [Normas de presentación do proxecto](#normas-de-presentación-do-proxecto)
   - [Como empezar o proxecto](#como-empezar-o-proxecto)
 
 ## Resumo
@@ -162,17 +162,17 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
 | 22 xaneiro | 29 xaneiro | 5 febreiro | 12 febrero | 11 marzo | 15 marzo | 19 marzo |
 
-## Normas de presentación do proyecto
+## Normas de presentación do proxecto
 
-A presentación do proyecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
+A presentación do proxecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
 
-A defensa terá unha duracción máxima de 15 minutos, trala que o profesorado poderá realizar preguntas.
+A defensa terá unha duración máxima de 15 minutos, trala que o profesorado poderá realizar preguntas.
 
 Para a defensa do proyecto, previamente o alumnado porá a disposición do profesorado o contido do mesmo por medio da plataforma github. Para que todo o profesorado poida acceder o proxecto este estará nun repositorio público. O alumno enviará o titor/a o enlace do repositorio de github para que este o poña en coñecemento de todos os profesores do ciclo. O alumno deberá indicar na fase de [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md) os pasos para poder ver en funcionamento o proxecto.
 
 A data de entrega do proxecto está no apartado anterior. **A non entrega do proxecto nesta data significará que o alumno non entrega o proxecto, e polo tanto non asistirá a defensa do mesmo. O código entregado deberá ser operativo.**
 
-**Data:** 19 de marzo.
+**Data de defensa do proxecto:** 19 de marzo.
 
 **Lugar:** Aula 2ºDAW. Aula Info 12 - IS204.
 
