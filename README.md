@@ -15,6 +15,7 @@
   - [Defensa do Proxecto (criterios mínimos)](#defensa-do-proxecto-criterios-mínimos)
   - [Calendario de Entregas](#calendario-de-entregas)
     - [Calendario xaneiro-marzo 2024](#calendario-xaneiro-marzo-2024)
+  - [Normas de presentación do proyecto](#normas-de-presentación-do-proyecto)
   - [Como empezar o proxecto](#como-empezar-o-proxecto)
 
 ## Resumo
@@ -160,6 +161,25 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
 | 22 xaneiro | 29 xaneiro | 5 febreiro | 12 febrero | 11 marzo | 15 marzo | 19 marzo |
+
+## Normas de presentación do proyecto
+
+A presentación do proyecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
+
+A defensa terá unha duracción máxima de 15 minutos, trala que o profesorado poderá realizar preguntas.
+
+Para a defensa do proyecto, previamente o alumnado porá a disposición do profesorado o contido do mesmo por medio da plataforma github. Para que todo o profesorado poida acceder o proxecto este estará nun repositorio público. O alumno enviará o titor/a o enlace do repositorio de github para que este o poña en coñecemento de todos os profesores do ciclo. O alumno deberá indicar na fase de [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md) os pasos para poder ver en funcionamento o proxecto.
+
+A data de entrega do proxecto está no apartado anterior.
+
+**Horas de defensa do proxecto**
+
+Data: 19 de marzo.
+Lugar: Aula 2ºDAW. Aula Info 12 - IS204.
+
+| Pablo | Victor |
+| ----- | ------ |
+| 17:15 | 17:45  |
 
 ## Como empezar o proxecto
 
