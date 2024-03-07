@@ -127,8 +127,8 @@ O manual do proxecto realizarase empregando os ficheiros markdown que atoparás 
 
 ## Defensa do Proxecto (criterios mínimos)
 
-A defensa oral do proxecto levarase a cabo ante o equipo docente. A defensa incluirá unha explicación do proxecto, por medio dunha breve presentación de duración entre 10 e 15 minutos, e a resposta ás preguntas realizadas polo tribunal, debendo demostrar a autoría e coñecemento do mesmo. Recoméndase revisar o documento Muerte_por_powerpoint de cara a elaboración da presentación.
-A presentación do proyecto deberá incluir unha demostración do funcionamento da aplicación (ententendo como tal aplicación Web) realizada.
+A defensa oral do proxecto levarase a cabo ante o equipo docente. A defensa incluirá unha explicación do proxecto, por medio dunha breve presentación de duración entre 10 e 15 minutos, e a resposta ás preguntas realizadas polo tribunal, debendo demostrar a autoría e coñecemento do mesmo. Recoméndase revisar o documento Muerte_por_powerpoint para a elaboración dunha presentación, en caso de optar por empregar unha presentación en lugar de usar documentos de markdown.
+A defenssa do proyecto deberá incluir unha demostración do funcionamento da aplicación (ententendo como tal aplicación Web) realizada.
 
 Aspectos a ter en conta:
 
