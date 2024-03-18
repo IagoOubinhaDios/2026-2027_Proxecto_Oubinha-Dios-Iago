@@ -162,6 +162,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
 | 8 abril    | 15 abril   | 22 abril   | 20 maio    | 27 maio  |    -     |    -     |
 
+
 ### 9.2- Normas de presentación do proxecto
 
 A presentación do proxecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
