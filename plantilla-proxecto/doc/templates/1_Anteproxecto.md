@@ -1,16 +1,19 @@
 # Anteproxecto fin de ciclo
+
 - [Anteproxecto fin de ciclo](#anteproxecto-fin-de-ciclo)
   - [1- Descrición do proxecto](#1--descrición-do-proxecto)
   - [2- Xustificación do proxecto](#2--xustificación-do-proxecto)
+  - [3- Axudas e financiación](#3--axudas-e-financiación)
+  - [4- Prevención de riesgos laborales](#4--prevención-de-riesgos-laborales)
   - [3- Modelo de negocio](#3--modelo-de-negocio)
     - [3.1- Viabilidade](#31--viabilidade)
       - [3.1.1- Viabilidade técnica](#311--viabilidade-técnica)
       - [3.1.2- Viabilidade económica](#312--viabilidade-económica)
     - [3.2- Competencia](#32--competencia)
     - [3.3- Promoción](#33--promoción)
-    - [3.4- Modelo de negocio](#34--modelo-de-negocio)
   - [4- Requirimentos](#4--requirimentos)
   - [5- Planificación](#5--planificación)
+
 
 > *EXPLICACIÓN*: Este documento será a páxina de explicación de en que consiste o teu proxecto. Coida a súa redacción con todo ou teu mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN" cando creas finalizada a súa redacción.
 > Podes acompañar á redacción deste ficheiro con imaxes, pero non abuses deles.
@@ -33,14 +36,32 @@
 
 > *EXPLICACIÓN*: Neste apartado incluirase a información necesaria para xustificar a realización do proxecto. Debe indicarse como xurdiu a idea do proxecto, que obxectivo se persegue coa súa posta en marcha e/ou que problema vai resolver.
 
+## 3- Axudas e financiación
+
+> *EXPLICACIÓN*: Neste apartado elaborarase un orzamento, indicando os recursos materiais e persoais necesarios, e as necesidades de financiamento para a súa posta en marcha.
+
+## 4- Prevención de riesgos laborales
+
+> *EXPLICACIÓN*: Neste apartado indicaranse as necesidades de permisos e autorizacións para levar a cabo as actividades, se son precisas, identificaranse os riscos inherentes á execución, e definirase o plan de prevención de riscos, así como os medios e os equipamentos necesarios.
+
 ## 3- Modelo de negocio
 
 > *EXPLICACIÓN*: Elección do modelo de negocio explicando a súa xustificación.
 >
+> **Xustifica a elección.**
 > 1. Xustificación das necesidades detectadas que cubre o sistema a desenvolver.
 > 2. Posibilidades de comercialización do sistema (viabilidade, competidores, ...).
 > 3. Ideas para a súa comercialización.
 
+> Ejemplos de modelo de negocio: 
+>   + Modelo de pago.
+>   + Freemium: é de balde pero as funcionalidades extras son de pago.
+>   + In house: desenvolvementos a medida para contornos empresariais.
+>   + De subscrición.
+>   + Por publicidade.
+>   + Outros.
+
+ 
 ### 3.1- Viabilidade
 
 #### 3.1.1- Viabilidade técnica
@@ -75,19 +96,6 @@ Recurso: [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE]
 >   + Outros.
 > - Xustifica a elección.
   
-### 3.4- Modelo de negocio
-
-> *EXPLICACIÓN* Xustificació do modelo de negocio elexido para a empresa.
->
-> - Modelo elixido: 
->   + Modelo de pago.
->   + Freemium: é de balde pero as funcionalidades extras son de pago.
->   + In house: desenvolvementos a medida para contornos empresariais.
->   + De subscrición.
->   + Por publicidade.
->   + Outros.
-> - Xustifica a elección.
-
 ## 4- Requirimentos
 
 > *EXPLICACIÓN*: Descrición dos medios materiais e das tecnoloxías necesarias que se usarán para desenvolver o proxecto incluíndo as linguaxes de programación frontend e backend, técnicas, librerías, bases de datos, servizos usados, servidores, API’s, etc.
