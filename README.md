@@ -1,30 +1,30 @@
 # PROXECTO DE DAW ORDINARIO
 
 - [PROXECTO DE DAW ORDINARIO](#proxecto-de-daw-ordinario)
-  - [Resumo](#resumo)
-  - [Fases](#fases)
-  - [Aspectos Técnicos](#aspectos-técnicos)
-  - [Requisitos](#requisitos)
-    - [Requisitos Mínimos](#requisitos-mínimos)
-    - [Requisitos opcionais](#requisitos-opcionais)
-    - [Entrega do Proxecto](#entrega-do-proxecto)
-  - [Criterios de Avaliación Mínimos](#criterios-de-avaliación-mínimos)
-  - [Dinámica de Traballo](#dinámica-de-traballo)
-  - [Documentación Final (criterios mínimos)](#documentación-final-criterios-mínimos)
-    - [Manual do Proxecto](#manual-do-proxecto)
-  - [Defensa do Proxecto (criterios mínimos)](#defensa-do-proxecto-criterios-mínimos)
-  - [Calendario de Entregas](#calendario-de-entregas)
-    - [Calendario xaneiro-marzo 2024](#calendario-xaneiro-marzo-2024)
-  - [Normas de presentación do proxecto](#normas-de-presentación-do-proxecto)
-  - [Como empezar o proxecto](#como-empezar-o-proxecto)
+  - [1- Resumo](#1--resumo)
+  - [2- Fases](#2--fases)
+  - [3- Aspectos Técnicos](#3--aspectos-técnicos)
+  - [4- Requisitos](#4--requisitos)
+    - [4.1- Requisitos Mínimos](#41--requisitos-mínimos)
+    - [4.2- Requisitos opcionais](#42--requisitos-opcionais)
+    - [4.3- Entrega do Proxecto](#43--entrega-do-proxecto)
+  - [5- Criterios de Avaliación Mínimos](#5--criterios-de-avaliación-mínimos)
+  - [6- Dinámica de Traballo](#6--dinámica-de-traballo)
+  - [7- Documentación Final (criterios mínimos)](#7--documentación-final-criterios-mínimos)
+    - [7.1- Manual do Proxecto](#71--manual-do-proxecto)
+  - [8- Defensa do Proxecto (criterios mínimos)](#8--defensa-do-proxecto-criterios-mínimos)
+  - [9- Calendario de Entregas](#9--calendario-de-entregas)
+    - [9.1- Calendario abril-junio 2024](#91--calendario-abril-junio-2024)
+    - [9.2- Normas de presentación do proxecto](#92--normas-de-presentación-do-proxecto)
+  - [10- Como empezar o proxecto](#10--como-empezar-o-proxecto)
 
-## Resumo
+## 1- Resumo
 
 > En liñas xerais, o Módulo de Proxecto pretende complementar o aprendido no conxunto dos módulos do ciclo, poñendo en práctica as competencias adquiridas no contexto dun proxecto de desenvolvemento de software escollido e definido polo alumnado.
 
 En concreto, o que se pretende é contrastar aquelas competencias profesionais relacionadas coas fases de análise, deseño, planificación, xestión e implantación dun proxecto orientado ao desenvolvemento dun produto software. Do mesmo xeito, tamén se pretende facer un achegamento á iniciativa emprendedora, a partires do desenvolvemento dun estudo de necesidades e da elaboración dun modelo de negocio que valore as posibilidades de comercialización do produto.
 
-## Fases
+## 2- Fases
 
 Inicialmente débese decidir en que vai consistir o proxecto a desenvolver.
 
@@ -32,7 +32,7 @@ A documentación que haberá que entregar elaborarase usando como base os docume
 
 No repositorio, no directorio "doc/material_axuda" hai documentos que poden orientar na realización do proxecto.
 
-## Aspectos Técnicos
+## 3- Aspectos Técnicos
 
 Está creado un documento no repositorio como modelo base para cada apartado do proxecto.
 
@@ -40,13 +40,13 @@ A modo de axuda e organización, pódese utilizar o taboleiro do proxecto, indic
 
 Pódese consultar información máis detallada nos "README.md" do repositorio. Este arquivo hai que cubrilo ao final ou a medida que se vai realizando o proxecto.
 
-## Requisitos
+## 4- Requisitos
 
 **Ollo! Non pode coincidir cun proxecto realizado noutro módulo. Consultade co profesorado do proxecto se podedes partir dun prototipo creado nunha materia e mellorar a súa funcionalidade.**
 
 **Para acadar unha avaliación positiva do proxecto, deben cubrirse os seguintes requisitos:**
 
-### Requisitos Mínimos
+### 4.1- Requisitos Mínimos
 
 - **Frontend**
   - Linguaxes: HTML5, CSS3, JavaScript.
@@ -60,7 +60,7 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
   - Uso da programación orientada a obxectos. Utilización de bases de datos SQL e/ou NonSQL: MySQL , MariaDB, PostgreSQL, MongoDB, Redis , etc.
   - Seguridade: validación de datos, control de inxección SQL e/ou NonSQL, Cross Site Scripting (XSS).
 
-### Requisitos opcionais
+### 4.2- Requisitos opcionais
 
 **Algúns dos requisitos que se nomean a continuación axudan a conseguir unha mellor cualificación final no proxecto:**
 
@@ -79,7 +79,7 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
 
 Ten en conta que se elixes empregar tecnoloxías opcionais e baixo a túa responsabilidade, de forma que podes atoparte con dificultades que non poidas solucionar e a que os profesores non poderán axudarte.
 
-### Entrega do Proxecto
+### 4.3- Entrega do Proxecto
 
 **Debe proporcionarse algunha forma de probar o software desenvolvido. Para isto existen dúas posibilidades:**
 
@@ -89,7 +89,7 @@ Ten en conta que se elixes empregar tecnoloxías opcionais e baixo a túa respon
 
 Independientemente de cal foi a maneira de proporcionar o software desenvolvido, a entrega do código fonte debe realizarse a través de GitHub.
 
-## Criterios de Avaliación Mínimos
+## 5- Criterios de Avaliación Mínimos
 
 **Os seguintes criterios deben ser cumpridos para poder entregar e defender o proxecto:**
 
@@ -99,7 +99,7 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
 - Deben cumprirse os prazos de entrega establecidos das diferentes fases.
 
-## Dinámica de Traballo
+## 6- Dinámica de Traballo
 
 > Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).
 > O software que funcione será a nosa medida de progreso.
@@ -109,7 +109,7 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 Non será necesario a esquematización formal do deseño (mediante UML ou outros diagramas). Valorarase especialmente a calidade da documentación integrada no código. Non se elimina a necesidade de documentar, pero si se valorara que a documentación técnica sexa moito más concisa pero precisa. Podes documentar o exercicio do teu deseño empregando fotografías, como esquemas que fagas nun encerado ou folio por exemplo.
 Será especialmente valorado o acertado emprego de patróns de deseño.
 
-## Documentación Final (criterios mínimos)
+## 7- Documentación Final (criterios mínimos)
 
 A documentación final deberá estar lista para a súa revisión na data que se indique, previa á defensa do proxecto.
 
@@ -121,48 +121,48 @@ A documentación debe ser presentada seguindo as liñas de estilo marcadas e de 
 
 **Orixinalidade.** Debe ser un proxecto novo e elaborado exclusivamente polo alumnado. Debe ser explicitamente indicado, e quedar moi claro, a través de citas e contido na propia documentación o código ou documentación de terceiros e a súa licencia de uso.
 
-### Manual do Proxecto
+### 7.1- Manual do Proxecto
 
 O manual do proxecto realizarase empregando os ficheiros markdown que atoparás en "templates".
 
-## Defensa do Proxecto (criterios mínimos)
+## 8- Defensa do Proxecto (criterios mínimos)
 
 A defensa oral do proxecto levarase a cabo ante o equipo docente. A defensa incluirá unha explicación do proxecto, por medio dunha breve presentación de duración entre 10 e 15 minutos, e a resposta ás preguntas realizadas polo tribunal, debendo demostrar a autoría e coñecemento do mesmo. Recoméndase revisar o documento Muerte_por_powerpoint para a elaboración dunha presentación, en caso de optar por empregar unha presentación en lugar de usar documentos de markdown.
 A defenssa do proyecto deberá incluir unha demostración do funcionamento da aplicación (ententendo como tal aplicación Web) realizada.
 
 Aspectos a ter en conta:
 
-O proxecto presentado debe alcanzar os obxectivos marcados no alcance no mesmo, que estarán estipulados no anteproxecto presentado e aprobado polo equipo docente. Non se poderán presentar “cousas a medio facer”.
+- O proxecto presentado debe alcanzar os obxectivos marcados no alcance no mesmo, que estarán estipulados no anteproxecto presentado e aprobado polo equipo docente. Non se poderán presentar “cousas a medio facer”.
 
-Non se exporá nada que non estea reflectido na documentación entregada.
+- Non se exporá nada que non estea reflectido na documentación entregada.
 
-O autor do proxecto debe saber explicar de maneira clara e concisa o contido do proxecto e os motivos polos que decide levar a cabo as tarefas planificadas do xeito reflectido na documentación, así como xustificar adecuadamente as decisións tomadas dende os puntos de vista técnico, económico e loxístico.
+- O autor do proxecto debe saber explicar de maneira clara e concisa o contido do proxecto e os motivos polos que decide levar a cabo as tarefas planificadas do xeito reflectido na documentación, así como xustificar adecuadamente as decisións tomadas dende os puntos de vista técnico, económico e loxístico.
 
-No caso de ter usado tecnoloxías innovadoras e ter considerado distintas alternativas, poden explicarse as vantaxes e limitacións destas.
+- No caso de ter usado tecnoloxías innovadoras e ter considerado distintas alternativas, poden explicarse as vantaxes e limitacións destas.
 
-Demostrar a autoría do mesmo. Se quedase en cuestión este aspecto, o proxecto sería cualificado inmediatamente coma NON APTO.
+- Demostrar a autoría do mesmo. Se quedase en cuestión este aspecto, o proxecto sería cualificado inmediatamente coma NON APTO.
 
-As puntuacións asignadas a cada un dos apartados do proxecto poderán modificarse en función da defensa do mesmo.
+- As puntuacións asignadas a cada un dos apartados do proxecto poderán modificarse en función da defensa do mesmo.
 
-## Calendario de Entregas
+## 9- Calendario de Entregas
 
-- Fase 1: [Estudo preliminar](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 1.
+- Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 1.
 - Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 2.
 - Fase 3: [Deseño](./plantilla-proxecto/doc/templates/3_Deseño.md): semana 3.
-- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/5_Implantación.md): semanas 4-7.
+- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/4_Codificacion_e_probas.md): semanas 4-7.
 - Fase 5: [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md): semana 8.
 - Entrega da documentación e do software desenvolvido.
 - Defensa do proxecto.
 
-### Calendario xaneiro-marzo 2024
+### 9.1- Calendario abril-junio 2024
 
 Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada.
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 22 xaneiro | 29 xaneiro | 5 febreiro | 12 febrero | 11 marzo | 15 marzo | 19 marzo |
+| 9 abril    | 16 abril   | 23 abril   | 21 maio    | 28 maio  |    -     |    -     |
 
-## Normas de presentación do proxecto
+### 9.2- Normas de presentación do proxecto
 
 A presentación do proxecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
 
@@ -182,7 +182,7 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 | ----- | ------ |
 | 17:15 | 17:45  |
 
-## Como empezar o proxecto
+## 10- Como empezar o proxecto
 
 1. Lee este documento detidamente e consulta os ficheiros anexos.
 2. Consulta as [instruccións](./plantilla-proxecto/INTRUCIONS.md)

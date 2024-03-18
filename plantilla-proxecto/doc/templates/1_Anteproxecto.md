@@ -1,10 +1,22 @@
 # Anteproxecto fin de ciclo
+- [Anteproxecto fin de ciclo](#anteproxecto-fin-de-ciclo)
+  - [1- Descrición do proxecto](#1--descrición-do-proxecto)
+  - [2- Xustificación do proxecto](#2--xustificación-do-proxecto)
+  - [3- Modelo de negocio](#3--modelo-de-negocio)
+    - [3.1- Viabilidade](#31--viabilidade)
+      - [3.1.1- Viabilidade técnica](#311--viabilidade-técnica)
+      - [3.1.2- Viabilidade económica](#312--viabilidade-económica)
+    - [3.2- Competencia](#32--competencia)
+    - [3.3- Promoción](#33--promoción)
+    - [3.4- Modelo de negocio](#34--modelo-de-negocio)
+  - [4- Requirimentos](#4--requirimentos)
+  - [5- Planificación](#5--planificación)
 
 > *EXPLICACIÓN*: Este documento será a páxina de explicación de en que consiste o teu proxecto. Coida a súa redacción con todo ou teu mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN" cando creas finalizada a súa redacción.
 > Podes acompañar á redacción deste ficheiro con imaxes, pero non abuses deles.
 > Explica da mellor forma posible de en que consiste o proxecto é que ferramentas e linguaxes de programación empregarás.
 
-## Descrición do proxecto
+## 1- Descrición do proxecto
 
 > *EXPLICACIÓN*: Realiza unha breve descrición do anteproxecto.Resalta o fundamental *coas túas propias palabras**. Utiliza unha linguaxe correcta, *pero natural**, que o entenda todo o mundo, mesmo e en especial, as persoas que non teñan un coñecemento técnico avanzado. Pode ser un estracto ou resumo de apartados que xa contemples noutros ficheiros.
 >
@@ -17,27 +29,11 @@
 > - ¿O desenvolvemento da aplicación abre unha oportunidade de negocio? ¿É posible comercializala? Como?
 > - ¿Que tecnoloxías son as máis axeitadas para a realización do proxecto?
 
-### Xustificación do proxecto
+## 2- Xustificación do proxecto
 
 > *EXPLICACIÓN*: Neste apartado incluirase a información necesaria para xustificar a realización do proxecto. Debe indicarse como xurdiu a idea do proxecto, que obxectivo se persegue coa súa posta en marcha e/ou que problema vai resolver.
 
-### Funcionalidades do proxecto
-
-> *EXPLICACION*: Explicaranse de forma xeral as funcionalidades que vai ofrecer o proxecto.
-
-### Estudio de necesidades
-
-> *EXPLICACION*: Una contextualización que identifique as necesidades ás que dará resposta o proxecto.
-
-### Promoción
-
-> *EXPLICACION*: Indicaranse as técnicas elixidas para a súa promoción incluíndo a súa xustificación: redes sociais, plataformas multimedia, páxinas web, posicionamento web SEO, patrocinios, participación en eventos, outras.
-
-### Persoas destinatarias
-
-> *EXPLICACION*: Explicitarase o tipo de persoas ás que vai dirixida a aplicación (contexto social ou sector empresarial, franxa de idade, colectivo, ...). É necesario aclarar se o público obxectivo son persoas, grupos sociais e/ou empresas.
-
-## Modelo de negocio
+## 3- Modelo de negocio
 
 > *EXPLICACIÓN*: Elección do modelo de negocio explicando a súa xustificación.
 >
@@ -45,7 +41,54 @@
 > 2. Posibilidades de comercialización do sistema (viabilidade, competidores, ...).
 > 3. Ideas para a súa comercialización.
 
-## Requirimentos
+### 3.1- Viabilidade
+
+#### 3.1.1- Viabilidade técnica
+
+> - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria,  instalacións, etc.)?
+> - Existe algún impedimento técnico que dificulte o proceso produtivo?  
+
+#### 3.1.2- Viabilidade económica
+
+> - Os beneficios do proxecto son superiores aos costes?
+> - As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?    
+
+### 3.2- Competencia
+
+- Identificación da competencia, as súas características e a súa posición no mercado.
+- Existencia de productos/servizos substitutivos.
+
+Recurso: [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE](http://www.igape.es/images/crear-unha-empresa/Recursos/PlansdeNegocio/16ServiciosInformaticos12_5_cas.pdf) (páxina 45 e seguintes)
+
+### 3.3- Promoción
+
+> *EXPLICACIÓN* Técnicas elixidas para a promoción da empresa.
+>
+> - Técnicas elixidas:
+>   + Redes sociais.
+>   + Plataformas multimedia.
+>   + Páxina web.
+>   + Posicionamento web.
+>   + Patrocinios.
+>   + Participación en eventos.
+>   + Prácticas de responsabilidade social corporativa. 
+>   + Outros.
+> - Xustifica a elección.
+  
+### 3.4- Modelo de negocio
+
+> *EXPLICACIÓN* Xustificació do modelo de negocio elexido para a empresa.
+>
+> - Modelo elixido: 
+>   + Modelo de pago.
+>   + Freemium: é de balde pero as funcionalidades extras son de pago.
+>   + In house: desenvolvementos a medida para contornos empresariais.
+>   + De subscrición.
+>   + Por publicidade.
+>   + Outros.
+> - Xustifica a elección.
+
+## 4- Requirimentos
 
 > *EXPLICACIÓN*: Descrición dos medios materiais e das tecnoloxías necesarias que se usarán para desenvolver o proxecto incluíndo as linguaxes de programación frontend e backend, técnicas, librerías, bases de datos, servizos usados, servidores, API’s, etc.
 >
@@ -53,7 +96,7 @@
 > - **Backend:** tecnoloxías usadas.
 > - **Frontend:** tecnoloxías usadas
 
-## Planificación
+## 5- Planificación
 
 > *EXPLICACIÓN*: Inclúe un calendario co tempo estimado a adicar a cada fase do proxecto.
 >

@@ -1,20 +1,20 @@
 # Requerimientos do sistema
 
 - [Requerimientos do sistema](#requerimientos-do-sistema)
-  - [Descrición Xeral](#descrición-xeral)
-  - [Funcionalidades](#funcionalidades)
-  - [Tipos de usuarios](#tipos-de-usuarios)
-  - [Contorno operacional](#contorno-operacional)
-  - [Normativa](#normativa)
-  - [Melloras futuras](#melloras-futuras)
+  - [1- Descrición Xeral](#1--descrición-xeral)
+  - [2- Funcionalidades](#2--funcionalidades)
+  - [3- Tipos de usuarios](#3--tipos-de-usuarios)
+  - [4- Contorno operacional](#4--contorno-operacional)
+  - [5- Normativa](#5--normativa)
+  - [6- Melloras futuras](#6--melloras-futuras)
 
 > *EXPLICACION*: Este documento describe os requirimentos para "nome do proxecto" especificando que funcionalidade ofrecerá e de que xeito.
 
-## Descrición Xeral
+## 1- Descrición Xeral
 
 >*EXPLICACION*: Descrición Xeral do proxecto
 
-## Funcionalidades
+## 2- Funcionalidades
 
 >*EXPLICACION* Describir que servizos ou operacións se van poder realizar por medio do noso proxecto, indicando que actores interveñen en cada caso.
 >
@@ -29,7 +29,7 @@ Exemplo:
 | Modificar productos | Modificación de productos na base de datos|
 | Presentación dos productos  | Mostra dos productos por medio da páxina web |
 
-## Tipos de usuarios
+## 3- Tipos de usuarios
 
 > *EXPLICACION* Describir os tipos de usuario que poderán acceder ao noso sistema. Habitualmente os tipos de usuario veñen definidos polas funcionalidades ás cales teñen acceso. En termos xerais existen moitos grupos de usuarios: anónimos, novos, rexistrados, bloqueados, confirmados, verificados, administradores, etc.
 >
@@ -38,12 +38,12 @@ Exemplo:
 > - Usuario xenérico, que terá acceso a ...
 > - Usuario técnico, que poderá...
 
-## Contorno operacional
+## 4- Contorno operacional
 
 > *EXPLICACION* Neste apartado deben describirse os recursos necesarios, dende o punto de vista do usuario, para poder operar coa aplicación web. Habitualmente consiste nun navegador web actualizado e unha conexión a internet.
 Se é necesario algún hardware ou software adicional, deberá indicarse.
 
-## Normativa
+## 5- Normativa
 
 > *EXPLICACION* Investigarase que normativa vixente afecta ao desenvolvemento do proxecto e de que maneira. O proxecto debe adaptarse ás esixencias legais dos territorios onde vai operar.
 > 
@@ -57,6 +57,6 @@ Se é necesario algún hardware ou software adicional, deberá indicarse.
 >
 > É acosenllable ver [exemplos de webs](https://www.spotify.com/es/legal/privacy-policy/) que conteñan textos legais referenciando a LOPDPGDD ou GDPR.
 
-## Melloras futuras
+## 6- Melloras futuras
 
 > *EXPLICACION* É posible que o noso proxecto se centre en resolver un problema concreto que se poderá ampliar no futuro con novas funcionalidades, novas interfaces, etc.

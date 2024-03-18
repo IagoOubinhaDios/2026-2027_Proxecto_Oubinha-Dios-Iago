@@ -1,15 +1,15 @@
 # FASE DE IMPLANTACIÓN
 
 - [FASE DE IMPLANTACIÓN](#fase-de-implantación)
-  - [Manual técnico](#manual-técnico)
-    - [Instalación](#instalación)
-    - [Administración do sistema](#administración-do-sistema)
-  - [Manual de usuario](#manual-de-usuario)
-  - [Melloras futuras](#melloras-futuras)
+  - [1- Manual técnico](#1--manual-técnico)
+    - [1.1- Instalación](#11--instalación)
+    - [1.2- Administración do sistema](#12--administración-do-sistema)
+  - [2- Manual de usuario](#2--manual-de-usuario)
+  - [3- Melloras futuras](#3--melloras-futuras)
 
-## Manual técnico
+## 1- Manual técnico
 
-### Instalación
+### 1.1- Instalación
 
 > *EXPLICACIÓN:* Neste apartado describiranse todos os pasos necesarios para que calquera persoa poida descargar o código do proxecto e continuar o seu desenvolvemento.
 >
@@ -21,7 +21,7 @@
 > - Usuarios da aplicación.
 > - Diagrama final de despregue (se hai variacións con respecto ó realizado na anterior fase).
 
-### Administración do sistema
+### 1.2- Administración do sistema
 
 > *EXPLICACIÓN:* Neste apartado indicarase información relativa á administración do sistema, é dicir, tarefas que se deberán realizar unha vez que o sistema estea funcionando.
 >
@@ -35,7 +35,7 @@
 >
 > No caso de que sexan precisas.
 
-## Manual de usuario
+## 2- Manual de usuario
 
 > *EXPLICACIÓN:* Neste apartado fara
 >
@@ -44,6 +44,6 @@
 >
 > Todo esto se a aplicación require de manual de usuario.
 
-## Melloras futuras
+## 3- Melloras futuras
 
 > *EXPLICACIÓN:* Neste apartado incluiranse as posibilidades de mellora da aplicación no futuro.
