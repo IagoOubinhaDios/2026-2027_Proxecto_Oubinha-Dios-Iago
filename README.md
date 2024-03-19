@@ -101,10 +101,10 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 
 ## 6- Dinámica de Traballo
 
-> Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).
-> O software que funcione será a nosa medida de progreso.
-> Perseguiremos a excelencia técnica e o principio do bo deseño.
-> En cada iteración do desenvolvemento farase unha "Review" ou demostración do software funcionando coa persoa titora.
+**Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).**
+O software que funcione será a nosa medida de progreso.
+Perseguiremos a excelencia técnica e o principio do bo deseño.
+En cada iteración do desenvolvemento farase unha "Review" ou demostración do software funcionando coa persoa titora.
 
 Non será necesario a esquematización formal do deseño (mediante UML ou outros diagramas). Valorarase especialmente a calidade da documentación integrada no código. Non se elimina a necesidade de documentar, pero si se valorara que a documentación técnica sexa moito más concisa pero precisa. Podes documentar o exercicio do teu deseño empregando fotografías, como esquemas que fagas nun encerado ou folio por exemplo.
 Será especialmente valorado o acertado emprego de patróns de deseño.
@@ -173,15 +173,15 @@ Para a defensa do proyecto, previamente o alumnado porá a disposición do profe
 
 A data de entrega do proxecto está no apartado anterior. **A non entrega do proxecto nesta data significará que o alumno non entrega o proxecto, e polo tanto non asistirá a defensa do mesmo. O código entregado deberá ser operativo.**
 
-**Data de defensa do proxecto:** 19 de marzo.
+**Data de defensa do proxecto:**
 
 **Lugar:** Aula 2ºDAW. Aula Info 12 - IS204.
 
 **Horas de defensa do proxecto**
 
-| Pablo | Victor |
-| ----- | ------ |
-| 17:15 | 17:45  |
+| Alumno   |      |
+| -----   | ------ |
+| **Hora**  |   |
 
 ## 10- Como empezar o proxecto
 
