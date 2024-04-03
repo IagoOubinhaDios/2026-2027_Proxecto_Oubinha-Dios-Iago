@@ -40,7 +40,7 @@ A modo de axuda e organización, pódese utilizar o taboleiro do proxecto, indic
 
 Pódese consultar información máis detallada nos "README.md" do repositorio. Este arquivo hai que cubrilo ao final ou a medida que se vai realizando o proxecto.
 
-## 4- Requisitos
+## 4- Requisitos Técnicos
 
 **Ollo! Non pode coincidir cun proxecto realizado noutro módulo. Consultade co profesorado do proxecto se podedes partir dun prototipo creado nunha materia e mellorar a súa funcionalidade.**
 
