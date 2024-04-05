@@ -5,14 +5,14 @@
   - [2- Xustificación do proxecto](#2--xustificación-do-proxecto)
   - [3- Axudas e financiación](#3--axudas-e-financiación)
   - [4- Prevención de riesgos laborales](#4--prevención-de-riesgos-laborales)
-  - [3- Modelo de negocio](#3--modelo-de-negocio)
-    - [3.1- Viabilidade](#31--viabilidade)
-      - [3.1.1- Viabilidade técnica](#311--viabilidade-técnica)
-      - [3.1.2- Viabilidade económica](#312--viabilidade-económica)
-    - [3.2- Competencia](#32--competencia)
-    - [3.3- Promoción](#33--promoción)
-  - [4- Requirimentos](#4--requirimentos)
-  - [5- Planificación](#5--planificación)
+  - [5- Modelo de negocio](#5--modelo-de-negocio)
+    - [5.1- Viabilidade](#51--viabilidade)
+      - [5.1.1- Viabilidade técnica](#511--viabilidade-técnica)
+      - [5.1.2- Viabilidade económica](#512--viabilidade-económica)
+    - [5.2- Competencia](#52--competencia)
+    - [5.3- Promoción](#53--promoción)
+  - [6- Requirimentos](#6--requirimentos)
+  - [7- Planificación](#7--planificación)
 
 > _EXPLICACIÓN_: Este documento será a páxina de explicación de en que consiste o teu proxecto. Coida a súa redacción con todo ou teu mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN" cando creas finalizada a súa redacción.
 > Podes acompañar á redacción deste ficheiro con imaxes, pero non abuses deles.
@@ -43,7 +43,7 @@
 
 > _EXPLICACIÓN_: Neste apartado indicaranse as necesidades de permisos e autorizacións para levar a cabo as actividades, se son precisas, identificaranse os riscos inherentes á execución, e definirase o plan de prevención de riscos, así como os medios e os equipamentos necesarios.
 
-## 3- Modelo de negocio
+## 5- Modelo de negocio
 
 > _EXPLICACIÓN_: Elección do modelo de negocio explicando a súa xustificación.
 >
@@ -62,19 +62,19 @@
 > - Por publicidade.
 > - Outros.
 
-### 3.1- Viabilidade
+### 5.1- Viabilidade
 
-#### 3.1.1- Viabilidade técnica
+#### 5.1.1- Viabilidade técnica
 
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
-#### 3.1.2- Viabilidade económica
+#### 5.1.2- Viabilidade económica
 
 > - Os beneficios do proxecto son superiores aos costes?
 > - As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
 
-### 3.2- Competencia
+### 5.2- Competencia
 
 - Identificación da competencia, as súas características e a súa posición no mercado.
 - Existencia de productos/servizos substitutivos.
@@ -84,7 +84,7 @@ Recurso:
 - [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE](../material_axuda/GuiaElaboracionPlanNegocio_cas.pdf) (páxina 45 e seguintes)
 - [Modelos de plan de negocios. IGAPE](http://www.aprendeainnovar.igape.es/es/crear-unha-empresa/crear-unha-empresa/plan-de-negocio/modelos-del-plan-de-negocio)
 
-### 3.3- Promoción
+### 5.3- Promoción
 
 > _EXPLICACIÓN_ Técnicas elixidas para a promoción da empresa.
 >
@@ -99,7 +99,7 @@ Recurso:
 >   - Outros.
 > - Xustifica a elección.
 
-## 4- Requirimentos
+## 6- Requirimentos
 
 > _EXPLICACIÓN_: Descrición dos medios materiais e das tecnoloxías necesarias que se usarán para desenvolver o proxecto incluíndo as linguaxes de programación frontend e backend, técnicas, librerías, bases de datos, servizos usados, servidores, API’s, etc.
 >
@@ -107,7 +107,7 @@ Recurso:
 > - **Backend:** tecnoloxías usadas.
 > - **Frontend:** tecnoloxías usadas
 
-## 5- Planificación
+## 7- Planificación
 
 > _EXPLICACIÓN_: Inclúe un calendario co tempo estimado a adicar a cada fase do proxecto.
 >
