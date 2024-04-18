@@ -13,11 +13,11 @@
         - [2.5.1.2- Viabilidade económica](#2512--viabilidade-económica)
     - [2.6- Competencia](#26--competencia)
     - [2.7- Promoción](#27--promoción)
-  - [2.8 - Proposta de valor](#28---proposta-de-valor)
-  - [2.9- Forma xurídica](#29--forma-xurídica)
-  - [5- Prevención de riesgos laborales](#5--prevención-de-riesgos-laborales)
-  - [8- Requirimentos técnicos](#8--requirimentos-técnicos)
-  - [9- Planificación](#9--planificación)
+    - [2.8- Proposta de valor](#28--proposta-de-valor)
+    - [2.9- Forma xurídica](#29--forma-xurídica)
+    - [2.10- Prevención de riesgos laborales](#210--prevención-de-riesgos-laborales)
+  - [3- Requirimentos técnicos](#3--requirimentos-técnicos)
+  - [4- Planificación](#4--planificación)
 
 > _EXPLICACIÓN_: Este documento será a páxina de explicación de en que consiste o teu proxecto. Coida a súa redacción con todo ou teu mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN" cando creas finalizada a súa redacción.
 > Podes acompañar á redacción deste ficheiro con imaxes, pero non abuses deles.
@@ -126,7 +126,7 @@
 > - Xustifica a elección.
 >
 
-## 2.8 - Proposta de valor
+### 2.8- Proposta de valor
 
 > _EXPLICACIÓN_: **Apartado fundamental.**
 > 
@@ -135,14 +135,14 @@
 > - Que valor aporta ao mercado.
 > - ¿Porqué mercarán/contratarán este producto/servizo/idea fronte o resto?
 
-## 2.9- Forma xurídica
+### 2.9- Forma xurídica
 
 > _EXPLICACIÓN_: Neste apartado
 
-## 5- Prevención de riesgos laborales
+### 2.10- Prevención de riesgos laborales
 
 > _EXPLICACIÓN_: Neste apartado indicaranse as necesidades de permisos e autorizacións para levar a cabo as actividades, se son precisas, identificaranse os riscos inherentes á execución, e definirase o plan de prevención de riscos, así como os medios e os equipamentos necesarios.
-## 8- Requirimentos técnicos
+## 3- Requirimentos técnicos
 
 > _EXPLICACIÓN_: Descrición dos medios materiais e das tecnoloxías necesarias que se usarán para desenvolver o proxecto incluíndo as linguaxes de programación frontend e backend, técnicas, librerías, bases de datos, servizos usados, servidores, API’s, etc.
 >
@@ -150,7 +150,7 @@
 > - **Backend:** tecnoloxías usadas.
 > - **Frontend:** tecnoloxías usadas
 
-## 9- Planificación
+## 4- Planificación
 
 > _EXPLICACIÓN_: Inclúe un calendario co tempo estimado a adicar a cada fase do proxecto.
 >
