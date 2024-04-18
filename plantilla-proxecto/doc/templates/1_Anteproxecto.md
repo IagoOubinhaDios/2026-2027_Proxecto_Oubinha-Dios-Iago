@@ -2,17 +2,22 @@
 
 - [Anteproxecto fin de ciclo](#anteproxecto-fin-de-ciclo)
   - [1- Descrición do proxecto](#1--descrición-do-proxecto)
-  - [2- Xustificación do proxecto](#2--xustificación-do-proxecto)
-  - [3- Axudas e financiación](#3--axudas-e-financiación)
-  - [4- Prevención de riesgos laborales](#4--prevención-de-riesgos-laborales)
-  - [5- Modelo de negocio](#5--modelo-de-negocio)
-    - [5.1- Viabilidade](#51--viabilidade)
-      - [5.1.1- Viabilidade técnica](#511--viabilidade-técnica)
-      - [5.1.2- Viabilidade económica](#512--viabilidade-económica)
-    - [5.2- Competencia](#52--competencia)
-    - [5.3- Promoción](#53--promoción)
-  - [6- Requirimentos](#6--requirimentos)
-  - [7- Planificación](#7--planificación)
+  - [2- Empresa](#2--empresa)
+    - [2.1- Idea de negocio](#21--idea-de-negocio)
+    - [2.2- Xustificación da idea](#22--xustificación-da-idea)
+    - [2.3- Segmento de clientes](#23--segmento-de-clientes)
+    - [2.4- Axudas e financiación](#24--axudas-e-financiación)
+    - [2.5- Modelo de negocio](#25--modelo-de-negocio)
+      - [2.5.1- Viabilidade](#251--viabilidade)
+        - [2.5.1.1- Viabilidade técnica](#2511--viabilidade-técnica)
+        - [2.5.1.2- Viabilidade económica](#2512--viabilidade-económica)
+    - [2.6- Competencia](#26--competencia)
+    - [2.7- Promoción](#27--promoción)
+  - [2.8 - Proposta de valor](#28---proposta-de-valor)
+  - [2.9- Forma xurídica](#29--forma-xurídica)
+  - [5- Prevención de riesgos laborales](#5--prevención-de-riesgos-laborales)
+  - [8- Requirimentos técnicos](#8--requirimentos-técnicos)
+  - [9- Planificación](#9--planificación)
 
 > _EXPLICACIÓN_: Este documento será a páxina de explicación de en que consiste o teu proxecto. Coida a súa redacción con todo ou teu mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN" cando creas finalizada a súa redacción.
 > Podes acompañar á redacción deste ficheiro con imaxes, pero non abuses deles.
@@ -25,25 +30,48 @@
 > Neste apartado trátase de describir a análise realizada e a toma de decisións adoptada sobre aspectos básicos ou iniciais do proxecto como:
 >
 > - ¿En que consiste o noso proxecto? ¿Cal é o propósito principal da aplicación a desenvolver? ¿Cales son os obxectivos?
-> - ¿A quen vai destinada a aplicación? (Contexto social ou sector empresarial, tipo de persoas, ...)
-> - ¿Cal é a necesidade ou necesidades que se pretenden cubrir ou satisfacer?
-> - ¿Existen na actualidade aplicacións que tenten dar resposta a esa(s) necesidade(s)? ¿En que medida o conseguen?
 > - ¿O desenvolvemento da aplicación abre unha oportunidade de negocio? ¿É posible comercializala? Como?
 > - ¿Que tecnoloxías son as máis axeitadas para a realización do proxecto?
+>
 
-## 2- Xustificación do proxecto
+## 2- Empresa
+
+> _EXPLICACIÓN_: Neste apartado desenvolveredes todo o referente os módulos de Empresa e iniciativa emprendedora e de FOL.
+>
+
+### 2.1- Idea de negocio
+
+> _EXPLICACIÓN_: Define o producto central, o valor engadido e a utilidade. Se se ogrecen productos aumentados, indicalo tamén.
+>
+
+### 2.2- Xustificación da idea
 
 > _EXPLICACIÓN_: Neste apartado incluirase a información necesaria para xustificar a realización do proxecto. Debe indicarse como xurdiu a idea do proxecto, que obxectivo se persegue coa súa posta en marcha e/ou que problema vai resolver.
+>
+>En este apartado indicade a nivel de idea de negocio:
+>
+> - ¿Cal é a necesidade ou necesidades que se pretenden cubrir ou satisfacer?
+> - ¿Existen na actualidade aplicacións ou productos que tenten dar resposta a esa(s) necesidade(s)? ¿En que medida o conseguen?
+> - ¿Trátase de un segmento de mercado desabastecido ou insuficientemente atendido?
+> - ¿Un produto ineficiente? Un mercado novo?
+>
+> Para sustentar as xustificación deberás proporcionar datos. Fontes máis utilizadas: INE, IGE, Informes sectoriais de
+> Industria, Statista... Deberás facer unha DAFO.
 
-## 3- Axudas e financiación
+### 2.3- Segmento de clientes
+
+> _EXPLICACIÓN_: Neste apartado debes indicar a quen irá dirixido o negocio, os potenciales clientes, respostando as seguinte pregunta: ¿A quen está dirixido?
+>
+> Debes:
+>
+> - Indicar o segmento ou segmentos cos rasgos principais e cuantificar o mercado.
+> - E se é o caso, diferenciar entre usuario e cliente.
+
+### 2.4- Axudas e financiación
 
 > _EXPLICACIÓN_: Neste apartado elaborarase un orzamento, indicando os recursos materiais e persoais necesarios, e as necesidades de financiamento para a súa posta en marcha.
 
-## 4- Prevención de riesgos laborales
-
-> _EXPLICACIÓN_: Neste apartado indicaranse as necesidades de permisos e autorizacións para levar a cabo as actividades, se son precisas, identificaranse os riscos inherentes á execución, e definirase o plan de prevención de riscos, así como os medios e os equipamentos necesarios.
-
-## 5- Modelo de negocio
+### 2.5- Modelo de negocio
 
 > _EXPLICACIÓN_: Elección do modelo de negocio explicando a súa xustificación.
 >
@@ -62,29 +90,27 @@
 > - Por publicidade.
 > - Outros.
 
-### 5.1- Viabilidade
+#### 2.5.1- Viabilidade
 
-#### 5.1.1- Viabilidade técnica
+##### 2.5.1.1- Viabilidade técnica
 
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
-#### 5.1.2- Viabilidade económica
+##### 2.5.1.2- Viabilidade económica
 
 > - Os beneficios do proxecto son superiores aos costes?
 > - As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
 
-### 5.2- Competencia
+### 2.6- Competencia
 
-- Identificación da competencia, as súas características e a súa posición no mercado.
-- Existencia de productos/servizos substitutivos.
+> _EXPLICACIÓN_: Neste apartado deberase indicar que outras empresas operan no mercado. Que cota de mercado teñen e como están posicionadas. Existencia de productos/servizos substitutivos
+> Recurso:
+>
+> - [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE](../material_axuda/GuiaElaboracionPlanNegocio_cas.pdf) (páxina 45 e seguintes)
+> - [Modelos de plan de negocios. IGAPE](http://www.aprendeainnovar.igape.es/es/crear-unha-empresa/crear-unha-empresa/plan-de-negocio/modelos-del-plan-de-negocio)
 
-Recurso:
-
-- [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE](../material_axuda/GuiaElaboracionPlanNegocio_cas.pdf) (páxina 45 e seguintes)
-- [Modelos de plan de negocios. IGAPE](http://www.aprendeainnovar.igape.es/es/crear-unha-empresa/crear-unha-empresa/plan-de-negocio/modelos-del-plan-de-negocio)
-
-### 5.3- Promoción
+### 2.7- Promoción
 
 > _EXPLICACIÓN_ Técnicas elixidas para a promoción da empresa.
 >
@@ -98,8 +124,25 @@ Recurso:
 >   - Prácticas de responsabilidade social corporativa.
 >   - Outros.
 > - Xustifica a elección.
+>
 
-## 6- Requirimentos
+## 2.8 - Proposta de valor
+
+> _EXPLICACIÓN_: **Apartado fundamental.**
+> 
+> - En que se diferencia fronte os competidores.
+> - Que melloras terá fronte os competidores.
+> - Que valor aporta ao mercado.
+> - ¿Porqué mercarán/contratarán este producto/servizo/idea fronte o resto?
+
+## 2.9- Forma xurídica
+
+> _EXPLICACIÓN_: Neste apartado
+
+## 5- Prevención de riesgos laborales
+
+> _EXPLICACIÓN_: Neste apartado indicaranse as necesidades de permisos e autorizacións para levar a cabo as actividades, se son precisas, identificaranse os riscos inherentes á execución, e definirase o plan de prevención de riscos, así como os medios e os equipamentos necesarios.
+## 8- Requirimentos técnicos
 
 > _EXPLICACIÓN_: Descrición dos medios materiais e das tecnoloxías necesarias que se usarán para desenvolver o proxecto incluíndo as linguaxes de programación frontend e backend, técnicas, librerías, bases de datos, servizos usados, servidores, API’s, etc.
 >
@@ -107,7 +150,7 @@ Recurso:
 > - **Backend:** tecnoloxías usadas.
 > - **Frontend:** tecnoloxías usadas
 
-## 7- Planificación
+## 9- Planificación
 
 > _EXPLICACIÓN_: Inclúe un calendario co tempo estimado a adicar a cada fase do proxecto.
 >
