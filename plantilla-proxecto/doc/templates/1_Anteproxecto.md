@@ -11,6 +11,7 @@
       - [2.5.1- Viabilidade](#251--viabilidade)
         - [2.5.1.1- Viabilidade técnica](#2511--viabilidade-técnica)
         - [2.5.1.2- Viabilidade económica](#2512--viabilidade-económica)
+      - [2.5.1.3- Conclusión](#2513--conclusión)
     - [2.6- Competencia](#26--competencia)
     - [2.7- Promoción](#27--promoción)
     - [2.8- Proposta de valor](#28--proposta-de-valor)
@@ -32,23 +33,20 @@
 > - ¿En que consiste o noso proxecto? ¿Cal é o propósito principal da aplicación a desenvolver? ¿Cales son os obxectivos?
 > - ¿O desenvolvemento da aplicación abre unha oportunidade de negocio? ¿É posible comercializala? Como?
 > - ¿Que tecnoloxías son as máis axeitadas para a realización do proxecto?
->
 
 ## 2- Empresa
 
 > _EXPLICACIÓN_: Neste apartado desenvolveredes todo o referente os módulos de Empresa e iniciativa emprendedora e de FOL.
->
 
 ### 2.1- Idea de negocio
 
 > _EXPLICACIÓN_: Define o producto central, o valor engadido e a utilidade. Se se ogrecen productos aumentados, indicalo tamén.
->
 
 ### 2.2- Xustificación da idea
 
 > _EXPLICACIÓN_: Neste apartado incluirase a información necesaria para xustificar a realización do proxecto. Debe indicarse como xurdiu a idea do proxecto, que obxectivo se persegue coa súa posta en marcha e/ou que problema vai resolver.
 >
->En este apartado indicade a nivel de idea de negocio:
+> En este apartado indicade a nivel de idea de negocio:
 >
 > - ¿Cal é a necesidade ou necesidades que se pretenden cubrir ou satisfacer?
 > - ¿Existen na actualidade aplicacións ou productos que tenten dar resposta a esa(s) necesidade(s)? ¿En que medida o conseguen?
@@ -94,11 +92,22 @@
 
 ##### 2.5.1.1- Viabilidade técnica
 
+> _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto.
+>
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
 ##### 2.5.1.2- Viabilidade económica
 
+> _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto, para elo debes indicar os custos:
+>
+> - Diferenzando custos fixos de variables.
+> - Computando impostos e custos sociais.
+>   Evidentemente, para poder xustificar a viabilidade económica do proyecto deberás indicar os ingresos que se obterán. Isto implicar apuntar unha previsión de ventas e unha política de prezos.
+
+#### 2.5.1.3- Conclusión
+
+> - É viable?
 > - Os beneficios do proxecto son superiores aos costes?
 > - As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
 
@@ -124,12 +133,11 @@
 >   - Prácticas de responsabilidade social corporativa.
 >   - Outros.
 > - Xustifica a elección.
->
 
 ### 2.8- Proposta de valor
 
 > _EXPLICACIÓN_: **Apartado fundamental.**
-> 
+>
 > - En que se diferencia fronte os competidores.
 > - Que melloras terá fronte os competidores.
 > - Que valor aporta ao mercado.
