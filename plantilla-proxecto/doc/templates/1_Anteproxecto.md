@@ -92,15 +92,16 @@
 
 ##### 2.5.1.1- Viabilidade técnica
 
-> _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto.
+> _EXPLICACIÓN_: Neste subapartado deberás defender con datos, a viabilidade da realización do proyecto.
 >
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
 ##### 2.5.1.2- Viabilidade económica
 
-> _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto, para elo debes indicar os custos:
+> _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto, para elo debes indicar os custos e investimentos:
 >
+> - Investimentos: aínda que sexa, só unha enumeración de todo o que necesitan (locais, infraestruturas, equipos, suministros, mobiliario...) cuantificando cada elemento.
 > - Diferenzando custos fixos de variables.
 > - Computando impostos e custos sociais.
 >   Evidentemente, para poder xustificar a viabilidade económica do proyecto deberás indicar os ingresos que se obterán. Isto implicar apuntar unha previsión de ventas e unha política de prezos.
