@@ -6,12 +6,15 @@
     - [2.1- Idea de negocio](#21--idea-de-negocio)
     - [2.2- Xustificación da idea](#22--xustificación-da-idea)
     - [2.3- Segmento de clientes](#23--segmento-de-clientes)
-    - [2.4- Axudas e financiación](#24--axudas-e-financiación)
-    - [2.5- Modelo de negocio](#25--modelo-de-negocio)
-      - [2.5.1- Viabilidade](#251--viabilidade)
-        - [2.5.1.1- Viabilidade técnica](#2511--viabilidade-técnica)
-        - [2.5.1.2- Viabilidade económica](#2512--viabilidade-económica)
-      - [2.5.1.3- Conclusión](#2513--conclusión)
+    - [2.4- Modelo de negocio](#24--modelo-de-negocio)
+    - [2.5- Viabilidade](#25--viabilidade)
+      - [2.5.1- Investimentos](#251--investimentos)
+      - [2.5.2- Custos](#252--custos)
+      - [2.5.3- Ingresos](#253--ingresos)
+      - [2.5.4- Axudas e financiación](#254--axudas-e-financiación)
+      - [2.5.5- Viabilidade técnica](#255--viabilidade-técnica)
+      - [2.5.6- Viabilidade económica](#256--viabilidade-económica)
+      - [2.5.7- Conclusión](#257--conclusión)
     - [2.6- Competencia](#26--competencia)
     - [2.7- Promoción](#27--promoción)
     - [2.8- Proposta de valor](#28--proposta-de-valor)
@@ -65,11 +68,7 @@
 > - Indicar o segmento ou segmentos cos rasgos principais e cuantificar o mercado.
 > - E se é o caso, diferenciar entre usuario e cliente.
 
-### 2.4- Axudas e financiación
-
-> _EXPLICACIÓN_: Neste apartado elaborarase un orzamento, indicando os recursos materiais e persoais necesarios, e as necesidades de financiamento para a súa posta en marcha.
-
-### 2.5- Modelo de negocio
+### 2.4- Modelo de negocio
 
 > _EXPLICACIÓN_: Elección do modelo de negocio explicando a súa xustificación.
 >
@@ -88,25 +87,40 @@
 > - Por publicidade.
 > - Outros.
 
-#### 2.5.1- Viabilidade
+### 2.5- Viabilidade
 
-##### 2.5.1.1- Viabilidade técnica
+#### 2.5.1- Investimentos
 
-> _EXPLICACIÓN_: Neste subapartado deberás defender con datos, a viabilidade da realización do proyecto.
+> _EXPLICACIÓN_: Neste apartado idicaremos o investimentos, aínda que sexa, só unha enumeración de todo o que necesitan (locais, infraestruturas, equipos, suministros, mobiliario...) cuantificando cada elemento.
+
+#### 2.5.2- Custos
+
+> > _EXPLICACIÓN_: Neste apartado idicaremos o invertimento
+>
+> - Diferenzando custos fixos de variables.
+> - Computando impostos e custos sociais.
+
+#### 2.5.3- Ingresos
+
+> _EXPLICACIÓN_: Neste apartado indicarase unha previsión de ventas e unha política de prezos. Isto implicar apuntar unha previsión de ventas e unha política de prezos.
+
+#### 2.5.4- Axudas e financiación
+
+> _EXPLICACIÓN_: Neste apartado indicamos as necesidades de financiamento para a posta en marcha da empresa tendo en conta os custos e a inversión, así como as axudas que podedes solicitar.
+
+#### 2.5.5- Viabilidade técnica
+
+> _EXPLICACIÓN_: Neste subapartado deberás defender tendo en conta os datos xa aportados, a viabilidade da realización do proyecto.
+> Evidentemente, para poder xustificar a viabilidade económica do proyecto deberás ter en conta os ingresos.
 >
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
-##### 2.5.1.2- Viabilidade económica
+#### 2.5.6- Viabilidade económica
 
 > _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto, para elo debes indicar os custos e investimentos:
->
-> - Investimentos: aínda que sexa, só unha enumeración de todo o que necesitan (locais, infraestruturas, equipos, suministros, mobiliario...) cuantificando cada elemento.
-> - Diferenzando custos fixos de variables.
-> - Computando impostos e custos sociais.
->   Evidentemente, para poder xustificar a viabilidade económica do proyecto deberás indicar os ingresos que se obterán. Isto implicar apuntar unha previsión de ventas e unha política de prezos.
 
-#### 2.5.1.3- Conclusión
+#### 2.5.7- Conclusión
 
 > - É viable?
 > - Os beneficios do proxecto son superiores aos costes?
