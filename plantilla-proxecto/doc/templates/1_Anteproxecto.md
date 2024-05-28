@@ -8,14 +8,14 @@
     - [2.3- Segmento de clientes](#23--segmento-de-clientes)
     - [2.4- Competencia](#24--competencia)
     - [2.5- Proposta de valor](#25--proposta-de-valor)
-    - [2.9- Forma xurídica](#29--forma-xurídica)
-    - [2.4- Investimentos](#24--investimentos)
-      - [2.4.1- Custos](#241--custos)
-      - [2.4.2- Ingresos](#242--ingresos)
-    - [2.5 - Viabilidade](#25---viabilidade)
-      - [2.5.1- Viabilidade técnica](#251--viabilidade-técnica)
-      - [2.5.2 - Viabilidade económica](#252---viabilidade-económica)
-      - [2.5.3- Conclusión](#253--conclusión)
+    - [2.6- Forma xurídica](#26--forma-xurídica)
+    - [2.7- Investimentos](#27--investimentos)
+      - [2.7.1- Custos](#271--custos)
+      - [2.7.2- Ingresos](#272--ingresos)
+    - [2.8- Viabilidade](#28--viabilidade)
+      - [2.8.1- Viabilidade técnica](#281--viabilidade-técnica)
+      - [2.8.2 - Viabilidade económica](#282---viabilidade-económica)
+      - [2.8.3- Conclusión](#283--conclusión)
   - [3- Requirimentos técnicos](#3--requirimentos-técnicos)
   - [4- Planificación](#4--planificación)
 
@@ -77,28 +77,28 @@
 > - Que valor aporta ao mercado.
 > - ¿Porqué mercarán/contratarán este producto/servizo/idea fronte o resto?
 
-### 2.9- Forma xurídica
+### 2.6- Forma xurídica
 
 > _EXPLICACIÓN_: Neste apartado deberedes indicar a forma xurídica: autónomo, soc. Cooperativa, SL,.. Explicando (nun par de frases) por que escolledes esta forma
 
-### 2.4- Investimentos
+### 2.7- Investimentos
 
 > _EXPLICACIÓN_: Neste apartado idicaremos o investimentos, aínda que sexa, só unha enumeración de todo o que necesitan (locais, infraestruturas, equipos, suministros, mobiliario...) cuantificando cada elemento.
 
-#### 2.4.1- Custos
+#### 2.7.1- Custos
 
 > > _EXPLICACIÓN_: Neste apartado idicaremos o invertimento
 >
 > - Diferenzando custos fixos de variables.
 > - Computando impostos e custos sociais.
 
-#### 2.4.2- Ingresos
+#### 2.7.2- Ingresos
 
 > _EXPLICACIÓN_: Neste apartado indicarase unha previsión de ventas e unha política de prezos. Isto implicar apuntar unha previsión de ventas e unha política de prezos.
 
-### 2.5 - Viabilidade
+### 2.8- Viabilidade
 
-#### 2.5.1- Viabilidade técnica
+#### 2.8.1- Viabilidade técnica
 
 > _EXPLICACIÓN_: Neste subapartado deberás defender tendo en conta os datos xa aportados, a viabilidade da realización do proyecto.
 > Evidentemente, para poder xustificar a viabilidade económica do proyecto deberás ter en conta os ingresos. **Ainda que está na parte de empresa, este apartado é interesante dende o punto de vista técnico**
@@ -106,11 +106,11 @@
 > - Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións, etc.)?
 > - Existe algún impedimento técnico que dificulte o proceso produtivo?
 
-#### 2.5.2 - Viabilidade económica
+#### 2.8.2 - Viabilidade económica
 
 > _EXPLICACIÓN_: Neste subapartado deberás defender con datos a viabilidade da realización do proyecto, para elo debes indicar os custos e investimentos:
 
-#### 2.5.3- Conclusión
+#### 2.8.3- Conclusión
 
 > - É viable?
 > - Os beneficios do proxecto son superiores aos costes?
