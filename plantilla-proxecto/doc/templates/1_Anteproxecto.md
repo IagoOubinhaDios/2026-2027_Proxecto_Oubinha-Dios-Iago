@@ -66,11 +66,7 @@
 
 ### 2.4- Competencia
 
-> _EXPLICACIÓN_: Neste apartado deberase indicar que outras empresas operan no mercado. Que cota de mercado teñen e como están posicionadas. Existencia de productos/servizos substitutivos
-> Recurso:
->
-> - [Modelo de plan de negocios. Empresa de servicios informáticos. IGAPE](../material_axuda/GuiaElaboracionPlanNegocio_cas.pdf) (páxina 45 e seguintes)
-> - [Modelos de plan de negocios. IGAPE](http://www.aprendeainnovar.igape.es/es/crear-unha-empresa/crear-unha-empresa/plan-de-negocio/modelos-del-plan-de-negocio)
+> _EXPLICACIÓN_: Neste apartado deberase indicar que outras empresas operan no mercado. Que cota de mercado teñen e como están posicionadas. Existencia de productos/servizos substitutivos. Como están posicionados.
 
 ### 2.5- Proposta de valor
 
