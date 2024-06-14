@@ -179,9 +179,11 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno   |      |
-| -----   | ------ |
-| **Hora**  |   |
+| Alumno   |    Eloy  |  Iván | Christian |  Mauro  |  Álvaro  |  Nerea  |  Lisa  |  Daniel  |
+| -----   | ------ |  ------ |  -----  |  ------  |  -----  |  -----  |  -----  |  ------  |
+| **Hora**  |  9:30 |  10:00 |  10:30 |  11:00 |  12:00 |  12:30 |  13:00 |  13:30 |
+
+A defensa debe durar un máximo de 15 minutos. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**. 
 
 ## 10- Como empezar o proxecto
 
