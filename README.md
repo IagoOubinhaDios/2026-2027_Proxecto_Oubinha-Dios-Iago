@@ -160,7 +160,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 15 abril    | 22 abril   | 29 abril   | 27 maio    | 3 junio  |    17 junio     |    -     |
+| 15 abril    | 22 abril   | 29 abril   | 27 maio    | 3 junio  |    17 xuño     |    20 xuño     |
 
 
 ### 9.2- Normas de presentación do proxecto
@@ -174,6 +174,8 @@ Para a defensa do proyecto, previamente o alumnado porá a disposición do profe
 A data de entrega do proxecto está no apartado anterior. **A non entrega do proxecto nesta data significará que o alumno non entrega o proxecto, e polo tanto non asistirá a defensa do mesmo. O código entregado deberá ser operativo.**
 
 **Data de defensa do proxecto:**
+
+**Día:** 20/06/2024
 
 **Lugar:** Aula 2ºDAW. Aula Info 12 - IS204.
 
