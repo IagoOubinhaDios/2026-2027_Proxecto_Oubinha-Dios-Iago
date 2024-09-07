@@ -5,16 +5,18 @@
   - [2- Fases](#2--fases)
   - [3- Aspectos Técnicos](#3--aspectos-técnicos)
   - [4- Requisitos](#4--requisitos)
-    - [4.1- Requisitos Mínimos](#41--requisitos-mínimos)
+    - [4.1- Requisitos mínimos](#41--requisitos-mínimos)
+      - [4.1.2- Requisitos empresa](#412--requisitos-empresa)
+      - [4.1.1- Requisitos Técnicos mínimos](#411--requisitos-técnicos-mínimos)
     - [4.2- Requisitos opcionais](#42--requisitos-opcionais)
     - [4.3- Entrega do Proxecto](#43--entrega-do-proxecto)
-  - [5- Criterios de Avaliación Mínimos](#5--criterios-de-avaliación-mínimos)
+  - [5- Criterios de Avaliación](#5--criterios-de-avaliación)
   - [6- Dinámica de Traballo](#6--dinámica-de-traballo)
   - [7- Documentación Final (criterios mínimos)](#7--documentación-final-criterios-mínimos)
     - [7.1- Manual do Proxecto](#71--manual-do-proxecto)
   - [8- Defensa do Proxecto (criterios mínimos)](#8--defensa-do-proxecto-criterios-mínimos)
   - [9- Calendario de Entregas](#9--calendario-de-entregas)
-    - [9.1- Calendario abril-junio 2024](#91--calendario-abril-junio-2024)
+    - [9.1- Calendario setembro-decembro 2024](#91--calendario-setembro-decembro-2024)
     - [9.2- Normas de presentación do proxecto](#92--normas-de-presentación-do-proxecto)
   - [10- Como empezar o proxecto](#10--como-empezar-o-proxecto)
 
@@ -40,25 +42,41 @@ A modo de axuda e organización, pódese utilizar o taboleiro do proxecto, indic
 
 Pódese consultar información máis detallada nos "README.md" do repositorio. Este arquivo hai que cubrilo ao final ou a medida que se vai realizando o proxecto.
 
-## 4- Requisitos Técnicos
+## 4- Requisitos
 
 **Ollo! Non pode coincidir cun proxecto realizado noutro módulo. Consultade co profesorado do proxecto se podedes partir dun prototipo creado nunha materia e mellorar a súa funcionalidade.**
 
 **Para acadar unha avaliación positiva do proxecto, deben cubrirse os seguintes requisitos:**
 
-### 4.1- Requisitos Mínimos
+### 4.1- Requisitos mínimos
+
+#### 4.1.2- Requisitos empresa
+
+- IDEA DE NEGOCIO: Definir o produto central, o valor engadido e a utilidade. Se se ofrecen produtos aumentados, indicalo tamén.
+- XUSTIFICACIÓN DA IDEA: ten que cubrir unh a necesidade (cal? Un segmento de mercado desabastecido ou insuficientemente atendido? Un produto ineficiente? Un mercado novo?) Sustentando a xustificación da idea con datos. Realizar un DAFO.
+- SEGMENTO DE CLIENTES: a quen se dirixen? Identificar o segmento ou segmentos cos rasgos principais e cuantificar o mercado. Se é o caso, diferenzar entre usuario e cliente.
+- COMPETENCIA: que outras empresas operan no mesmo mercado? Que cota de mercado teñen? Como están posicionadas?.
+- **PROPOSTA DE VALOR. Punto fundamental!**. Que diferenza a túa empresa de outra, que oferta (producto/servixo) a túa empresa que realizará de outro xeito ou mellor que outras existentes, que valor aportan ao mercado, por que lles van mercar (ou contratar, ou comprar a súa idea).
+- FORMA XURÍDICA: indicación e xustificación da elección da mesma.
+- INVESTIMENTOS. Por lo memos a enumeración e cuantificación de todo o necesario para a posta en marcha (locais, infraestruturas, equipos, suministros, mobilirio,...)
+- CUSTOS: diferenzar custos fixos de variables. Computar impostos e custos sociais.
+- INGRESOS: isto implicar apuntar unha previsión de ventas e unha política de prezos.
+- **VIABILIDADE. Punto Fundamental!** Xustificación fundamentada da viabilidade e escalabilidade.
+
+#### 4.1.1- Requisitos Técnicos mínimos
 
 - **Frontend**
   - Linguaxes: HTML5, CSS3, JavaScript.
-  - Prototipos con: Figma, Sketch,..
+  - Prototipado con Figma ou Sketch.
   - Responsive design.
   - Comunicación asíncrona: AJAX.
-  - Uso de librerías JavaScript: Axios, D3.js, jQuery, MathJS, AOS..
+  - Uso de librerías JavaScript como: Axios, D3.js, Chart.js, Math.js, AOS..
   - Validación de formularios.
 - **Backend**
-  - Linguaxes (escoller): PHP, NodeJS, Ruby , java, python, etc.
-  - Uso da programación orientada a obxectos. Utilización de bases de datos SQL e/ou NonSQL: MySQL , MariaDB, PostgreSQL, MongoDB, Redis , etc.
+  - Linguaxes (escoller): PHP ou NodeJS ou Ruby ou java ou python, etc.
+  - Uso da programación orientada a obxectos. Utilización de bases de datos SQL e/ou NonSQL: MySQL ou MariaDB ou PostgreSQL ou MongoDB ou Redis , etc.
   - Seguridade: validación de datos, control de inxección SQL e/ou NonSQL, Cross Site Scripting (XSS).
+  - 
 
 ### 4.2- Requisitos opcionais
 
@@ -89,15 +107,20 @@ Ten en conta que se elixes empregar tecnoloxías opcionais e baixo a túa respon
 
 Independientemente de cal foi a maneira de proporcionar o software desenvolvido, a entrega do código fonte debe realizarse a través de GitHub.
 
-## 5- Criterios de Avaliación Mínimos
+## 5- Criterios de Avaliación
 
-**Os seguintes criterios deben ser cumpridos para poder entregar e defender o proxecto:**
+**Os seguintes criterios deben ser cumpridos para superar o módulo de proxecto.**
 
+- O anteproxecto debe acadar o apto.
 - O proxecto debe alcanzar os obxectivos marcados na programación ou anteproxecto (non se entregarán cousas “a medio facer”).
-- O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro (por medio de citas ou contido na propia documentación) as partes realizadas por terceiros e a súa licenza de uso.
+- O proxecto debe ser operativo, ten que funcionar e non xerar erros.
+- A idea de negocio ten que ser viable e debe estár ben fundamentada.
+- O proxecto debe cumprir os requisitos mínimos endicados no punto 4.1.
+- **O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro**(por medio de citas ou contido na propia documentación) **as partes realizadas por terceiros e a súa licenza de uso**.
 - O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
 - Deben cumprirse os prazos de entrega establecidos das diferentes fases.
+- Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.
 
 ## 6- Dinámica de Traballo
 
@@ -146,21 +169,23 @@ Aspectos a ter en conta:
 
 ## 9- Calendario de Entregas
 
-- Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 1.
-- Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 2.
-- Fase 3: [Deseño](./plantilla-proxecto/doc/templates/3_Deseño.md): semana 3.
-- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/4_Codificacion_e_probas.md): semanas 4-7.
+Inicio do proxecto: 16/09/2023
+
+- Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 2.
+- Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 3.
+- Fase 3: [Deseño](./plantilla-proxecto/doc/templates/3_Deseño.md): semana 4.
+- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/4_Codificacion_e_probas.md): semana 7.
 - Fase 5: [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md): semana 8.
 - Entrega da documentación e do software desenvolvido.
 - Defensa do proxecto.
 
-### 9.1- Calendario abril-junio 2024
+### 9.1- Calendario setembro-decembro 2024
 
-Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada.
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo, aconsella entregar o realizado para ver como evoluciona o proxecto (sobre o 14 de novembro).
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 15 abril    | 22 abril   | 29 abril   | 27 maio    | 3 junio  |    17 xuño     |    20 xuño     |
+| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  10 decembro     |    - decembro     |
 
 
 ### 9.2- Normas de presentación do proxecto
@@ -175,17 +200,17 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 20/06/2024
+**Día:** 
 
-**Lugar:** Aula 2ºDAW. Aula Info 12 - IS204.
+**Lugar:** Aula 2ºDAW.
 
 **Horas de defensa do proxecto**
 
-| Alumno   |    Eloy  |  Iván | Christian |  Mauro  |  **Descanso** |  Álvaro  |  Nerea  |  Lisa  |  Daniel  |
+| Alumno   |      |   |  |    |  **Descanso** |  Álvaro  |    |    |    |
 | -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |
 | **Hora**  |  9:30 |  10:00 |  10:30 |  11:00 |  **11:30** |  12:00 |  12:30 |  13:00 |  13:30 |
 
-A defensa debe durar un máximo de 15 minutos. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**. 
+A defensa debe durar un máximo de 15 minutos. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 
 ## 10- Como empezar o proxecto
 
