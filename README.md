@@ -208,7 +208,7 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno   |      |   |  |    |  **Descanso** |  Álvaro  |    |    |    |
+| Alumno   |      |   |  |    |  **Descanso** |    |    |    |    |
 | -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |
 | **Hora**  |  9:30 |  10:00 |  10:30 |  11:00 |  **11:30** |  12:00 |  12:30 |  13:00 |  13:30 |
 
