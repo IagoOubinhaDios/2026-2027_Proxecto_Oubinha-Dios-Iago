@@ -116,7 +116,9 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 - O proxecto debe ser operativo, ten que funcionar e non xerar erros.
 - A idea de negocio ten que ser viable e debe estár ben fundamentada.
 - O proxecto debe cumprir os requisitos mínimos endicados no punto 4.1.
-- **O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro**(por medio de citas ou contido na propia documentación) **as partes realizadas por terceiros e a súa licenza de uso**.
+- **O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro**(por medio de citas ou contido na propia documentación) **as partes realizadas por terceiros e a súa licenza de uso**. **Só se poderá empregar código de terceiros para cousas moi puntuáis de dificultade realización polo alumno.**
+- **Non se poderán empregar plantillas para o deseño da interfaz web**.
+- **O alumno deberá defender o proxecto de forma que non se teñan dúbidas da autoría do mesmo. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
 - O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
 - Deben cumprirse os prazos de entrega establecidos das diferentes fases.
