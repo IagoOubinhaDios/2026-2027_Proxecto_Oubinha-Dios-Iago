@@ -73,10 +73,11 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
   - Uso de librerías JavaScript como: Axios, D3.js, Chart.js, Math.js, AOS..
   - Validación de formularios.
 - **Backend**
-  - Linguaxes (escoller): PHP ou NodeJS ou Ruby ou java ou python, etc.
+  - Linguaxes (escoller): PHP ou NodeJS ou Ruby ou java ou python, etc. O resultado final ten que ser unha páxina web.
   - Uso da programación orientada a obxectos. Utilización de bases de datos SQL e/ou NonSQL: MySQL ou MariaDB ou PostgreSQL ou MongoDB ou Redis , etc.
   - Seguridade: validación de datos, control de inxección SQL e/ou NonSQL, Cross Site Scripting (XSS).
-  - 
+    
+**Resultado: integración do aprendido durante o curso, o cal é como resultado unha aplicación/páxina web que integre e relacione a parte frontend e backend. Tamén debes facer un prototipo interactivo que realice unha mostra do funcionamento da aplicación/web ou das partes que non se implementen**
 
 ### 4.2- Requisitos opcionais
 
