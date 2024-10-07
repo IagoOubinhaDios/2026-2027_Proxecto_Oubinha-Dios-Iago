@@ -40,4 +40,4 @@ No repositorio hai un arquivo [README.md](README.md) no cal indicaredes a modo d
 
 ### Taboleiro de Incidencias
 
-- Disponse dun [taboleiro de incidencias](./doc/templates/incidencias.md) no que podedes organizar incidencias e tarefas de desenvolvemento do proxecto e no cal os profesores tamén podemos indicar incidencias ou tarefas que consideraomos que deben ser tidas en conta.
+- Disponse dun [taboleiro de incidencias](plantilla-proxecto/doc/templates/7_Incidencias.md) no que podedes organizar incidencias e tarefas de desenvolvemento do proxecto e no cal os profesores tamén podemos indicar incidencias ou tarefas que consideraomos que deben ser tidas en conta.
