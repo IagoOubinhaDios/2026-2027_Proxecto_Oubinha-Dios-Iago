@@ -21,7 +21,7 @@ Para o apoio dos alumnos estarán a disposición dos alumnos:
 
 ### Un repositorio git asociado ó voso proxecto
 
-Vaise colocar todo o proxecto nun repositorio privado de github. Este repositorio chamarase **Proxecto-DAW-23-24**.  Para crear este repositorio git precisaredes crear una conta en [github](https:/github.com/).
+Vaise colocar todo o proxecto nun repositorio privado de github. Este repositorio chamarase **Proxecto-DAW-24-25**.  Para crear este repositorio git precisaredes crear una conta en [github](https:/github.com/).
 
 [Guía para crear unha conta de github](https://www.mclibre.org/consultar/informatica/lecciones/github-cuenta.html)
 
