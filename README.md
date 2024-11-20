@@ -122,8 +122,8 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 - **O alumno deberá defender o proxecto de forma que non se teñan dúbidas da autoría do mesmo. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
 - O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
-- Deben cumprirse os prazos de entrega establecidos das diferentes fases.
-- Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.
+- **Deben cumprirse os prazos de entrega establecidos das diferentes fases.**
+- **Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.**
 
 ## 6- Dinámica de Traballo
 
@@ -184,11 +184,11 @@ Inicio do proxecto: 16/09/2023
 
 ### 9.1- Calendario setembro-decembro 2024
 
-Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo, aconsella entregar o realizado para ver como evoluciona o proxecto (sobre o 14 de novembro).
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo, aconsella entregar o realizado para ver como evoluciona o proxecto (sobre o 14 de novembro). Podese realizar a entrega do proxecto o longo de todo o día 10 de decembro, non se permitirá a entrega fora do prazo.
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  10 decembro     |    - decembro     |
+| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  **10 decembro**     |    - decembro     |
 
 
 ### 9.2- Normas de presentación do proxecto
