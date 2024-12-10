@@ -192,14 +192,14 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  **10 decembro**     |    - decembro     |
+| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  **10 decembro**     |    **16 decembro**     |
 
 
 ### 9.2- Normas de presentación do proxecto
 
 A presentación do proxecto consiste na defensa do mesmo, no que o alumno explicará o motivo de elección do mesmo, o tipo de linguaxes, ferramentas, SXBD,.. empregados, así como unha demostración do funcionamento do mesmo.
 
-A defensa terá unha duración máxima de 15 minutos, trala que o profesorado poderá realizar preguntas.
+A defensa terá unha **duración máxima de 10 minutos**, trala que o profesorado poderá realizar preguntas.
 
 Para a defensa do proyecto, previamente o alumnado porá a disposición do profesorado o contido do mesmo por medio da plataforma github. Para que todo o profesorado poida acceder o proxecto este estará nun repositorio público. O alumno enviará o titor/a o enlace do repositorio de github para que este o poña en coñecemento de todos os profesores do ciclo. O alumno deberá indicar na fase de [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md) os pasos para poder ver en funcionamento o proxecto.
 
@@ -213,11 +213,11 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno   |      |   |  |    |  **Descanso** |    |    |    |    |
-| -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |
-| **Hora**  |  9:30 |  10:00 |  10:30 |  11:00 |  **11:30** |  12:00 |  12:30 |  13:00 |  13:30 |
+| Alumno   |   Silvana   |  Eloy   |   Sergio |  Manuel   |  **Descanso** |  Arancha  |  Lucas   |  Sandra  |  Iria  |  Victor |
+| -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |  ------ |
+| **Hora**  |  16:00 |  16:20 |  16:40 |  17:00 |  **17:20** |  17:30 |  17:50 |  18:10 |  18:30 |  18:50  |
 
-A defensa debe durar un máximo de 15 minutos. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
+A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 
 ## 10- Como empezar o proxecto
 
