@@ -207,9 +207,9 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 
+**Día:** 16/12/2024.
 
-**Lugar:** Aula 2ºDAW.
+**Lugar:** Aula S03.
 
 **Horas de defensa do proxecto**
 
