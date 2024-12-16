@@ -215,7 +215,7 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 | Alumno   |   Silvana   |  Eloy   |   Sergio |  Manuel   |  **Descanso** |  Arancha  |  Lucas   |  Sandra  |  Iria   |
 | -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |
-| **Hora**  |  16:00 |  16:20 |  16:40 |  17:00 |  **17:20** |  17:30 |  17:50 |  18:10 |  18:30  |
+| **Hora**  |  16:20 |  16:40 |  17:00 |  17:20 |  **17:40** |  17:50 |  18:10 |  18:30 |  18:50  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 
