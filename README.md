@@ -176,7 +176,7 @@ Aspectos a ter en conta:
 
 ## 9- Calendario de Entregas
 
-Inicio do proxecto: 16/09/2023
+Inicio do proxecto: 13/01/2025
 
 - Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 2.
 - Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 3.
@@ -192,7 +192,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 7 outubro  | 16 outubro   | 28 outubro   | 25 novembro    | 2 decembro  |  **10 decembro**     |    **16 decembro**     |
+| 20 xaneiro  | 27 xaneiro   | 3 febrero   | 4 febreiro    | 10 marzo  |  **17 marzo**     |    **19 marzo**     |
 
 
 ### 9.2- Normas de presentación do proxecto
@@ -207,15 +207,15 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 16/12/2024.
+**Día:** 19/03/2025.
 
 **Lugar:** Aula S03.
 
 **Horas de defensa do proxecto**
 
-| Alumno   |   Silvana   |  Eloy   |   Sergio |  Manuel   |  **Descanso** |  Arancha  |  Lucas   |  Sandra  |  Iria   |
-| -----   | ------ |  ------ |  -----  |  ------  |  -----  |  ----- |  -----  |  -----  |  ------  |
-| **Hora**  |  16:20 |  16:40 |  17:00 |  17:20 |  **17:40** |  17:50 |  18:10 |  18:30 |  18:50  |
+| Alumno   |   Hugo   |  Sandra   | 
+| -----   | ------ |  ------ | 
+| **Hora**  |  16:20 |  16:50 | 
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 
