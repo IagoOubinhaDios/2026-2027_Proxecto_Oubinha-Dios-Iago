@@ -192,7 +192,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 20 xaneiro  | 27 xaneiro   | 3 febrero   | 4 febreiro    | 10 marzo  |  **17 marzo**     |    **19 marzo**     |
+| 20 xaneiro  | 27 xaneiro   | 3 febrero   | 24 febreiro    | 10 marzo  |  **17 marzo**     |    **19 marzo**     |
 
 
 ### 9.2- Normas de presentación do proxecto
