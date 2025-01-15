@@ -15,3 +15,5 @@
 ## 3- Sitios oficiais do software utilizado
 
 ## 4- Normas ou documentos legais
+
+[**<-Anterior**](../../README.md)
