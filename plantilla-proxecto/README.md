@@ -60,3 +60,5 @@
 ## Links
 
 > EXPLICACIÓN*: Ligazóns externas e descipciones destas ligazóns que creas conveniente indicar aquí. Xeralmente xa van estar integrados coa túa documentación, pero se requires realizar unha listaxe deles, leste é o lugar.
+>
+[**<-Anterior**]("../../../README.md")
