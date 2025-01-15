@@ -27,12 +27,14 @@ Vaise colocar todo o proxecto nun repositorio privado de github. Este repositori
 
 Neste repositorio ides ir documentando e subindo todas as entregas de código e artefactos desenvolvidos.
 
-Como plantilla base para o desenvolvemento do voso proxecto empregaredes a[platilla de proyecto](../plantilla-proxecto/) o cal ten o seguinte contido:
+Como plantilla base para o desenvolvemento do voso proxecto empregaredes o *contido* da [platilla-proxecto](../plantilla-proxecto/) o cal ten o seguinte contido:
 
 - [arquivos de templates para as fases](doc/templates) e de [material de axuda](doc/material_axuda).
 - [directorio de imaxes](doc/img) onde ubicar as imaxes ás que facedes referencia na documentación.
+- [fichero README.md](./README.md), este documento debe estar na base do teu repositorio, de xeito que será o que se cargará o abrir o repositorio.
 
 Estes arquivos de templates son elementos esquemáticos que serven de plantilla para construir a documentación que deberedes aportar.
+
 
 #### Arquivo README.md do repositorio
 
