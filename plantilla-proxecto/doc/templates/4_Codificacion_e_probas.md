@@ -28,6 +28,7 @@
 >
 > A mellor opción é empregar Figma xa que esta é unha ferramenta en línea colavorativa. 
 > **Comparte o prototipo cos profesores por medio de Figma ou descarga o arquivo local o cal subirás o teu repositorio de GitHub**.
+> **Este prototipos deberían estar listo e enviados o titor para revisalo na primeira semana desta fase.**
 
 ## 3- Innovación
 
