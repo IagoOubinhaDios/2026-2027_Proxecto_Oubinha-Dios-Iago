@@ -137,4 +137,4 @@
 >
 > Debe facerse un calendario ou un diagrama de Gantt indicando, para cada fase, a data de inicio, a súa duración e breve descrición das tarefas a realizar.
 
-[**<-Anterior**]("../../README.md")
+[**<-Anterior**]("../../../README.md")
