@@ -42,4 +42,4 @@ No repositorio hai un arquivo [README.md](README.md) no cal indicaredes a modo d
 
 - Disponse dun [taboleiro de incidencias](doc/templates/7_Incidencias.md) no que podedes organizar incidencias e tarefas de desenvolvemento do proxecto e no cal os profesores tamén podemos indicar incidencias ou tarefas que consideraomos que deben ser tidas en conta.
 
-[**<-Anterior**](../readme.md)
+[**<-Anterior**](../README.md)
