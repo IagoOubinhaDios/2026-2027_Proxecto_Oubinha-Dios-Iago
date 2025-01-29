@@ -188,7 +188,7 @@ Inicio do proxecto: 13/01/2025
 
 ### 9.1- Calendario setembro-decembro 2024
 
-Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo, aconsella entregar o realizado para ver como evoluciona o proxecto (sobre o 14 de novembro). Podese realizar a entrega do proxecto o longo de todo o día 10 de decembro, non se permitirá a entrega fora do prazo.
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega do proxecto realizarase antas das 12:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
