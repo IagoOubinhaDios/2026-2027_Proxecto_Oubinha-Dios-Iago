@@ -16,7 +16,7 @@
     - [7.1- Manual do Proxecto](#71--manual-do-proxecto)
   - [8- Defensa do Proxecto (criterios mínimos)](#8--defensa-do-proxecto-criterios-mínimos)
   - [9- Calendario de Entregas](#9--calendario-de-entregas)
-    - [9.1- Calendario setembro-decembro 2024](#91--calendario-setembro-decembro-2024)
+    - [9.1- Calendario setembro-decembro 2024](#91--calendario)
     - [9.2- Normas de presentación do proxecto](#92--normas-de-presentación-do-proxecto)
   - [10- Como empezar o proxecto](#10--como-empezar-o-proxecto)
 
