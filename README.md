@@ -186,7 +186,7 @@ Inicio do proxecto: 13/01/2025
 - Entrega da documentación e do software desenvolvido.
 - Defensa do proxecto.
 
-### 9.1- Calendario setembro-decembro 2024
+### 9.1- Calendario
 
 Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega do proxecto realizarase antas das 12:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
 
