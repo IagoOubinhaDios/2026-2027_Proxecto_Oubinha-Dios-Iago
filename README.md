@@ -190,9 +190,9 @@ Inicio do proxecto: 13/01/2025
 
 Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo, aconsella entregar o realizado para ver como evoluciona o proxecto (sobre o 14 de novembro). Podese realizar a entrega do proxecto o longo de todo o día 10 de decembro, non se permitirá a entrega fora do prazo.
 
-| Fase 1     | Fase 2     | Fase 3     | Fase 4     | Fase 5   | Entrega  | Defensa  |
-| ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- |
-| 20 xaneiro  | 27 xaneiro   | 3 febrero   | 10 marzo    | 17 marzo  |  **24 marzo**     |    **26 marzo**     |
+| Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
+| ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
+| 20 xaneiro  | 27 xaneiro   | 3 febreiro   | 17 febreiro  | 10 marzo  | 17 marzo  |  **24 marzo**   |    **26 marzo**     |
 
 
 ### 9.2- Normas de presentación do proxecto
