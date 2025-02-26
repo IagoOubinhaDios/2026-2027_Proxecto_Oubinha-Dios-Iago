@@ -194,7 +194,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
 | 20 xaneiro  | 27 xaneiro   | 3 febreiro   | 17 febreiro  | 10 marzo  | 17 marzo  |  **24 marzo**   |    **26 marzo**     |
 
-** A entrega do proxecto debese facer antes das 10 da mañá do día indicado na taboa**
+**A entrega do proxecto debese facer antes das 10 da mañá do día indicado na taboa**
 
 
 ### 9.2- Normas de presentación do proxecto
