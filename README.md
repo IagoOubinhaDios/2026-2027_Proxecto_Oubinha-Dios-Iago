@@ -209,13 +209,13 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Día:** 26/03/2025.
 
-**Lugar:** Aula S03.
+**Lugar:** Aula S04.
 
 **Horas de defensa do proxecto**
 
 | Alumno   |   Hugo   |  Sandra   | 
 | -----   | ------ |  ------ | 
-| **Hora**  |  16:20 |  16:50 | 
+| **Hora**  |  09:50 |  10:20 | 
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 
