@@ -74,6 +74,8 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
   - Validación de formularios.
 - **Backend**
   - Linguaxes (escoller): PHP ou NodeJS ou Ruby ou java ou python, etc. O resultado final ten que ser unha páxina web.
+  - Uso da programación orientada a obxectos.
+  - Implementación dunha API REST.
   - Utilización de bases de datos SQL e/ou NonSQL: MySQL ou MariaDB ou PostgreSQL ou MongoDB ou Redis , etc.
   - Programación basada en obxectos para o acceso a bases de datos:
     - Uso de interfaces orientadas a obxectos para o acceso a bases de datos e PHP como mysqli, ou emprego de PDO (PHP Data Objects en inglés) como interfaz uniforme para o acceso a bases de datos.
@@ -92,8 +94,7 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
   - Uso de framework javascript: ReactJS, VueJS, AngularJS,..
   - Uso dun preprocesador CSS: LESS, SASS, Stylus, etc.
 - **Backend**
-  - Uso da programación orientada a obxectos.
-  - Implementación dunha API REST.
+  - Uso de framework como: Larabel, Symfony, CodeIgniter, Django, Spring Boot, NestJS, Koa.js,....
   - Implementación de OAuth.
   - Envío de arquivos ao servidor.
   - Integración con bots: Telegram, Facebook Messenger, Google, Discord, Slack, etc.
@@ -192,7 +193,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
-| 20 xaneiro  | 27 xaneiro   | 3 febreiro   | 17 febreiro  | 10 marzo  | 17 marzo  |  **24 marzo**   |    **26 marzo**     |
+| 7 abril  | 21 abril   | 28 abril   | 12 mayo  | 2 junio  | 9 junio  |  **16 junio**   |    **? junio**     |
 
 **A entrega do proxecto debese facer antes das 10 da mañá do día indicado na taboa**
 
@@ -209,13 +210,13 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 26/03/2025.
+**Día:** 
 
 **Lugar:** Aula S04.
 
 **Horas de defensa do proxecto**
 
-| Alumno   |   Hugo   |  Sandra   | 
+| Alumno   |      |     | 
 | -----   | ------ |  ------ | 
 | **Hora**  |  09:50 |  10:15 | 
 
