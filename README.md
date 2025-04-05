@@ -190,13 +190,11 @@ Inicio do proxecto: 13/01/2025
 
 ### 9.1- Calendario
 
-Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega do proxecto realizarase antas das 12:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega de cada fase do proxecto realizarase antes das 12:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
 | 7 abril  | 21 abril   | 28 abril   | 12 mayo  | 2 junio  | 9 junio  |  **16 junio**   |    **? junio**     |
-
-**A entrega do proxecto debese facer antes das 10 da mañá do día indicado na taboa**
 
 
 ### 9.2- Normas de presentación do proxecto
