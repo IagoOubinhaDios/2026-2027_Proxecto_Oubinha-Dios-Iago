@@ -128,7 +128,7 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 - **O alumno deberá defender o proxecto de forma que non se teñan dúbidas da autoría do mesmo. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
 - **O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.**
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
-- **Deben cumprirse os prazos de entrega establecidos das diferentes fases. O non cumplimento de estes prazos implica un desestimento da entrega do proxecto.**
+- **Deben cumprirse os prazos de entrega establecidos das diferentes fases. O non cumplimento de estes prazos implica un desistimento da entrega do proxecto.**
 - **Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.**
 
 ## 6- Dinámica de Traballo
