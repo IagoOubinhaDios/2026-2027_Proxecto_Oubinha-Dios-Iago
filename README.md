@@ -75,7 +75,7 @@ Pódese consultar información máis detallada nos "README.md" do repositorio. E
 - **Backend**
   - Linguaxes (escoller): PHP ou NodeJS ou Ruby ou java ou python, etc. O resultado final ten que ser unha páxina web.
   - Uso da programación orientada a obxectos.
-  - Implementación dunha API REST.
+  - Implementación dunha API REST ou modelo vista controlador.
   - Utilización de bases de datos SQL e/ou NonSQL: MySQL ou MariaDB ou PostgreSQL ou MongoDB ou Redis , etc.
   - Programación basada en obxectos para o acceso a bases de datos:
     - Uso de interfaces orientadas a obxectos para o acceso a bases de datos e PHP como mysqli, ou emprego de PDO (PHP Data Objects en inglés) como interfaz uniforme para o acceso a bases de datos.
