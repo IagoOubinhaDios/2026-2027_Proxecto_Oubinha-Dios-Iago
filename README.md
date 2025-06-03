@@ -215,9 +215,9 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  José Agustín  |  Descanso  |  Elías  |  Xabier  |  Estéfany  |  David  |
-| -------  | -------- |  ----- | -------  |  -----------  |  ------  |  ------------  |  --------  |  ------ | -------  |  --------  |  -----  |
-| **Hora** |   9:00   |  9:30  |  10:00   |     10:30     |   11:00  |      11:30     |   11:50    |  12:10  |  12:40   |    13:10   |  13:40  |
+| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  José Agustín  |  Descanso  |  Iago   |  Elías  |  Xabier  |  Estéfany  |  David  |
+| -------  | -------- |  ----- | -------  |  -----------  |  ------  |  ------------  |  --------  |  ------ | ------  |  ------  |  --------  |  -----  |
+| **Hora** |   9:00   |  9:25  |   9:50   |     10:15     |   10:40  |      11:05     |    11:30   |  11:45  |  12:10  |   12:35  |    13:00   |  13:25  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
