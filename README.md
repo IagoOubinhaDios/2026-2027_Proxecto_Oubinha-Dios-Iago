@@ -209,15 +209,15 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 
+**Día:** 19/06/2025 
 
 **Lugar:** Aula S04.
 
 **Horas de defensa do proxecto**
 
-| Alumno   |      |     | 
-| -----   | ------ |  ------ | 
-| **Hora**  |   |   | 
+| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  Descanso  |  Elías  |  Xabien  |  Estéfany  |  David  | 
+| -----   | ------ |  ------ | -----  |  -----  | -----  | -----  | -----  |  ----- | -----  |  -----  | -----  | ----- |  
+| **Hora**  |  9:00  |  9:30  |  10:00  |  10:30  |  11:00  |  ---  |  11:20  |  11:50 | 12:20 | 12:50 | 13:20  |  13:50  |   
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
