@@ -194,7 +194,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
-| 7 abril  | 21 abril   | 28 abril   | 12 mayo  | 2 junio  | 9 junio  |  **16 junio**   |    **? junio**     |
+| 7 abril  | 21 abril   | 28 abril   | 12 mayo  | 2 junio  | 9 junio  |  **16 junio**   |    **19 junio**     |
 
 
 ### 9.2- Normas de presentación do proxecto
@@ -215,9 +215,9 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  Descanso  |  Elías  |  Xabien  |  Estéfany  |  David  | 
-| -----   | ------ |  ------ | -----  |  -----  | -----  | -----  | -----  |  ----- | -----  |  -----  | -----  | ----- |  
-| **Hora**  |  9:00  |  9:30  |  10:00  |  10:30  |  11:00  |  ---  |  11:20  |  11:50 | 12:20 | 12:50 | 13:20  |  13:50  |   
+| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  Descanso  |  Elías  |  Xabier  |  Estéfany  |  David  |
+| -------  | -------- |  ----- | -------  |  -----------  |  ------  |  --------  |  -----  |  ------- | ---------  |  -----  |
+| **Hora** |   9:00   |  9:30  |  10:00   |     10:30     |   11:00  |    11:30   |  11:50  |   12:20  |   12:50    |  13:10  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
