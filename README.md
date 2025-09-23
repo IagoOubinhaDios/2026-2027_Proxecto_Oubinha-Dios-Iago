@@ -178,7 +178,7 @@ Aspectos a ter en conta:
 
 ## 9- Calendario de Entregas
 
-Inicio do proxecto: 13/01/2025
+Inicio do proxecto: 11/01/2025
 
 - Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 2.
 - Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 3.
@@ -190,12 +190,13 @@ Inicio do proxecto: 13/01/2025
 
 ### 9.1- Calendario
 
-Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega de cada fase do proxecto realizarase antes das 12:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
+Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da fase correspondente. Avisa o titor/a por medio dun mail de que a fase foi completada. Entre medio da fase 3 e a fase 4, para asegurarnos de que o proxecto cumpre os mínismo,realizarase unha entrega do realizado en unha data intermedia (Fase 4 - 1ª Entrega). **A entrega de cada fase do proxecto realizarase antes das 09:00 am do día de entrega indicado, non se permitirá a entrega fora do prazo.**
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
-| ---------- | ---------- | ---------- | ---------- | -------- | -------- | -------- | -------- |
-| 7 abril  | 21 abril   | 28 abril   | 12 mayo  | 2 junio  | 9 junio  |  **16 junio**   |    **19 junio**     |
+| ---------- | ---------- | ---------- | ---------- | ----------- | ----------- | ----------------- | -------- |
+| 6 outubro  | 16 outubro | 27 outubro | 7 novembro | 21 novembro | 5 decembro  |  **10 decembro**  |  **15 decembro**     |
 
+** A data de defensa é provisional **
 
 ### 9.2- Normas de presentación do proxecto
 
@@ -209,15 +210,15 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Data de defensa do proxecto:**
 
-**Día:** 19/06/2025 
+**Día:** ?
 
-**Lugar:** Aula S04.
+**Lugar:** ?.
 
 **Horas de defensa do proxecto**
 
-| Alumno   |   Diego  |  Abel  |  Manuel  |  Juan Manuel  |  Adrián  |  José Agustín  |  Descanso  |  Iago   |  Elías  |  Xabier  |  Estéfany  |  David  |
-| -------  | -------- |  ----- | -------  |  -----------  |  ------  |  ------------  |  --------  |  ------ | ------  |  ------  |  --------  |  -----  |
-| **Hora** |   9:00   |  9:25  |   9:50   |     10:15     |   10:40  |      11:05     |    11:30   |  11:45  |  12:10  |   12:35  |    13:00   |  13:25  |
+| Alumno | Christian  |  Jorge  |
+| ------ | ---------- |  ------ |
+| **Hora** |   -   |  -  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
