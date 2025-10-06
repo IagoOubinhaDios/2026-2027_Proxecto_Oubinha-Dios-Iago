@@ -178,7 +178,7 @@ Aspectos a ter en conta:
 
 ## 9- Calendario de Entregas
 
-Inicio do proxecto: 11/01/2025
+Inicio do proxecto: 11/09/2025
 
 - Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 2.
 - Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 3.
