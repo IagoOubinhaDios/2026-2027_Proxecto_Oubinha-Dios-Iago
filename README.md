@@ -212,13 +212,13 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Día:** ?
 
-**Lugar:** ?.
+**Lugar:** Aula de 2ºDAW.
 
 **Horas de defensa do proxecto**
 
 | Alumno | Christian  |  Jorge  |
 | ------ | ---------- |  ------ |
-| **Hora** |   -   |  -  |
+| **Dia e Hora** |   12/12/2025 as 10:40   |  15/12/2025 as 10:40  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
