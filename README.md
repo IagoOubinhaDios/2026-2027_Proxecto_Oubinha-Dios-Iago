@@ -194,7 +194,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | ----------- | ----------- | ----------------- | -------- |
-| 16 xaneiro  | 23 xaneiro | 30 xaneiro | 21 marzo | 6 marzo | 13 marzo  |  **20 marzo**  |  ****     |
+| 16 xaneiro  | 23 xaneiro | 30 xaneiro | 21 febreiro | 6 marzo | 13 marzo  |  **20 marzo**  |  ****     |
 
 ** A data de defensa é provisional **
 
