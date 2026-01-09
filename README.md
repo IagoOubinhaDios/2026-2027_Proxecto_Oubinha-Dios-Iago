@@ -178,13 +178,13 @@ Aspectos a ter en conta:
 
 ## 9- Calendario de Entregas
 
-Inicio do proxecto: 11/09/2025
+Inicio do proxecto: 12/01/2026
 
-- Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 2.
-- Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 3.
-- Fase 3: [Deseño](./plantilla-proxecto/doc/templates/3_Deseño.md): semana 4.
-- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/4_Codificacion_e_probas.md): semana 7.
-- Fase 5: [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md): semana 8.
+- Fase 1: [Anteproxecto](./plantilla-proxecto/doc/templates/1_Anteproxecto.md): semana 1.
+- Fase 2: [Análise](./plantilla-proxecto/doc/templates/2_Analise.md): requirimentos do sistema: semana 2.
+- Fase 3: [Deseño](./plantilla-proxecto/doc/templates/3_Deseño.md): semana 3.
+- Fase 4: [Codificación e probas](./plantilla-proxecto/doc/templates/4_Codificacion_e_probas.md): semana 8.
+- Fase 5: [Implantación](./plantilla-proxecto/doc/templates/5_Implantación.md): semana 9.
 - Entrega da documentación e do software desenvolvido.
 - Defensa do proxecto.
 
@@ -194,7 +194,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | ----------- | ----------- | ----------------- | -------- |
-| 6 outubro  | 16 outubro | 27 outubro | 7 novembro | 21 novembro | 5 decembro  |  **10 decembro**  |  **15 decembro**     |
+| 16 xaneiro  | 23 xaneiro | 30 xaneiro | 21 marzo | 6 marzo | 13 marzo  |  **20 marzo**  |  ****     |
 
 ** A data de defensa é provisional **
 
@@ -216,9 +216,9 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 **Horas de defensa do proxecto**
 
-| Alumno | Christian  |  Jorge  |
-| ------ | ---------- |  ------ |
-| **Dia e Hora** |   12/12/2025 as 10:40   |  15/12/2025 as 10:40  |
+| Alumno | Rubén  | 
+| ------ | ---------- | 
+| **Dia e Hora** |   |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
