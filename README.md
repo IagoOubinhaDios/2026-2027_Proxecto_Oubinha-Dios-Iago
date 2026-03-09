@@ -218,7 +218,7 @@ A data de entrega do proxecto está no apartado anterior. **A non entrega do pro
 
 | Alumno | Rubén  | 
 | ------ | ---------- | 
-| **Dia e Hora** |   |
+| **Dia e Hora** | 25/03/2026 - 11:30  |
 
 A defensa debe durar un máximo de **10 minutos**. **Todos os alumnos deben estar 15 minutos antes da hora para non ter atrasos**.
 **A non presentación ese día implicará un suspenso automático do módulo de FCT**
