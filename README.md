@@ -196,7 +196,7 @@ A defensa deberá demostrar que o alumno coñece, comprende e domina o proxecto 
 
 Recoméndase revisar o documento **Muerte_por_powerpoint** para a elaboración da presentación, no caso de optar por empregar unha presentación en lugar de documentos Markdown.
 
-### 8- Demostración do funcionamento
+### 8.1- Demostración do funcionamento
 
 A defensa deberá incluír unha demostración do funcionamento da aplicación desenvolvida, entendendo como tal a aplicación web obxecto do proxecto.
 
