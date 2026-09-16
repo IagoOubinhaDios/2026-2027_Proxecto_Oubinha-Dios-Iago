@@ -200,7 +200,7 @@ Nas datas abaixo indicadas o alumno irá entregando a documentación/codigo da f
 
 | Fase 1     | Fase 2     | Fase 3     | Fase 4  - 1ª Entrega   | Fase 4 - 2ª Entrega | Fase 5   | Entrega  | Defensa  |
 | ---------- | ---------- | ---------- | ---------- | ----------- | ----------- | ----------------- | -------- |
-| 21 septembro  | 5 outubro | 19 outubro | 9 novembro | 30 novembro | 11 decembro  |  **14 decembro**  |  ****     |
+| 21 septembro  | 5 outubro | 19 outubro | 9 novembro | 30 novembro | 9 decembro  |  **11 decembro**  |  ****     |
 
 ** A data de defensa é provisional **
 
