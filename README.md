@@ -125,13 +125,18 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 - **O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro**(por medio de citas ou contido na propia documentación) **as partes realizadas por terceiros e a súa licenza de uso**. **Só se poderá empregar código de terceiros para cousas moi puntuáis de dificultade realización polo alumno.**
 - **Non está permitido o emprego de IA para desenvolver o código fonte nin a documentación. Só se poderá empregar a IA como ferramenta de consulta, da mesma dorma que se emprega un buscador. A detección do emprego da IA para o código ou a documentación implicará un suspenso directo do proxecto.**
 - **Non se poderán empregar plantillas para o deseño da interfaz web**.
-- **O alumno deberá defender o proxecto de forma que non se teñan dúbidas da autoría do mesmo. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
+- **O alumno deberá defender o proxecto de forma que non se teñan dúbidas de que este foi integramente realizado por él. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
 - **O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.**
 - Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
 - **Deben cumprirse os prazos de entrega establecidos das diferentes fases. O non cumplimento de estes prazos implica un desistimento da entrega do proxecto.**
 - **Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.**
+- **No momento de presentación o alumno ten que ser capaz de por en marcha o proxecto.**
 
 ## 6- Dinámica de Traballo
+
+**Para a entrega do proxecto crearase un repositorio privado co nome "2026-2027_Proxecto_Apelidos1-Apelido2-Nome" enviando unha invitación con permisos de edicción a titora.**
+
+**O alumno enviará un mail a titora antes das 10 am do día fixado para a entrega de cada fase do proxecto.**
 
 **Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).**
 O software que funcione será a nosa medida de progreso.
@@ -167,12 +172,13 @@ Aspectos a ter en conta:
 - O proxecto presentado debe alcanzar os obxectivos marcados no alcance no mesmo, que estarán estipulados no anteproxecto presentado e aprobado polo equipo docente. Non se poderán presentar “cousas a medio facer”.
 
 - Non se exporá nada que non estea reflectido na documentación entregada.
+- Se na presentación o alumno non é capaz de por en funcionamento o proxecto, a nota do proxecto será NON APTO.
 
 - O autor do proxecto debe saber explicar de maneira clara e concisa o contido do proxecto e os motivos polos que decide levar a cabo as tarefas planificadas do xeito reflectido na documentación, así como xustificar adecuadamente as decisións tomadas dende os puntos de vista técnico, económico e loxístico.
 
 - No caso de ter usado tecnoloxías innovadoras e ter considerado distintas alternativas, poden explicarse as vantaxes e limitacións destas.
 
-- Demostrar a autoría do mesmo. Se quedase en cuestión este aspecto, o proxecto sería cualificado inmediatamente coma NON APTO.
+- Demostrar que o alumno realizou el o código e documentación do proxecto. Se quedase en cuestión este aspecto por médio de pregúntas referente as decisións tomadas, a fragmentos do código, o proxecto sería cualificado inmediatamente coma NON APTO.
 
 - As puntuacións asignadas a cada un dos apartados do proxecto poderán modificarse en función da defensa do mesmo.
 
