@@ -117,70 +117,136 @@ Independientemente de cal foi a maneira de proporcionar o software desenvolvido,
 
 **Os seguintes criterios deben ser cumpridos para superar o módulo de proxecto.**
 
-- O anteproxecto debe acadar o apto.
-- O proxecto debe alcanzar os obxectivos marcados na programación ou anteproxecto (non se entregarán cousas “a medio facer”).
-- O proxecto debe ser operativo, ten que funcionar e non xerar erros.
-- A idea de negocio debe estár ben fundamentada.
-- O proxecto debe cumprir os requisitos mínimos endicados no punto 4.1.
-- **O proxecto debe ser orixinal e elaborado exclusivamente polo alumnado que o presenta. Debe quedar moi claro**(por medio de citas ou contido na propia documentación) **as partes realizadas por terceiros e a súa licenza de uso**. **Só se poderá empregar código de terceiros para cousas moi puntuáis de dificultade realización polo alumno.**
-- **Non está permitido o emprego de IA para desenvolver o código fonte nin a documentación. Só se poderá empregar a IA como ferramenta de consulta, da mesma dorma que se emprega un buscador. A detección do emprego da IA para o código ou a documentación implicará un suspenso directo do proxecto.**
-- **Non se poderán empregar plantillas para o deseño da interfaz web**.
+- O anteproxecto deberá obter a cualificación de APTO.
+- O proxecto deberá alcanzar os obxectivos establecidos na programación ou no anteproxecto aprobado. Non se poderán presentar funcionalidades ou partes do proxecto «a medio facer».
+- O proxecto deberá ser operativo, funcionar correctamente e non xerar erros que impidan o seu uso normal.
+- A idea de negocio deberá estar adecuadamente fundamentada e xustificada.
+- O proxecto deberá cumprir os requisitos mínimos indicados no punto 4.1.
+- **O proxecto deberá ser orixinal e estar elaborado exclusivamente polo alumnado que o presenta. Deberá quedar claramente identificado, mediante citas ou mediante indicacións na propia documentación, calquera código, documentación ou outro contido realizado por terceiros, así como a súa correspondente licenza de uso.**
+- **Só se poderá empregar código de terceiros para funcionalidades ou tarefas moi puntuais que presenten unha dificultade de realización significativa para o alumnado. O seu uso deberá estar correctamente identificado e xustificado na documentación.**
+- **Uso da intelixencia artificial.** Permítese o emprego de ferramentas de intelixencia artificial como ferramenta de consulta, do mesmo xeito que se poden empregar buscadores, documentación técnica ou outras fontes de información. Non obstante, non está permitido empregar ferramentas de intelixencia artificial para xerar o código fonte nin para elaborar directamente a documentación do proxecto.
+Uso da intelixencia artificial. O emprego da intelixencia artificial como ferramenta de consulta non exime o alumno da responsabilidade sobre o resultado final. O alumno deberá coñecer, comprender e ser capaz de explicar e xustificar o código, a documentación e as decisións tomadas durante o desenvolvemento.
+- **Autoría e dominio do proxecto.** O alumno deberá poder demostrar durante a defensa que comprende e domina o proxecto que presenta. Para tal efecto, o tribunal poderá formular preguntas sobre o código fonte, a arquitectura, as funcionalidades, as tecnoloxías empregadas, a documentación e as decisións tomadas durante o desenvolvemento.
+As preguntas poderán referirse a fragmentos concretos do código ou da documentación e poderán incluír a análise de situacións alternativas, a explicación do funcionamento de determinadas partes ou a realización de pequenas modificacións sobre o código, co obxectivo de comprobar que o alumno comprende o traballo realizado.
+A falta de coñecemento ou comprensión dunha parte substancial do proxecto poderá ser considerada polo tribunal como evidencia de que o alumno non domina o traballo que presenta como propio e poderá dar lugar á cualificación de NON APTO.
+- **Non se poderán empregar plantillas predeseñadas para o deseño da interface web.**.
 - **O alumno deberá defender o proxecto de forma que non se teñan dúbidas de que este foi integramente realizado por él. Se o tribunal detecta que o alumno non é o autor do mesmo o proxecto suspenderase automáticamente con unha nota dun 1.**
-- **O proxecto debe executarse correctamente e debe incluír unha descrición detallada da súa posta en marcha.**
-- Na presentación e defensa do proxecto non se poderá incluír ningún tipo de material que non figure na documentación ou entregables finais entregados ata a data límite de entrega do proxecto.
-- **Deben cumprirse os prazos de entrega establecidos das diferentes fases. O non cumplimento de estes prazos implica un desistimento da entrega do proxecto.**
-- **Tanto o anteproxecto como a entrega final presentaránse dentro dos prazos estipulados.**
-- **No momento de presentación o alumno ten que ser capaz de por en marcha o proxecto.**
+- **O proxecto deberá executarse correctamente e deberá incluír unha descrición detallada do proceso necesario para a súa posta en marcha.**
+- Na presentación e defensa do proxecto non se poderá incluír ningún material ou funcionalidade que non figure na documentación ou nos entregables finais presentados dentro do prazo establecido.
+- **Deberán cumprirse os prazos de entrega establecidos para as diferentes fases do proxecto. O incumprimento destes prazos implicará o desistimento da entrega do proxecto.**
+- **Tanto o anteproxecto como a entrega final deberán presentarse dentro dos prazos estipulados.**
+- **No momento da presentación e defensa, o alumno deberá ser capaz de poñer en marcha o proxecto e demostrar o seu funcionamento.**
 
 ## 6- Dinámica de Traballo
 
-**Para a entrega do proxecto crearase un repositorio privado co nome "2026-2027_Proxecto_Apelidos1-Apelido2-Nome" enviando unha invitación con permisos de edicción a titora.**
+Para a realización e entrega do proxecto crearase un repositorio privado co nome:
 
-**O alumno enviará un mail a titora antes das 10 am do día fixado para a entrega de cada fase do proxecto.**
+**2026-2027_Proxecto_Apelidos1-Apelido2-Nome**
 
-**Entregaremos software funcionando frecuentemente (cada dúas semanas como moito).**
-O software que funcione será a nosa medida de progreso.
-Perseguiremos a excelencia técnica e o principio do bo deseño.
-En cada iteración do desenvolvemento farase unha "Review" ou demostración do software funcionando coa persoa titora.
+O alumno deberá enviar unha invitación á persoa titora, outorgándolle permisos de edición no repositorio.
 
-Non será necesario a esquematización formal do deseño (mediante UML ou outros diagramas). Valorarase especialmente a calidade da documentación integrada no código. Non se elimina a necesidade de documentar, pero si se valorara que a documentación técnica sexa moito más concisa pero precisa. Podes documentar o exercicio do teu deseño empregando fotografías, como esquemas que fagas nun encerado ou folio por exemplo.
-Será especialmente valorado o acertado emprego de patróns de deseño.
+O alumno deberá enviar un correo electrónico á persoa titora antes das 10:00 horas do día establecido para a entrega de cada fase do proxecto.
 
-## 7- Documentación Final (criterios mínimos)
+Deberase dispoñer de software funcionando de maneira frecuente, cun intervalo máximo de dúas semanas entre entregas ou iteracións. O software que funcione será a principal medida do progreso do proxecto.
 
-A documentación final deberá estar lista para a súa revisión na data que se indique, previa á defensa do proxecto.
+Perseguirase a excelencia técnica e a aplicación dos principios do bo deseño. En cada iteración do desenvolvemento realizarase unha review ou demostración do software funcionando coa persoa titora.
 
-O código fonte, que debe ir anexo á realización do proxecto, debe ser aportado nun repositorio GIT, contendo todo o histórico da súa realización. Debe conter un ficheiro README (segundo modelo), onde se indique como despregar ou como probar a funcionalidade do código desenvolto.
+Deberase empregar a sintaxis correcta de diagramas ou esquemas pedidos. Valorarase especialmente a calidade da documentación integrada no código.
 
-O contido da documentación debe estar estruturado e organizado, de forma que sexa comprensible toda a información que contén.
+Isto non elimina a necesidade de documentar o deseño, pero valorarase que a documentación técnica sexa concisa e, ao mesmo tempo, precisa.
 
-A documentación debe ser presentada seguindo as liñas de estilo marcadas e de acorde a un modelo de mínimos acordado coa persoa titora.
+Poderá documentarse o proceso de deseño mediante fotografías, esquemas realizados nun encerado ou nun folio, ou outros recursos equivalentes.
 
-**Orixinalidade.** Debe ser un proxecto novo e elaborado exclusivamente polo alumnado. Debe ser explicitamente indicado, e quedar moi claro, a través de citas e contido na propia documentación o código ou documentación de terceiros e a súa licencia de uso.
+Será especialmente valorado o emprego adecuado de patróns de deseño.
 
-### 7.1- Manual do Proxecto
+## 7- Documentación Final - criterios mínimos
 
-O manual do proxecto realizarase empregando os ficheiros markdown que atoparás en "templates".
+A documentación final deberá estar preparada para a súa revisión na data indicada, con anterioridade á defensa do proxecto.
 
-## 8- Defensa do Proxecto (criterios mínimos)
+O código fonte, como parte integrante da realización do proxecto, deberá ser achegado mediante un repositorio Git que conteña todo o histórico da súa realización.
 
-A defensa oral do proxecto levarase a cabo ante o equipo docente. A defensa incluirá unha explicación do proxecto, por medio dunha breve presentación de duración entre 10 e 15 minutos, e a resposta ás preguntas realizadas polo tribunal, debendo demostrar a autoría e coñecemento do mesmo. Recoméndase revisar o documento Muerte_por_powerpoint para a elaboración dunha presentación, en caso de optar por empregar unha presentación en lugar de usar documentos de markdown.
-A defenssa do proyecto deberá incluir unha demostración do funcionamento da aplicación (ententendo como tal aplicación Web) realizada.
+O repositorio deberá incluír un ficheiro README, seguindo o modelo establecido, no que se indique como despregar o proxecto e como probar as funcionalidades do código desenvolvido.
 
-Aspectos a ter en conta:
+O contido da documentación deberá estar estruturado e organizado de maneira que toda a información que contén resulte comprensible.
 
-- O proxecto presentado debe alcanzar os obxectivos marcados no alcance no mesmo, que estarán estipulados no anteproxecto presentado e aprobado polo equipo docente. Non se poderán presentar “cousas a medio facer”.
+A documentación deberá presentarse seguindo as liñas de estilo establecidas e de acordo co modelo de mínimos acordado coa persoa titora.
 
-- Non se exporá nada que non estea reflectido na documentación entregada.
-- Se na presentación o alumno non é capaz de por en funcionamento o proxecto, a nota do proxecto será NON APTO.
+### 7.1- Orixinalidade e autoría
+O proxecto deberá ser orixinal e estar elaborado polo alumnado que o presenta.
 
-- O autor do proxecto debe saber explicar de maneira clara e concisa o contido do proxecto e os motivos polos que decide levar a cabo as tarefas planificadas do xeito reflectido na documentación, así como xustificar adecuadamente as decisións tomadas dende os puntos de vista técnico, económico e loxístico.
+Deberá quedar explicitamente indicado, mediante citas e/ou mediante información incluída na propia documentación, calquera código, documentación ou outro contido de terceiros que se empregase, así como a súa correspondente licenza de uso.
 
-- No caso de ter usado tecnoloxías innovadoras e ter considerado distintas alternativas, poden explicarse as vantaxes e limitacións destas.
+O alumnado será responsable de coñecer e comprender o contido do proxecto que presenta, independentemente das ferramentas ou fontes de información empregadas durante o proceso de desenvolvemento.
 
-- Demostrar que o alumno realizou el o código e documentación do proxecto. Se quedase en cuestión este aspecto por médio de pregúntas referente as decisións tomadas, a fragmentos do código, o proxecto sería cualificado inmediatamente coma NON APTO.
+Durante a defensa, o tribunal poderá realizar preguntas sobre calquera parte relevante do proxecto co obxectivo de comprobar o coñecemento e comprensión do mesmo.
 
-- As puntuacións asignadas a cada un dos apartados do proxecto poderán modificarse en función da defensa do mesmo.
+### 7.2- Manual do Proxecto
+
+O manual do proxecto realizarase empregando os ficheiros Markdown proporcionados nos "templates".
+
+## 8- Defensa do Proxecto - criterios mínimos 
+
+A defensa oral do proxecto levarase a cabo ante o equipo docente.
+A defensa terá unha duración de entre 10 e 15 minutos e incluirá:
+- Unha explicación xeral do proxecto.
+- A exposición dos principais aspectos técnicos e funcionais.
+- Unha demostración do funcionamento da aplicación.
+- A resposta ás preguntas formuladas polo tribunal.
+A defensa deberá demostrar que o alumno coñece, comprende e domina o proxecto que presenta.
+
+Recoméndase revisar o documento **Muerte_por_powerpoint** para a elaboración da presentación, no caso de optar por empregar unha presentación en lugar de documentos Markdown.
+
+### 8- Demostración do funcionamento
+
+A defensa deberá incluír unha demostración do funcionamento da aplicación desenvolvida, entendendo como tal a aplicación web obxecto do proxecto.
+
+O alumno deberá ser capaz de poñer en funcionamento o proxecto e demostrar as principais funcionalidades indicadas na documentación.
+
+Se durante a presentación o alumno non é capaz de poñer en funcionamento o proxecto, a cualificación do proxecto será **NON APTO**.
+
+### 8.2- Comprobación do coñecemento e da auditoría
+Durante a defensa, o tribunal realizará preguntas destinadas a comprobar que o alumno comprende e domina o proxecto presentado.
+
+As preguntas poderán referirse, entre outros, aos seguintes aspectos:
+- funcionamento de determinadas partes do código;
+- estrutura e arquitectura da aplicación;
+- tecnoloxías, librarías e ferramentas empregadas;
+- deseño da aplicación;
+- patróns de deseño empregados;
+- funcionamento da base de datos;
+- comunicación entre os diferentes compoñentes da aplicación;
+- decisións técnicas adoptadas;
+- alternativas consideradas e motivos polos que se escolleu unha determinada solución;
+- aspectos concretos da documentación;
+- funcionamento de funcionalidades específicas;
+- posibles erros ou situacións excepcionais;
+- modificación ou adaptación de pequenas partes do código para comprobar a súa comprensión.
+
+O tribunal poderá solicitar ao alumno que explique un fragmento concreto de código, que describa o seu funcionamento ou que indique que sucedería ante unha determinada modificación ou situación.
+
+O obxectivo destas preguntas non será determinar mediante ferramentas automáticas se se empregaron ferramentas de intelixencia artificial, senón comprobar que o alumno posúe os coñecementos necesarios para comprender, explicar, xustificar e defender o traballo que presenta.
+
+A utilización de ferramentas de intelixencia artificial como ferramenta de consulta non exime o alumno da responsabilidade sobre o contido do proxecto. O alumno deberá coñecer e comprender o código, a documentación e as decisións incluídas no proxecto.
+
+Se durante a defensa se constata que o alumno non comprende ou non é capaz de explicar unha parte substancial do proxecto que presenta como propio, este feito poderá ser considerado polo tribunal para determinar o cumprimento dos criterios de autoría e coñecemento do proxecto, podendo dar lugar á cualificación de NON APTO.
+
+### 8.3. Alcance e contido da defensa
+
+- O proxecto presentado deberá alcanzar os obxectivos establecidos no seu alcance, definidos no anteproxecto presentado e aprobado polo equipo docente. Non se poderán presentar funcionalidades ou partes do proxecto «a medio facer».
+- Non se poderá presentar nin demostrar ningún elemento que non estea reflectido na documentación ou nos entregables finais presentados dentro do prazo establecido.
+- O alumno deberá ser capaz de explicar de maneira clara e concisa o contido do proxecto e os motivos polos que decidiu levar a cabo as tarefas planificadas segundo o establecido na documentación.
+- Así mesmo, deberá ser capaz de xustificar adecuadamente as decisións tomadas desde os puntos de vista:
+  - técnico;
+  - económico;
+  - loxístico.
+- No caso de empregar tecnoloxías innovadoras ou de ter considerado distintas alternativas para a realización do proxecto, poderán explicarse durante a defensa as vantaxes e limitacións das opcións finalmente adoptadas.
+
+### 8.4. Valoración da defensa
+A defensa permitirá ao equipo docente comprobar o grao de coñecemento, comprensión e dominio do proxecto por parte do alumno.
+
+As puntuacións asignadas aos diferentes apartados do proxecto poderán verse modificadas como consecuencia das evidencias obtidas durante a defensa, sempre de acordo cos criterios de avaliación establecidos.
+
+A valoración da defensa terá en conta tanto a capacidade do alumno para explicar o proxecto como a súa capacidade para xustificar as decisións tomadas e responder ás preguntas formuladas polo tribunal.
 
 ## 9- Calendario de Entregas
 
