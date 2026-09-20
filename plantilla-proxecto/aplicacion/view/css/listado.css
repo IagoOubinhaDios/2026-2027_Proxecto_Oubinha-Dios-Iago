@@ -1,0 +1,519 @@
+@import url("variables.css");
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding-bottom: 150px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2.5rem;
+}
+
+form input,
+form select,
+form button {
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+/* Inputs */
+
+form input,
+form select {
+    min-width: 180px;
+    border: 1px solid #d1d5db;
+    background-color: white;
+    color: #111827;
+}
+
+/* Focus accesible */
+
+form input:focus,
+form select:focus,
+form button:focus {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* Botón */
+
+form button {
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+form button:active {
+    transform: scale(0.98);
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.listado {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding: var(--espaciado-lg) var(--espaciado-sm) var(--padding-footer);
+}
+
+/* =========================
+   CABECERA
+========================= */
+
+.cabecera-listado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--espaciado-sm);
+
+    margin-bottom: var(--espaciado-lg);
+}
+
+.titulo-pagina {
+    color: var(--color-titulo);
+
+    font-family: var(--fuente-h1);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+
+    text-align: center;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.grid-listado {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(260px, 1fr)
+        );
+
+    gap: var(--espaciado-md);
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+/* GRID */
+
+.tarjetas-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(260px, 260px)
+        );
+
+    justify-content: center;
+
+    gap: var(--espaciado-md);
+}
+
+/* TARJETAS */
+
+.tarjeta-listado {
+    width: 260px;
+
+    min-height: 250px;
+    height: auto;
+
+    background: var(--color-tarjeta);
+
+    border-radius: var(--radio-mediano);
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra-tarjeta);
+
+    cursor: pointer;
+
+    transition:
+        transform var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-listado:hover {
+    transform: translateY(-5px);
+
+    box-shadow: var(--sombra-media);
+}
+
+.tarjeta-listado:focus-within {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+.tarjeta-mensaje {
+    width: 100%;
+
+    min-height: 250px;
+    height: auto;
+}
+
+/* =========================
+   IMAGEN
+========================= */
+
+.imagen-contenedor {
+    width: 100%;
+    height: 220px;
+
+    overflow: hidden;
+}
+
+.imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.nombre {
+    margin: var(--espaciado-sm) var(--espaciado-sm) var(--espaciado-xs);
+
+    font-family: var(--fuente-h1);
+    font-size: 1.3rem;
+    font-weight: 700;
+
+    color: var(--color-texto);
+}
+
+.detalle,
+.detalle-secundario {
+    margin: 0.25rem var(--espaciado-sm);
+
+    font-family: var(--fuente-principal);
+    font-size: 0.95rem;
+
+    color: var(--color-texto-secundario);
+}
+
+/* =========================
+   ENLACES DE TEXTO
+========================= */
+
+.listado p a {
+    color: var(--color-primario);
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.listado p a:hover {
+    text-decoration: underline;
+}
+
+.listado p a:focus {
+    outline: 3px solid var(--color-info-borde);
+    outline-offset: 2px;
+}
+
+/* =========================
+   BOTONES INFERIORES
+========================= */
+
+.enlaces {
+    margin-top: 3rem;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: var(--espaciado-sm);
+}
+
+.enlaces a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: var(--altura-boton);
+
+    padding: 0.8rem 1.5rem;
+
+    background: var(--color-primario);
+    color: white;
+
+    border-radius: var(--radio-pequeno);
+
+    font-family: var(--fuente-principal);
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: background var(--transicion-normal);
+}
+
+.enlaces a:hover {
+    background: var(--color-primario-hover);
+}
+
+.enlaces a:focus {
+    outline: 3px solid var(--color-info-borde);
+    outline-offset: 2px;
+}
+
+/* =========================
+   USUARIOS
+========================= */
+
+/* GRID */
+
+.usuarios-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(260px, 260px)
+        );
+
+    justify-content: center;
+
+    gap: var(--espaciado-md);
+}
+
+/* TARJETA */
+
+.usuario-card {
+    width: 260px;
+
+    min-height: 420px;
+    max-height: 420px;
+
+    background: var(--color-tarjeta);
+
+    border-radius: var(--radio-mediano);
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra-tarjeta);
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.usuario-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: var(--sombra-media);
+}
+
+.usuario-card:focus-within {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* IMAGEN */
+
+.usuario-imagen {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+/* NOMBRE */
+
+.usuario-card h2 {
+    margin:
+        var(--espaciado-sm)
+        var(--espaciado-sm)
+        var(--espaciado-xs);
+
+    font-family: var(--fuente-h1);
+    font-size: 1.3rem;
+    font-weight: 700;
+
+    color: var(--color-texto);
+
+    text-align: left;
+}
+
+/* INFORMACIÓN */
+
+.usuario-info {
+    margin: 0.25rem var(--espaciado-sm);
+
+    font-family: var(--fuente-principal);
+    font-size: 0.95rem;
+
+    color: var(--color-texto-secundario);
+}
+
+.usuario-info strong {
+    color: var(--color-texto);
+}
+
+/* BOTONES */
+
+.acciones-usuario {
+    margin-top: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.5rem;
+
+    padding: var(--espaciado-sm);
+}
+
+.acciones-usuario a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: var(--altura-boton);
+
+    padding: 0.8rem 1rem;
+
+    border-radius: var(--radio-pequeno);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    color: white;
+
+    transition:
+        background var(--transicion-normal),
+        transform var(--transicion-rapida);
+}
+
+.boton-ver, .boton-mensaje {
+    background: var(--color-primario);
+}
+
+.boton-ver:hover, .boton-mensaje:hover {
+    background: var(--color-primario-hover);
+}
+
+/* =========================
+   SIN RESULTADOS
+========================= */
+
+.mensaje-vacio {
+    width: 100%;
+    display: block;
+    background-color: white;
+    text-align: center;
+    padding: 1rem;
+    box-sizing: border-box;
+    border-radius: var(--radio-mediano);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+/* =========================
+   MENSAJES
+========================= */
+
+.tarjetas-mensajes {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+
+    width: 100%;
+}
+
+.tarjetas-mensajes .tarjeta-listado {
+    width: 100%;
+    max-width: none;
+
+    min-height: auto;
+    height: auto;
+
+    padding: var(--espaciado-md);
+
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.tarjetas-mensajes .detalle {
+    margin-bottom: var(--espaciado-md);
+
+    line-height: 1.6;
+
+    color: var(--color-texto);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .tarjetas-grid {
+        grid-template-columns:
+            repeat(
+                auto-fit,
+                minmax(260px, 260px)
+            );
+    }
+
+    .tarjeta-listado {
+        min-height: auto;
+        max-height: none;
+    }
+
+    .imagen-contenedor {
+        height: 200px;
+    }
+
+    .tarjeta-listado .nombre {
+        font-size: 1.3rem;
+    }
+
+    .tarjetas-mensajes {
+        grid-template-columns: 1fr;
+    }
+}

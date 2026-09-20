@@ -1,0 +1,1345 @@
+
+/* =========================================================
+   ADOPCIÓN
+   ========================================================= */
+
+.detalles-adopcion,
+body > p {
+    max-width: var(--ancho-contenido);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* PÁRRAFOS COMO TARJETAS */
+
+body > p {
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-pequeno-mensaje);
+    padding: var(--espaciado-sm) 1.25rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    box-shadow: var(--sombra-suave);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+body > p strong {
+    color: var(--color-titulo);
+    font-weight: 700;
+}
+
+
+/* MENSAJE */
+
+body > p:nth-of-type(5) {
+    border-left: 5px solid var(--color-primario);
+}
+
+
+/* ACCIONES */
+
+.acciones-adopcion {
+    max-width: var(--ancho-contenido);
+    margin: var(--espaciado-md) auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-sm);
+}
+
+
+/* FORMULARIOS DE ACCIÓN */
+
+.acciones-adopcion form,
+body > form {
+    max-width: var(--ancho-contenido);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================================================
+   BOTÓN SECUNDARIO
+   ========================================================= */
+
+.boton-secundario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: var(--altura-boton);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-boton);
+    color: var(--color-blanco);
+
+    text-decoration: none;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+.boton-secundario:hover {
+    background: var(--color-boton-hover);
+    transform: translateY(-2px);
+}
+
+
+/* ACEPTAR */
+
+.acciones-adopcion form:first-child .boton-secundario {
+    background: var(--color-exito);
+}
+
+.acciones-adopcion form:first-child .boton-secundario:hover {
+    background: var(--color-exito-hover);
+}
+
+
+/* DENEGAR */
+
+.boton-denegar {
+    background: var(--color-peligro);
+}
+
+.boton-denegar:hover {
+    background: var(--color-peligro-hover);
+}
+
+
+/* CANCELAR */
+
+.boton-cancelar {
+    background: var(--color-advertencia);
+}
+
+.boton-cancelar:hover {
+    background: var(--color-advertencia-hover);
+}
+
+
+/* ENLACE VOLVER */
+
+a.boton-secundario {
+    max-width: var(--ancho-contenido);
+    margin: var(--espaciado-sm) auto;
+    display: flex;
+}
+
+
+/* =========================================================
+   ANIMAL
+   ========================================================= */
+
+.animal {
+    max-width: var(--ancho-contenido);
+
+    margin: 0 auto;
+
+    padding: var(--espaciado-lg) var(--espaciado-sm) var(--padding-footer);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* IMAGEN */
+
+.imagen-animal {
+    width: 100%;
+    max-width: 500px;
+
+    height: auto;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    margin: 0 auto;
+    display: block;
+
+    border-radius: var(--radio-formulario);
+    border: 1px solid var(--color-borde-suave);
+
+    box-shadow: var(--sombra-media);
+}
+
+
+/* FORMULARIO */
+
+.formulario {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-lg);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* TÍTULO */
+
+/* =========================================================
+   TÍTULO COMÚN
+   ========================================================= */
+
+.titulo {
+    width: 100%;
+    margin-bottom: var(--espaciado-xs);
+}
+
+.input-titulo {
+    width: 100%;
+
+    border: none;
+    background: transparent;
+
+    padding: 0;
+
+    font-family: var(--fuente-h2);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+
+    text-align: center;
+
+    color: var(--color-titulo);
+
+    box-sizing: border-box;
+}
+
+
+/* GRUPOS */
+
+.grupo-doble {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--espaciado-sm);
+}
+
+.grupo-animal,
+.campo-animal,
+.grupo-descripcion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-xs);
+}
+
+
+/* LABELS */
+
+.label-animal {
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+
+/* INPUTS */
+
+.input-animal,
+.textarea-animal {
+    width: 100%;
+
+    padding: 0.9rem 1rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    font-size: 1rem;
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+
+/* TEXTAREA */
+
+.textarea-animal {
+    resize: vertical;
+    min-height: 180px;
+}
+
+
+/* FOCUS */
+
+.input-animal:focus,
+.textarea-animal:focus,
+.input-titulo:focus {
+    outline: none;
+
+    border-color: var(--color-primario);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+
+/* DISABLED */
+
+.input-animal:disabled,
+.textarea-animal:disabled,
+.input-titulo:disabled,
+select:disabled {
+    opacity: 1;
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    border: 1px solid var(--color-borde);
+
+    cursor: default;
+
+    -webkit-text-fill-color: var(--color-negro);
+}
+
+
+/* DESCRIPCIÓN */
+
+.titulo-descripcion {
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    color: var(--color-titulo);
+
+    margin-top: var(--espaciado-xs);
+}
+
+
+/* ENFERMEDADES */
+
+.lista-enfermedades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.enfermedad-item {
+    background: var(--color-info-fondo);
+
+    color: var(--color-info-texto);
+
+    border: 1px solid var(--color-info-borde);
+
+    border-radius: var(--radio-pildora);
+
+    padding: var(--espaciado-xs) var(--espaciado-sm);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+
+/* BOTÓN ANIMAL */
+
+.contenedor-boton {
+    margin-top: var(--espaciado-xs);
+}
+
+.boton-animal {
+    width: 100%;
+
+    min-height: var(--altura-boton-lg);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+.boton-animal:hover {
+    background: var(--color-primario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* FORMULARIOS DE BOTONES */
+
+.animal form:not(.formulario-animal) {
+    width: 100%;
+}
+
+.animal form:not(.formulario-animal) button {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0;
+}
+
+
+/* =========================================================
+   COMENTARIOS
+   ========================================================= */
+
+.contenedor-comentario {
+    max-width: var(--ancho-contenido);
+
+    margin: 0 auto;
+
+    padding:
+        var(--espaciado-lg)
+        var(--espaciado-sm)
+        var(--padding-footer);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* TÍTULO */
+
+.titulo-comentario {
+    text-align: center;
+
+    margin: 0;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+
+    color: var(--color-titulo);
+}
+
+
+/* TARJETA ANIMAL */
+
+.tarjeta-animal-comentario {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-md);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: var(--espaciado-sm);
+}
+
+
+/* IMAGEN */
+
+.imagen-animal-comentario-contenedor {
+    width: 220px;
+    height: 220px;
+}
+
+.imagen-animal-comentario {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: var(--radio-imagen);
+    border: 1px solid var(--color-borde-suave);
+}
+
+
+/* NOMBRE */
+
+.nombre-animal-comentario {
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    color: var(--color-titulo);
+
+    text-align: center;
+}
+
+
+/* FORMULARIO */
+
+.formulario-comentario {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-lg);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* CAMPOS */
+
+.grupo-formulario-comentario {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-xs);
+}
+
+.label-comentario {
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+
+/* INPUTS */
+
+.input-comentario,
+.textarea-comentario {
+    width: 100%;
+
+    padding: 0.9rem 1rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    font-size: 1rem;
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.textarea-comentario {
+    resize: vertical;
+    min-height: 180px;
+}
+
+
+/* FOCUS */
+
+.input-comentario:focus,
+.textarea-comentario:focus {
+    outline: none;
+
+    border-color: var(--color-primario);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+
+/* DISABLED */
+
+.input-comentario:disabled,
+.textarea-comentario:disabled {
+    opacity: 1;
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    border: 1px solid var(--color-borde);
+
+    cursor: default;
+
+    -webkit-text-fill-color: var(--color-negro);
+}
+
+
+/* BOTONES */
+
+.boton-comentario,
+.boton-volver {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: var(--altura-boton);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    text-decoration: none;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+
+/* PRINCIPAL */
+
+.boton-comentario {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.boton-comentario:hover {
+    background: var(--color-primario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* VOLVER */
+
+.boton-volver {
+    background: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.boton-volver:hover {
+    background: var(--color-secundario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* CONTENEDORES */
+
+.contenedor-boton-comentario,
+.contenedor-volver {
+    width: 100%;
+}
+
+
+/* FORMULARIO ELIMINAR */
+
+.contenedor-comentario > form:not(.formulario-comentario) {
+    width: 100%;
+}
+
+.contenedor-comentario > form:not(.formulario-comentario) .boton-comentario {
+    background: var(--color-peligro);
+}
+
+.contenedor-comentario > form:not(.formulario-comentario) .boton-comentario:hover {
+    background: var(--color-peligro-hover);
+}
+
+
+/* =========================================================
+   ENFERMEDAD
+   ========================================================= */
+
+.detalle-enfermedad {
+    max-width: var(--ancho-contenido);
+
+    margin: 0 auto;
+
+    padding:
+        var(--espaciado-lg)
+        var(--espaciado-sm)
+        var(--padding-footer);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* FORMULARIO */
+
+.formulario-enfermedad {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-lg);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* CAMPOS */
+
+.grupo-enfermedad {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-xs);
+}
+
+.label-enfermedad {
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+
+/* INPUTS */
+
+.input-enfermedad,
+.textarea-enfermedad {
+    width: 100%;
+
+    padding: 0.9rem 1rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    font-size: 1rem;
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.textarea-enfermedad {
+    resize: vertical;
+    min-height: 180px;
+}
+
+
+/* FOCUS */
+
+.input-enfermedad:focus,
+.textarea-enfermedad:focus {
+    outline: none;
+
+    border-color: var(--color-primario);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+
+/* DISABLED */
+
+.input-enfermedad:disabled,
+.textarea-enfermedad:disabled,
+select:disabled {
+    opacity: 1;
+
+    background: var(--color-tarjeta);
+    color: var(--color-negro);
+
+    border: 1px solid var(--color-borde);
+
+    cursor: default;
+
+    -webkit-text-fill-color: var(--color-negro);
+}
+
+
+/* SELECT DESHABILITADO */
+
+select:disabled {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+
+/* BOTÓN */
+
+.boton-enfermedad {
+    width: 100%;
+
+    min-height: var(--altura-boton-lg);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+.boton-enfermedad:hover {
+    background: var(--color-primario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* FORMULARIO ELIMINAR */
+
+.detalle-enfermedad > form:not(.formulario-enfermedad) {
+    width: 100%;
+}
+
+
+/* =========================================================
+   MENSAJE
+   ========================================================= */
+
+.contenedor-mensaje-view {
+    max-width: var(--ancho-contenido);
+
+    margin: 0 auto;
+
+    padding:
+        var(--espaciado-lg)
+        var(--espaciado-sm)
+        var(--padding-footer);
+}
+
+
+/* SIN RESULTADOS */
+
+.sin-resultados {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-grande);
+
+    padding: var(--espaciado-lg);
+
+    text-align: center;
+
+    font-size: 1.1rem;
+    font-weight: 600;
+
+    color: var(--color-secundario);
+
+    box-shadow: var(--sombra-media);
+}
+
+
+/* TARJETA */
+
+.mensaje-detalle-card {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-lg);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.25rem;
+}
+
+
+/* BLOQUES */
+
+.mensaje-bloque {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-xs);
+
+    padding: var(--espaciado-sm);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-pequeno-mensaje);
+
+    background: #f8fafc;
+}
+
+.mensaje-bloque strong {
+    color: var(--color-titulo);
+    font-weight: 700;
+}
+
+.mensaje-bloque p {
+    margin: 0;
+
+    color: var(--color-texto);
+
+    line-height: 1.7;
+
+    word-break: break-word;
+}
+
+
+/* DESTACAR MENSAJE */
+
+.mensaje-bloque:first-of-type {
+    border-left: 5px solid var(--color-primario);
+    background: var(--color-info-fondo);
+}
+
+
+/* ACCIONES */
+
+.acciones-mensaje-view {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-sm);
+
+    margin-top: var(--espaciado-xs);
+}
+
+.acciones-mensaje-view form {
+    margin: 0;
+}
+
+
+/* BOTONES */
+
+.boton-responder,
+.boton-eliminar,
+.boton-volver {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: var(--altura-boton);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    text-decoration: none;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+
+/* RESPONDER */
+
+.boton-responder {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.boton-responder:hover {
+    background: var(--color-primario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* ELIMINAR */
+
+.boton-eliminar {
+    background: var(--color-peligro);
+    color: var(--color-blanco);
+}
+
+.boton-eliminar:hover {
+    background: var(--color-peligro-hover);
+    transform: translateY(-2px);
+}
+
+
+/* VOLVER */
+
+.boton-volver {
+    background: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.boton-volver:hover {
+    background: var(--color-secundario-hover);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   REFUGIO
+   ========================================================= */
+
+.refugio {
+    max-width: var(--ancho-contenido);
+
+    margin: 0 auto;
+
+    padding:
+        var(--espaciado-lg)
+        var(--espaciado-sm)
+        var(--padding-footer);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-md);
+}
+
+
+/* IMAGEN */
+
+.imagen-refugio {
+    width: 100%;
+
+    max-height: 450px;
+
+    object-fit: cover;
+
+    border-radius: var(--radio-formulario);
+
+    border: 1px solid var(--color-borde-suave);
+
+    box-shadow: var(--sombra-media);
+}
+
+
+/* FORMULARIO */
+
+.formulario-refugio {
+    background: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-formulario);
+
+    padding: var(--espaciado-lg);
+
+    box-shadow: var(--sombra-media);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.25rem;
+}
+
+
+/* INPUTS */
+
+.formulario-refugio input:not(.input-titulo),
+.formulario-refugio textarea {
+    width: 100%;
+
+    padding: 0.9rem 1rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+
+    background: var(--color-tarjeta);
+    color: var(--color-texto);
+
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+
+    box-sizing: border-box;
+}
+
+.formulario-refugio textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+
+/* FOCUS */
+
+.formulario-refugio input:not(.input-titulo):focus,
+.formulario-refugio textarea:focus {
+    outline: none;
+
+    border-color: var(--color-primario);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+
+/* DISABLED */
+
+.formulario-refugio input:not(.input-titulo):disabled,
+.formulario-refugio textarea:disabled {
+    background: var(--color-tarjeta);
+
+    color: var(--color-texto);
+
+    opacity: 1;
+
+    cursor: default;
+
+    -webkit-text-fill-color: var(--color-texto);
+}
+
+
+/* FILE */
+
+input[type="file"] {
+    padding: 0.7rem;
+}
+
+
+/* TOTAL ANIMALES */
+
+.formulario-refugio p {
+    margin: 0;
+
+    padding: var(--espaciado-sm);
+
+    background: var(--color-info-fondo);
+
+    border: 1px solid var(--color-info-borde);
+
+    border-radius: var(--radio-pequeno);
+
+    color: var(--color-titulo);
+
+    font-weight: 600;
+}
+
+
+/* BOTONES */
+
+.formulario-refugio button,
+.boton-secundario-refugio,
+.refugio > div > a,
+.refugio > div > form button {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: var(--altura-boton);
+
+    border: none;
+    border-radius: var(--radio-pequeno);
+
+    text-decoration: none;
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion-normal),
+        transform var(--transicion-rapida);
+
+    box-sizing: border-box;
+}
+
+.formulario-refugio button:hover,
+.boton-secundario-refugio:hover,
+.refugio > div > a:hover,
+.refugio > div > form button:hover {
+    background: var(--color-primario-hover);
+
+    transform: translateY(-2px);
+}
+
+
+/* BORRAR */
+
+.refugio > div > form button {
+    background: var(--color-peligro);
+}
+
+.refugio > div > form button:hover {
+    background: var(--color-peligro-hover);
+}
+
+
+/* ENLACES */
+
+.refugio > div {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--espaciado-sm);
+}
+
+.refugio > div form {
+    margin: 0;
+}
+
+
+/* =========================================================
+   ACCESIBILIDAD
+   ========================================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+
+    /* ADOPCIÓN */
+
+    body > p,
+    .acciones-adopcion,
+    body > form,
+    a.boton-secundario {
+        margin-left: var(--espaciado-sm);
+        margin-right: var(--espaciado-sm);
+    }
+
+    body > p {
+        padding: 0.9rem var(--espaciado-sm);
+    }
+
+
+    /* ANIMAL */
+
+    .animal {
+        padding:
+            var(--espaciado-sm)
+            var(--espaciado-sm)
+            var(--padding-footer);
+    }
+
+    .formulario-animal {
+        padding: var(--espaciado-md);
+    }
+
+    .grupo-doble {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-animal {
+        max-width: 100%;
+    }
+
+
+    /* COMENTARIO */
+
+    .contenedor-comentario {
+        padding:
+            var(--espaciado-sm)
+            var(--espaciado-sm)
+            var(--padding-footer);
+    }
+
+    .formulario-comentario,
+    .tarjeta-animal-comentario {
+        padding: var(--espaciado-md);
+    }
+
+    .imagen-animal-comentario-contenedor {
+        width: 180px;
+        height: 180px;
+    }
+
+
+    /* ENFERMEDAD */
+
+    .detalle-enfermedad {
+        padding:
+            var(--espaciado-sm)
+            var(--espaciado-sm)
+            var(--padding-footer);
+    }
+
+    .formulario-enfermedad {
+        padding: var(--espaciado-md);
+    }
+
+
+    /* MENSAJE */
+
+    .contenedor-mensaje-view {
+        padding:
+            var(--espaciado-sm)
+            var(--espaciado-sm)
+            var(--padding-footer);
+    }
+
+    .mensaje-detalle-card {
+        padding: var(--espaciado-md);
+    }
+
+    .mensaje-bloque {
+        padding: 0.9rem;
+    }
+
+
+    /* REFUGIO */
+
+    .refugio {
+        padding:
+            var(--espaciado-sm)
+            var(--espaciado-sm)
+            var(--padding-footer);
+    }
+
+    .formulario-refugio {
+        padding: var(--espaciado-md);
+    }
+
+    .imagen-refugio {
+        max-height: 300px;
+    }
+}

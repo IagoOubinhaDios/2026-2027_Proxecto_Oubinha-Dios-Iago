@@ -1,0 +1,314 @@
+/* CONTENEDOR */
+
+.contenedor-usuario {
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 2rem 1rem 140px;
+}
+
+/* SIN RESULTADOS */
+
+.sin-resultados {
+    background: white;
+
+    border: 1px solid #dbeafe;
+
+    border-radius: 24px;
+
+    padding: 2rem;
+
+    text-align: center;
+
+    font-size: 1.1rem;
+
+    font-weight: 600;
+
+    color: #64748b;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+}
+
+/* TARJETA */
+
+.usuario-card {
+    background: white;
+
+    border: 1px solid #dbeafe;
+
+    border-radius: 24px;
+
+    padding: 2rem;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2rem;
+}
+
+/* IMAGEN */
+
+.usuario-imagen {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 1rem;
+}
+
+.usuario-imagen img {
+    width: 180px;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid #dbeafe;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+/* INFO */
+
+.usuario-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.5rem;
+}
+
+.usuario-info h1 {
+    margin: 0;
+
+    text-align: center;
+
+    color: #1e3a8a;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 800;
+}
+
+/* GRID DATOS */
+
+.usuario-datos {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 1.25rem;
+}
+
+/* CAMPOS */
+
+.dato {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: .5rem;
+}
+
+.dato label {
+    font-weight: 600;
+
+    color: #1f2937;
+}
+
+/* INPUTS */
+
+.dato input,
+.usuario-imagen input[type="file"] {
+    width: 100%;
+
+    padding: .9rem 1rem;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 12px;
+
+    background: white;
+
+    color: #1f2937;
+
+    font-family: inherit;
+
+    font-size: 1rem;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.dato input:focus,
+.usuario-imagen input[type="file"]:focus {
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+.dato select,
+.dato input {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #d6dce5;
+    border-radius: 12px;
+    font: inherit;
+    background: #fff;
+}
+
+/* READONLY IGUAL VISUALMENTE */
+
+.dato input[readonly] {
+    background: white;
+
+    color: #1f2937;
+
+    opacity: 1;
+
+    cursor: default;
+
+    -webkit-text-fill-color: #1f2937;
+}
+
+/* BOTONES GENERALES */
+
+.boton-editar,
+.boton-mensaje,
+.boton-eliminar,
+.boton-volver {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: 50px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-family: inherit;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        transform .2s ease;
+}
+
+/* MODIFICAR Y MENSAJE */
+
+.boton-editar,
+.boton-mensaje {
+    background: #2563eb;
+
+    color: white;
+}
+
+.boton-editar:hover,
+.boton-mensaje:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+/* ELIMINAR */
+
+.boton-eliminar {
+    background: #dc2626;
+
+    color: white;
+}
+
+.boton-eliminar:hover {
+    background: #b91c1c;
+
+    transform: translateY(-2px);
+}
+
+/* VOLVER */
+
+.boton-volver {
+    background: #64748b;
+
+    color: white;
+}
+
+.boton-volver:hover {
+    background: #475569;
+
+    transform: translateY(-2px);
+}
+
+/* ACCIONES */
+
+.acciones-usuario {
+    margin-top: 1.5rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1rem;
+}
+
+.acciones-usuario form {
+    margin: 0;
+}
+
+/* ACCESIBILIDAD */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #2563eb;
+
+    outline-offset: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .contenedor-usuario {
+        padding: 1rem 1rem 140px;
+    }
+
+    .usuario-card {
+        padding: 1.5rem;
+    }
+
+    .usuario-imagen img {
+        width: 140px;
+
+        height: 140px;
+    }
+
+    .usuario-datos {
+        grid-template-columns: 1fr;
+    }
+}

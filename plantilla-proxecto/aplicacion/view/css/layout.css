@@ -1,0 +1,261 @@
+@import url('variables.css');
+
+/* =========================
+   HEADER
+========================= */
+
+.cabecera {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--altura-header);
+
+    background: var(--color-header);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: var(--z-header);
+}
+
+/* =========================
+   BRANDING
+========================= */
+
+.branding {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+}
+
+/* LOGO */
+
+.logo {
+
+    width: var(--tam-logo);
+    height: var(--tam-logo);
+
+    object-fit: contain;
+}
+
+/* TÍTULO */
+
+.titulo-app {
+
+    color: white;
+
+    font-family: white;
+
+    font-size: clamp(1.3rem, 4vw, 2rem);
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+/* =========================
+   MENÚ USUARIO
+========================= */
+
+.menu-usuario {
+
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+}
+
+/* BOTÓN */
+
+.boton-usuario {
+
+    background: transparent;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+/* ICONO */
+
+.icono-usuario {
+
+    width: var(--tam-avatar);
+    height: var(--tam-avatar);
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid white;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown-usuario {
+
+    position: absolute;
+
+    top: 70px;
+    right: 0;
+
+    width: 240px;
+
+    background: var(--color-dropdown-info);
+
+    color: var(--color-negro);
+
+    border-radius: var(--radio-dropdown);
+
+    overflow: hidden;
+
+    display: none;
+
+    flex-direction: column;
+
+    box-shadow: var(--sombra-media);
+}
+
+.dropdown-usuario.activo {
+
+    display: flex;
+}
+
+/* INFO */
+
+.usuario-info {
+
+    padding: var(--espaciado-md);
+
+    background: var(--color-dropdown-info);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+/* LINKS */
+
+.dropdown-usuario a {
+
+    padding: 14px 16px;
+
+    text-decoration: none;
+
+    color: var(--color-negro);
+
+    transition: var(--transicion-rapida);
+}
+
+.dropdown-usuario a:hover {
+
+    background: var(--color-dropdown-hover);
+}
+
+/* LOGOUT */
+
+.cerrar-sesion {
+
+    color: var(--color-cerrar-sesion) !important;
+
+    font-weight: 700;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-app {
+
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--altura-header);
+
+    background-color: var(--color-header);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 18px;
+
+    padding-right: 20px;
+
+    z-index: var(--z-header);
+}
+
+/* ICONOS */
+
+.social {
+
+    width: var(--tam-icono-social);
+    height: var(--tam-icono-social);
+
+    object-fit: contain;
+}
+
+body {
+
+    padding-top: var(--altura-header);
+}
+
+.form-logout {
+    margin: 0;
+}
+
+.form-logout button {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    background: none;
+    border: none;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    font-size: inherit;
+    font-family: inherit;
+
+    transition: var(--transicion-rapida);
+}
+
+.form-logout button:hover {
+    background: var(--color-dropdown-hover);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+
+    .icono-usuario {
+
+        width: var(--tam-avatar-mobile);
+        height: var(--tam-avatar-mobile);
+    }
+
+    .social {
+
+        width: var(--tam-icono-social-mobile);
+        height: var(--tam-icono-social-mobile);
+    }
+}
