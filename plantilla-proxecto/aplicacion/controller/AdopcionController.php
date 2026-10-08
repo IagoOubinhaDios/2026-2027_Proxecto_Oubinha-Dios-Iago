@@ -179,7 +179,8 @@ class AdopcionController extends Controller
             $usuario = UsuarioModel::getById($adopcion->getIdUsuario());
             $estado = EstadosAdopcionModel::getById($adopcion->getIdEstado());
 
-            $this->vista->showView("adopcion", [
+            $this->vista->showView("detalle", [
+                'tipo' => 'adopcion',
                 'adopcion' => $adopcion,
                 'animal' => $animal,
                 'refugio' => $refugio,
@@ -277,8 +278,9 @@ class AdopcionController extends Controller
             }
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => $animal,
                     'success' => 'Solicitud de adopción enviada correctamente'
                 ]
@@ -306,8 +308,9 @@ class AdopcionController extends Controller
 
             if (!$adopcion) {
                 $this->vista->showView(
-                    "adopcion",
+                    "detalle",
                     [
+                        'tipo' => 'adopcion',
                         'errores' => [
                             'La adopción no existe'
                         ]
@@ -350,8 +353,9 @@ class AdopcionController extends Controller
             $animal = AnimalModel::getById($adopcionActualizada->getIdAnimal());
 
             $this->vista->showView(
-                "adopcion",
+                "detalle",
                 [
+                    'tipo' => 'adopcion',
                     'adopcion' => $adopcionActualizada,
                     'animal' => $animal,
                     'refugio' => RefugioModel::getById($animal->getIdRefugio()),
@@ -365,8 +369,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->update() " . $th->getMessage());
 
             $this->vista->showView(
-                "adopcion",
+                "detalle",
                 [
+                    'tipo' => 'adopcion',
                     'errores' => [
                         'Error al actualizar la adopción'
                     ]
@@ -397,8 +402,9 @@ class AdopcionController extends Controller
 
             if (!AdopcionModel::delete($id)) {
                 $this->vista->showView(
-                    "adopcion",
+                    "detalle",
                     [
+                        'tipo' => 'adopcion',
                         'adopcion' => $adopcion,
                         'errores' => [
                             'No se pudo eliminar la adopción'

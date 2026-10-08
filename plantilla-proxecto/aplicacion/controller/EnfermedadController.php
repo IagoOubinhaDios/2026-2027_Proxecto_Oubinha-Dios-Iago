@@ -212,8 +212,9 @@ class EnfermedadController extends Controller
             }
 
             $this->vista->showView(
-                "enfermedad",
+                "detalle",
                 [
+                    'tipo' => 'enfermedad',
                     'enfermedad' => $enfermedad
                 ]
             );
@@ -258,8 +259,9 @@ class EnfermedadController extends Controller
 
             if (!EnfermedadModel::update($enfermedad)) {
                 $this->vista->showView(
-                    "enfermedad",
+                    "detalle",
                     [
+                        'tipo' => 'enfermedad',
                         'enfermedad' => $enfermedad,
                         'errores' => [
                             'No se pudo modificar la enfermedad'
@@ -270,8 +272,9 @@ class EnfermedadController extends Controller
             }
 
             $this->vista->showView(
-                "enfermedad",
+                "detalle",
                 [
+                    'tipo' => 'enfermedad',
                     'enfermedad' =>
                         EnfermedadModel::getById($id),
                     'success' =>
@@ -287,8 +290,9 @@ class EnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                "enfermedad",
+                "detalle",
                 [
+                    'tipo' => 'enfermedad',
                     'enfermedad' => $enfermedad,
                     'errores' => [
                         'Error al modificar enfermedad'
@@ -305,8 +309,9 @@ class EnfermedadController extends Controller
             if (!EnfermedadModel::delete($id)) {
 
                 $this->vista->showView(
-                    "enfermedad",
+                    "detalle",
                     [
+                        'tipo' => 'enfermedad',
                         'enfermedad' =>
                             EnfermedadModel::getById($id),
                         'errores' => [
@@ -336,8 +341,9 @@ class EnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                "enfermedad",
+                "detalle",
                 [
+                    'tipo' => 'enfermedad',
                     'enfermedad' =>
                         EnfermedadModel::getById($id),
                     'errores' => [

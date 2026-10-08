@@ -105,8 +105,9 @@ class AnimalController extends Controller
             }
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => $animal,
                     'refugios' => $refugios,
                     'estados' => $estados,
@@ -120,8 +121,9 @@ class AnimalController extends Controller
             error_log("AnimalController->show() " . $th->getMessage());
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => AnimalModel::getById($idAnimal),
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get(),
@@ -395,8 +397,9 @@ class AnimalController extends Controller
             if ($ok) {
 
                 $this->vista->showView(
-                    "animal",
+                    "detalle",
                     [
+                        'tipo' => 'animal',
                         'animal' => AnimalModel::getById($idAnimal),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),
@@ -410,7 +413,7 @@ class AnimalController extends Controller
                 exit;
             }
 
-            $this->vista->showView("animal", ['errores' => ['No se pudo modificar el animal']]);
+            $this->vista->showView("detalle", [ 'tipo' => 'animal', 'errores' => ['No se pudo modificar el animal']]);
 
         } catch (\Throwable $th) {
 
@@ -420,8 +423,9 @@ class AnimalController extends Controller
             );
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => AnimalModel::getById($idAnimal),
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get(),
@@ -479,8 +483,9 @@ class AnimalController extends Controller
             $animal = AnimalModel::getById($id);
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => $animal,
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get(),
@@ -500,8 +505,9 @@ class AnimalController extends Controller
             $animal = AnimalModel::getById($id);
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => $animal,
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get(),

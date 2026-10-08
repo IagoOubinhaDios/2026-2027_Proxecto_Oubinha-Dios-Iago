@@ -293,8 +293,9 @@ class ComentarioController extends Controller
             $usuario = UsuarioModel::getById($comentario->getIdUsuario());
 
             $this->vista->showView(
-                "comentario",
+                "detalle",
                 [
+                    'tipo' => 'comentario',
                     'comentario' => $comentario,
                     'animal' => $animal,
                     'usuario' => $usuario
@@ -350,8 +351,9 @@ class ComentarioController extends Controller
             if ($ok) {
 
                 $this->vista->showView(
-                    "comentario",
+                    "detalle",
                     [
+                        'tipo' => 'comentario',
                         'comentario' =>
                             ComentarioModel::getById($idComentario),
                         'animal' =>
@@ -371,8 +373,9 @@ class ComentarioController extends Controller
             }
 
             $this->vista->showView(
-                "comentario",
+                "detalle",
                 [
+                    'tipo' => 'comentario',
                     'comentario' =>
                         $comentarioActual,
                     'animal' =>
@@ -397,8 +400,9 @@ class ComentarioController extends Controller
             );
 
             $this->vista->showView(
-                "comentario",
+                "detalle",
                 [
+                    'tipo' => 'comentario',
                     'comentario' =>
                         ComentarioModel::getById($idComentario),
                     'animal' =>
@@ -426,8 +430,9 @@ class ComentarioController extends Controller
             if (!ComentarioModel::delete($idComentario)) {
 
                 $this->vista->showView(
-                    "comentario",
+                    "detalle",
                     [
+                        'tipo' => 'comentario',
                         'comentario' => $comentario,
                         'animal' =>
                             AnimalModel::getById(
@@ -465,8 +470,9 @@ class ComentarioController extends Controller
             );
 
             $this->vista->showView(
-                "comentario",
+                "detalle",
                 [
+                    'tipo' => 'comentario',
                     'comentario' =>
                         ComentarioModel::getById($idComentario),
                     'errores' => [

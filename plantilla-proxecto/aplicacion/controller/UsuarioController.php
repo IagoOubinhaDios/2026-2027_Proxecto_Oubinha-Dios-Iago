@@ -78,7 +78,7 @@ class UsuarioController extends Controller
                 );
                 return;
             }
-            $this->vista->showView("usuario", ["usuario" => $usuario]);
+            $this->vista->showView("detalle", [ 'tipo' => 'usuario', 'usuario' => $usuario]);
         } catch (\Throwable $th) {
             error_log("UsuarioController->show() " . $th->getMessage());
             $this->vista->showView(
@@ -223,8 +223,9 @@ class UsuarioController extends Controller
 
             if (!UsuarioModel::update($usuario)) {
                 $this->vista->showView(
-                    "usuario",
+                    "detalle",
                     [
+                        'tipo' => 'usuario',
                         'usuario' => $usuarioActual,
                         'errores' => [
                             'No se pudo actualizar el usuario'
@@ -241,8 +242,9 @@ class UsuarioController extends Controller
                 $_SESSION['usuario']['premium'] == $usuario->getPremium();
             }
             $this->vista->showView(
-                "usuario",
+                "detalle",
                 [
+                    'tipo' => 'usuario',
                     'usuario' => UsuarioModel::get($id_usuario),
                     'success' => 'Usuario actualizado correctamente'
                 ]
@@ -250,8 +252,9 @@ class UsuarioController extends Controller
         } catch (\Throwable $th) {
             error_log("UsuarioController->update() " . $th->getMessage());
             $this->vista->showView(
-                "usuario",
+                "detalle",
                 [
+                    'tipo' => 'usuario',
                     'usuario' => $usuarioActual,
                     'errores' => [
                         'Error al actualizar el usuario'
@@ -265,8 +268,9 @@ class UsuarioController extends Controller
         try {
             if (!UsuarioModel::delete($id_usuario)) {
                 $this->vista->showView(
-                    "usuario",
+                    "detalle",
                     [
+                        'tipo' => 'usuario',
                         'usuario' => UsuarioModel::getById($id_usuario),
                         'errores' => [
                             'No se pudo borrar el usuario'
@@ -314,8 +318,9 @@ class UsuarioController extends Controller
         } catch (\Throwable $th) {
             error_log("UsuarioController->destroy() " . $th->getMessage());
             $this->vista->showView(
-                "usuario",
+                "detalle",
                 [
+                    'tipo' => 'usuario',
                     'usuario' => UsuarioModel::getById($id_usuario),
                     'errores' => [
                         'Error al eliminar el usuario'

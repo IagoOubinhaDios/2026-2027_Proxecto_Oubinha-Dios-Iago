@@ -126,8 +126,9 @@ class MensajeController extends Controller
             );
 
             $this->vista->showView(
-                'mensaje',
+                "detalle",
                 [
+                    'tipo' => 'mensaje',
                     'mensaje' => $mensaje,
                     'usuario_manda' => $usuarioManda,
                     'usuario_recibe' => $usuarioRecibe
@@ -369,8 +370,9 @@ class MensajeController extends Controller
             if (!MensajeModel::delete($id)) {
 
                 $this->vista->showView(
-                    "mensaje",
+                    "detalle",
                     [
+                        'tipo' => 'mensaje',
                         'mensaje' => $mensaje,
                         'usuario_manda' =>
                             UsuarioModel::get(
@@ -410,6 +412,7 @@ class MensajeController extends Controller
             );
 
             $datos = [
+                'tipo' => 'mensaje',
                 'errores' => [
                     'Error al eliminar el mensaje'
                 ]
@@ -431,7 +434,7 @@ class MensajeController extends Controller
             }
 
             $this->vista->showView(
-                "mensaje",
+                "detalle",
                 $datos
             );
         }
