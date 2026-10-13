@@ -48,8 +48,9 @@ class AnimalController extends Controller
             $estados = EstadosAnimalModel::get();
 
             $this->vista->showView(
-                "lista_animales",
+                "listado",
                 [
+                    'tipo' => 'animales',
                     'animales' => $animales,
                     'refugios' => $refugios,
                     'estados' => $estados
@@ -61,8 +62,9 @@ class AnimalController extends Controller
             error_log("AnimalController->index() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_animales",
+                "listado",
                 [
+                    'tipo' => 'animales',
                     'animales' => [],
                     'refugios' => [],
                     'estados' => [],
@@ -92,9 +94,12 @@ class AnimalController extends Controller
             if (!$animal) {
 
                 $this->vista->showView(
-                    "lista_animales",
+                    "listado",
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
+                        'refugios' => RefugioModel::getFilter(),
+                        'estados' => EstadosAnimalModel::get(),
                         'errores' => [
                             'Animal no encontrado'
                         ]
@@ -324,8 +329,9 @@ class AnimalController extends Controller
 
             } else {
                 $this->vista->showView(
-                    "lista_animales",
+                    "listado",
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),
@@ -370,8 +376,7 @@ class AnimalController extends Controller
                     $nombreArchivo;
 
                 if (move_uploaded_file($nombreTmp, $rutaDestino)) {
-
-                    $fotografia = "animales/" . $nombreArchivo;
+                    $fotografia = $nombreArchivo;
                 }
             }
 
@@ -413,7 +418,7 @@ class AnimalController extends Controller
                 exit;
             }
 
-            $this->vista->showView("detalle", [ 'tipo' => 'animal', 'errores' => ['No se pudo modificar el animal']]);
+            $this->vista->showView("detalle", ['tipo' => 'animal', 'errores' => ['No se pudo modificar el animal']]);
 
         } catch (\Throwable $th) {
 
@@ -451,8 +456,9 @@ class AnimalController extends Controller
                 $errores[] = "ID de animal inválido";
 
                 $this->vista->showView(
-                    "lista_animales",
+                    "listado",
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),
@@ -466,8 +472,9 @@ class AnimalController extends Controller
             if (AnimalModel::delete($id)) {
 
                 $this->vista->showView(
-                    "lista_animales",
+                    "listado",
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),

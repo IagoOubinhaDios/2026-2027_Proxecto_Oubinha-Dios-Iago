@@ -30,8 +30,9 @@ class FavoritoController extends Controller
 
             if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id'] !== $idUsuario) {
                 $this->vista->showView(
-                    'lista_animales',
+                    'listado',
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),
@@ -46,8 +47,9 @@ class FavoritoController extends Controller
             $favoritos = FavoritoModel::getByUsuarioId($idUsuario);
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' => $favoritos
                 ]
             );
@@ -60,8 +62,9 @@ class FavoritoController extends Controller
             );
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' => [],
                     'errores' => [
                         'Error al cargar favoritos'
@@ -132,8 +135,9 @@ class FavoritoController extends Controller
                 );
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' => $registros
                 ]
             );
@@ -146,8 +150,9 @@ class FavoritoController extends Controller
             );
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' => [],
                     'errores' => [
                         'Error al mostrar favoritos'
@@ -175,8 +180,9 @@ class FavoritoController extends Controller
             if (!$animal) {
 
                 $this->vista->showView(
-                    "lista_animales",
+                    "listado",
                     [
+                        'tipo' => 'animales',
                         'animales' =>
                             AnimalModel::getFilter(),
                         'errores' => [
@@ -196,8 +202,9 @@ class FavoritoController extends Controller
             ) {
 
                 $this->vista->showView(
-                    "animal",
+                    "detalle",
                     [
+                        'tipo' => 'animal',
                         'animal' => $animal,
                         'success' => 
                             'El animal ya está en favoritos'
@@ -218,8 +225,9 @@ class FavoritoController extends Controller
             if (!FavoritoModel::add($favorito)) {
 
                 $this->vista->showView(
-                    "animal",
+                    "detalle",
                     [
+                        'tipo' => 'animal',
                         'animal' => $animal,
                         'errores' => [
                             'No se pudo añadir a favoritos'
@@ -231,8 +239,9 @@ class FavoritoController extends Controller
             }
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' => $animal,
                     'success' => 'Añadido a favoritos correctamente'
                     
@@ -247,8 +256,9 @@ class FavoritoController extends Controller
             );
 
             $this->vista->showView(
-                "animal",
+                "detalle",
                 [
+                    'tipo' => 'animal',
                     'animal' =>
                         AnimalModel::getById($idAnimal),
                     'errores' => [
@@ -280,8 +290,9 @@ class FavoritoController extends Controller
             ) {
 
                 $this->vista->showView(
-                    'lista_favoritos',
+                    'listado',
                     [
+                        'tipo' => 'favoritos',
                         'animales' =>
                             FavoritoModel::getByUsuarioId(
                                 $idUsuario
@@ -296,8 +307,9 @@ class FavoritoController extends Controller
             }
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' =>
                         FavoritoModel::getByUsuarioId(
                             $idUsuario
@@ -314,8 +326,9 @@ class FavoritoController extends Controller
             );
 
             $this->vista->showView(
-                'lista_favoritos',
+                'listado',
                 [
+                    'tipo' => 'favoritos',
                     'animales' =>
                         FavoritoModel::getByUsuarioId(
                             $_SESSION['usuario']['id']

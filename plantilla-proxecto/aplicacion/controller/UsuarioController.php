@@ -32,15 +32,17 @@ class UsuarioController extends Controller
             $usuarios = UsuarioModel::getFilter($filters);
             if ($usuarios !== null) {
                 $this->vista->showView(
-                    "lista_usuarios",
+                    "listado",
                     [
+                        'tipo' => 'usuarios',
                         'usuarios' => $usuarios
                     ]
                 );
             } else {
                 $this->vista->showView(
-                    "lista_usuarios",
+                    "listado",
                     [
+                        'tipo' => 'usuarios',
                         'usuarios' => [],
                         'errores' => [
                             'No se pudieron cargar los usuarios'
@@ -51,8 +53,9 @@ class UsuarioController extends Controller
         } catch (\Throwable $th) {
             error_log("UsuarioController->index() " . $th->getMessage());
             $this->vista->showView(
-                "lista_usuarios",
+                "listado",
                 [
+                    'tipo' => 'usuarios',
                     'usuarios' => [],
                     'errores' => [
                         'Error al cargar los usuarios'
@@ -68,8 +71,9 @@ class UsuarioController extends Controller
             $usuario = UsuarioModel::get($id_usuario);
             if (!$usuario) {
                 $this->vista->showView(
-                    "lista_usuarios",
+                    "listado",
                     [
+                        'tipo' => 'usuarios',
                         'usuarios' => UsuarioModel::getFilter(),
                         'errores' => [
                             'Usuario no encontrado'
@@ -82,8 +86,9 @@ class UsuarioController extends Controller
         } catch (\Throwable $th) {
             error_log("UsuarioController->show() " . $th->getMessage());
             $this->vista->showView(
-                "lista_usuarios",
+                "listado",
                 [
+                    'tipo' => 'usuarios',
                     'usuarios' => UsuarioModel::getFilter(),
                     'errores' => [
                         'Error al buscar usuario'
@@ -172,8 +177,9 @@ class UsuarioController extends Controller
             $usuarioActual = UsuarioModel::get($id_usuario);
             if (!$usuarioActual) {
                 $this->vista->showView(
-                    "lista_usuarios",
+                    "listado",
                     [
+                        'tipo' => 'usuarios',
                         'usuarios' => UsuarioModel::getFilter(),
                         'errores' => [
                             'Usuario no encontrado'
@@ -307,8 +313,9 @@ class UsuarioController extends Controller
                     return;
                 }
                 $this->vista->showView(
-                    "lista_usuarios",
+                    "listado",
                     [
+                        'tipo' => 'usuarios',
                         'usuarios' => UsuarioModel::getFilter(),
                         'success' => 'Usuario eliminado correctamente'
                     ]

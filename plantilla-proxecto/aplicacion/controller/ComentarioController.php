@@ -36,8 +36,9 @@ class ComentarioController extends Controller
             if ($registros !== null && $animal !== null) {
 
                 $this->vista->showView(
-                    'lista_comentarios',
+                    'listado',
                     [
+                        'tipo' => 'comentarios',
                         'comentarios' => $registros,
                         'animal' => $animal
                     ]
@@ -46,8 +47,9 @@ class ComentarioController extends Controller
             } else {
 
                 $this->vista->showView(
-                    'lista_comentarios',
+                    'listado',
                     [
+                        'tipo' => 'comentarios',
                         'comentarios' => [],
                         'animal' => AnimalModel::getById($idAnimal),
                         'errores' => [
@@ -66,8 +68,9 @@ class ComentarioController extends Controller
             );
 
             $this->vista->showView(
-                'lista_comentarios',
+                'listado',
                 [
+                    'tipo' => 'comentarios',
                     'comentarios' => [],
                     'animal' => AnimalModel::getById($idAnimal),
                     'errores' => [
@@ -174,8 +177,9 @@ class ComentarioController extends Controller
             } else {
 
                 $this->vista->showView(
-                    "lista_comentarios",
+                    'listado',
                     [
+                        'tipo' => 'comentarios',
                         'comentarios' =>
                             ComentarioModel::getByAnimal($id_animal),
                         'animal' =>
@@ -235,8 +239,9 @@ class ComentarioController extends Controller
             }
 
             $this->vista->showView(
-                "lista_comentarios",
+                'listado',
                 [
+                    'tipo' => 'comentarios',
                     'comentarios' =>
                         ComentarioModel::getByAnimal($idAnimal),
                     'animal' =>
@@ -275,8 +280,9 @@ class ComentarioController extends Controller
             if (!$comentario) {
 
                 $this->vista->showView(
-                    "lista_comentarios",
+                    'listado',
                     [
+                        'tipo' => 'comentarios',
                         'comentarios' =>
                             ComentarioModel::getByAnimal($idAnimal),
                         'animal' =>
@@ -310,8 +316,9 @@ class ComentarioController extends Controller
             );
 
             $this->vista->showView(
-                "lista_comentarios",
+                'listado',
                 [
+                    'tipo' => 'comentarios',
                     'comentarios' =>
                         ComentarioModel::getByAnimal($idAnimal),
                     'errores' => [
@@ -451,8 +458,9 @@ class ComentarioController extends Controller
             }
 
             $this->vista->showView(
-                "lista_comentarios",
+                'listado',
                 [
+                    'tipo' => 'comentarios',
                     'comentarios' =>
                         ComentarioModel::getByAnimal($comentario->getIdAnimal()),
                     'animal' =>

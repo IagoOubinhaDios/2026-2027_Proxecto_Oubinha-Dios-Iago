@@ -1,8 +1,7 @@
-@import url("variables.css");
 
-/* =========================
-   BODY
-========================= */
+/* ================================
+   CONFIGURACIÓN GENERAL DEL LISTADO
+================================ */
 
 body {
     width: min(1200px, 95%);
@@ -13,507 +12,426 @@ body {
     line-height: 1.5;
 }
 
-/* =========================
-   FORMULARIO
-========================= */
-
-form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    justify-content: center;
-    margin-bottom: 2.5rem;
-}
-
-form input,
-form select,
-form button {
-    padding: 0.8rem 1rem;
-    border-radius: 10px;
-    font-size: 1rem;
-}
-
-/* Inputs */
-
-form input,
-form select {
-    min-width: 180px;
-    border: 1px solid #d1d5db;
-    background-color: white;
-    color: #111827;
-}
-
-/* Focus accesible */
-
-form input:focus,
-form select:focus,
-form button:focus {
-    outline: 3px solid #93c5fd;
-    outline-offset: 2px;
-}
-
-/* Botón */
-
-form button {
-    border: none;
-    background-color: #2563eb;
-    color: white;
-    font-weight: 600;
-    cursor: pointer;
-    transition:
-        background-color 0.2s ease,
-        transform 0.2s ease;
-}
-
-form button:hover {
-    background-color: #1d4ed8;
-}
-
-form button:active {
-    transform: scale(0.98);
-}
-
-/* =========================
-   CONTENEDOR
-========================= */
-
 .listado {
     width: min(1200px, 95%);
     margin: 0 auto;
     padding: var(--espaciado-lg) var(--espaciado-sm) var(--padding-footer);
+    box-sizing: border-box;
 }
-
-/* =========================
-   CABECERA
-========================= */
 
 .cabecera-listado {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: var(--espaciado-sm);
-
-    margin-bottom: var(--espaciado-lg);
+    text-align: center;
+    margin-bottom: 2rem;
 }
 
 .titulo-pagina {
+    margin: 0;
     color: var(--color-titulo);
-
-    font-family: var(--fuente-h1);
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 800;
-
     text-align: center;
 }
 
-/* =========================
-   GRID
-========================= */
+p {
+    font-weight: 500px;
+}
+
+/* ================================
+   FORMULARIOS DE FILTROS
+================================ */
+
+.formulario-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.formulario-filtros .campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 150px;
+}
+
+.formulario-filtros label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--color-texto);
+}
+
+.formulario-filtros input,
+.formulario-filtros select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #333;
+    font: inherit;
+}
+
+.formulario-filtros input:focus,
+.formulario-filtros select:focus {
+    outline: 2px solid var(--color-principal, #3498db);
+    outline-offset: 2px;
+}
+
+.formulario-filtros button {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.formulario-filtros button:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   CUADRÍCULAS DE TARJETAS
+================================ */
 
 .grid-listado {
     display: grid;
-
-    grid-template-columns:
-        repeat(
-            auto-fit,
-            minmax(260px, 1fr)
-        );
-
-    gap: var(--espaciado-md);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
 }
-
-/* =========================
-   TARJETAS
-========================= */
-
-/* GRID */
 
 .tarjetas-grid {
     display: grid;
-
-    grid-template-columns:
-        repeat(
-            auto-fit,
-            minmax(260px, 260px)
-        );
-
+    grid-template-columns: repeat(auto-fit, 260px);
     justify-content: center;
-
-    gap: var(--espaciado-md);
+    align-items: stretch;
+    gap: 1.5rem;
 }
 
-/* TARJETAS */
+/* ================================
+   TARJETAS GENERALES
+================================ */
 
 .tarjeta-listado {
-    width: 260px;
-
-    min-height: 250px;
-    height: auto;
-
-    background: var(--color-tarjeta);
-
-    border-radius: var(--radio-mediano);
-
-    overflow: hidden;
-
-    box-shadow: var(--sombra-tarjeta);
-
-    cursor: pointer;
-
-    transition:
-        transform var(--transicion-rapida),
-        box-shadow var(--transicion-rapida);
-
     display: flex;
     flex-direction: column;
+    width: 260px;
+    min-height: 250px;
+    height: auto;
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    box-shadow: 0 3px 10px rgb(0 0 0 / 10%);
+    cursor: pointer;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .tarjeta-listado:hover {
-    transform: translateY(-5px);
-
-    box-shadow: var(--sombra-media);
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgb(0 0 0 / 15%);
 }
 
 .tarjeta-listado:focus-within {
-    outline: 3px solid #93c5fd;
+    outline: 2px solid var(--color-principal, #3498db);
     outline-offset: 3px;
 }
 
-.tarjeta-mensaje {
-    width: 100%;
-
-    min-height: 250px;
-    height: auto;
+.tarjeta-listado.sin-imagen {
+    padding: 1.2rem;
 }
-
-/* =========================
-   IMAGEN
-========================= */
 
 .imagen-contenedor {
     width: 100%;
     height: 220px;
-
     overflow: hidden;
+    flex-shrink: 0;
 }
 
 .imagen-contenedor img {
+    display: block;
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
-    display: block;
 }
 
-/* =========================
-   CONTENIDO
-========================= */
-
+.tarjeta-listado .nombre,
 .nombre {
-    margin: var(--espaciado-sm) var(--espaciado-sm) var(--espaciado-xs);
-
-    font-family: var(--fuente-h1);
+    margin: 0.8rem 1rem 0.4rem;
+    color: var(--color-texto);
     font-size: 1.3rem;
     font-weight: 700;
-
-    color: var(--color-texto);
+    overflow-wrap: anywhere;
 }
 
 .detalle,
 .detalle-secundario {
-    margin: 0.25rem var(--espaciado-sm);
-
-    font-family: var(--fuente-principal);
+    margin: 0.25rem 1rem;
+    color: var(--color-texto-secundario, #666);
     font-size: 0.95rem;
-
-    color: var(--color-texto-secundario);
+    overflow-wrap: anywhere;
 }
 
-/* =========================
-   ENLACES DE TEXTO
-========================= */
+.detalle:last-child,
+.detalle-secundario:last-child {
+    margin-bottom: 1rem;
+}
+
+/* Enlaces dentro de los listados */
 
 .listado p a {
-    color: var(--color-primario);
-
+    color: var(--color-principal, #3498db);
     text-decoration: none;
-
-    font-weight: 600;
 }
 
 .listado p a:hover {
     text-decoration: underline;
 }
 
-.listado p a:focus {
-    outline: 3px solid var(--color-info-borde);
-    outline-offset: 2px;
-}
-
-/* =========================
-   BOTONES INFERIORES
-========================= */
-
 .enlaces {
-    margin-top: 3rem;
-
     display: flex;
-    justify-content: center;
     flex-wrap: wrap;
-
-    gap: var(--espaciado-sm);
-}
-
-.enlaces a {
-    display: flex;
     justify-content: center;
     align-items: center;
-
-    min-height: var(--altura-boton);
-
-    padding: 0.8rem 1.5rem;
-
-    background: var(--color-primario);
-    color: white;
-
-    border-radius: var(--radio-pequeno);
-
-    font-family: var(--fuente-principal);
-    font-weight: 600;
-
-    text-decoration: none;
-
-    transition: background var(--transicion-normal);
+    gap: 1rem;
+    margin-top: 2rem;
 }
 
-.enlaces a:hover {
-    background: var(--color-primario-hover);
-}
-
-.enlaces a:focus {
-    outline: 3px solid var(--color-info-borde);
-    outline-offset: 2px;
-}
-
-/* =========================
-   USUARIOS
-========================= */
-
-/* GRID */
-
-.usuarios-grid {
-    display: grid;
-
-    grid-template-columns:
-        repeat(
-            auto-fit,
-            minmax(260px, 260px)
-        );
-
-    justify-content: center;
-
-    gap: var(--espaciado-md);
-}
-
-/* TARJETA */
-
-.usuario-card {
-    width: 260px;
-
-    min-height: 420px;
-    max-height: 420px;
-
-    background: var(--color-tarjeta);
-
-    border-radius: var(--radio-mediano);
-
-    overflow: hidden;
-
-    box-shadow: var(--sombra-tarjeta);
-
-    display: flex;
-    flex-direction: column;
-
-    transition:
-        transform var(--transicion-rapida),
-        box-shadow var(--transicion-rapida);
-}
-
-.usuario-card:hover {
-    transform: translateY(-5px);
-
-    box-shadow: var(--sombra-media);
-}
-
-.usuario-card:focus-within {
-    outline: 3px solid #93c5fd;
-    outline-offset: 3px;
-}
-
-/* IMAGEN */
-
-.usuario-imagen {
-    width: 100%;
-    height: 220px;
-
-    object-fit: cover;
-
-    display: block;
-}
-
-/* NOMBRE */
-
-.usuario-card h2 {
-    margin:
-        var(--espaciado-sm)
-        var(--espaciado-sm)
-        var(--espaciado-xs);
-
-    font-family: var(--fuente-h1);
-    font-size: 1.3rem;
-    font-weight: 700;
-
-    color: var(--color-texto);
-
-    text-align: left;
-}
-
-/* INFORMACIÓN */
-
-.usuario-info {
-    margin: 0.25rem var(--espaciado-sm);
-
-    font-family: var(--fuente-principal);
-    font-size: 0.95rem;
-
-    color: var(--color-texto-secundario);
-}
-
-.usuario-info strong {
-    color: var(--color-texto);
-}
-
-/* BOTONES */
-
-.acciones-usuario {
-    margin-top: auto;
-
-    display: flex;
-    flex-direction: column;
-
-    gap: 0.5rem;
-
-    padding: var(--espaciado-sm);
-}
-
-.acciones-usuario a {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    min-height: var(--altura-boton);
-
-    padding: 0.8rem 1rem;
-
-    border-radius: var(--radio-pequeno);
-
-    text-decoration: none;
-
-    font-weight: 600;
-
-    color: white;
-
-    transition:
-        background var(--transicion-normal),
-        transform var(--transicion-rapida);
-}
-
-.boton-ver, .boton-mensaje {
-    background: var(--color-primario);
-}
-
-.boton-ver:hover, .boton-mensaje:hover {
-    background: var(--color-primario-hover);
-}
-
-/* =========================
-   SIN RESULTADOS
-========================= */
-
-.mensaje-vacio {
-    width: 100%;
-    display: block;
-    background-color: white;
-    text-align: center;
-    padding: 1rem;
+.enlaces a,
+.boton-ver,
+.boton-mensaje {
+    display: inline-block;
     box-sizing: border-box;
-    border-radius: var(--radio-mediano);
-    box-shadow: var(--sombra-tarjeta);
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: filter 0.2s ease;
 }
 
-/* =========================
-   MENSAJES
-========================= */
+.enlaces a:hover,
+.boton-ver:hover,
+.boton-mensaje:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   FORMULARIOS DE ACCIONES EN TARJETAS
+================================ */
+
+.formulario-accion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+    padding: 0 1rem;
+}
+
+.formulario-accion button {
+    padding: 0.6rem 0.9rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.formulario-accion button:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   TARJETAS DE MENSAJES Y COMENTARIOS
+================================ */
 
 .tarjetas-mensajes {
     display: flex;
     flex-direction: column;
-
-    gap: var(--espaciado-md);
-
     width: 100%;
+    gap: 1rem;
 }
 
 .tarjetas-mensajes .tarjeta-listado {
     width: 100%;
     max-width: none;
-
     min-height: auto;
     height: auto;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
 
-    padding: var(--espaciado-md);
-
-    overflow-wrap: break-word;
-    word-break: break-word;
+.tarjetas-mensajes .tarjeta-listado .nombre {
+    margin: 0 0 0.5rem;
 }
 
 .tarjetas-mensajes .detalle {
-    margin-bottom: var(--espaciado-md);
-
+    margin: 0.4rem 0;
     line-height: 1.6;
-
     color: var(--color-texto);
+    overflow-wrap: anywhere;
 }
 
-/* =========================
+.tarjetas-mensajes .formulario-accion {
+    padding: 0;
+}
+
+/* ================================
+   TARJETAS DE USUARIOS
+================================ */
+
+.tarjetas-usuarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 260px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+.tarjetas-usuarios .tarjeta-listado {
+    width: 260px;
+    min-height: 420px;
+    height: 500px;
+}
+
+.tarjetas-usuarios .imagen-contenedor {
+    height: 220px;
+}
+
+.tarjetas-usuarios .nombre {
+    margin: 0.8rem 1rem 0.4rem;
+    font-size: 1.2rem;
+}
+
+.tarjetas-usuarios .usuario-info {
+    padding: 0 1rem;
+}
+
+.tarjetas-usuarios .usuario-info p {
+    margin: 0.35rem 0;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.acciones-usuario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: auto;
+    padding: 1rem;
+}
+
+.acciones-usuario a {
+    display: block;
+    padding: 0.65rem 0.8rem;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.acciones-usuario a:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   MENSAJES DE LISTADO VACÍO
+================================ */
+
+.mensaje-vacio,
+.sin-resultados {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #fff;
+    color: var(--color-texto);
+    text-align: center;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+/* ================================
    RESPONSIVE
-========================= */
+================================ */
 
 @media (max-width: 768px) {
-
-    .tarjetas-grid {
-        grid-template-columns:
-            repeat(
-                auto-fit,
-                minmax(260px, 260px)
-            );
+    .listado {
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
     }
 
-    .tarjeta-listado {
-        min-height: auto;
-        max-height: none;
+    .formulario-filtros {
+        align-items: stretch;
+        flex-direction: column;
     }
 
-    .imagen-contenedor {
+    .formulario-filtros .campo-filtro {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tarjetas-grid,
+    .tarjetas-usuarios {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 260px));
+    }
+
+    .tarjeta-listado,
+    .tarjetas-usuarios .tarjeta-listado {
+        width: 100%;
+    }
+
+    .tarjeta-listado .imagen-contenedor {
         height: 200px;
     }
 
-    .tarjeta-listado .nombre {
-        font-size: 1.3rem;
+    .tarjetas-mensajes .tarjeta-listado {
+        width: 100%;
     }
 
-    .tarjetas-mensajes {
-        grid-template-columns: 1fr;
+    .enlaces {
+        flex-direction: column;
+    }
+
+    .enlaces a {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 400px) {
+    .tarjetas-grid,
+    .tarjetas-usuarios {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tarjeta-listado,
+    .tarjetas-usuarios .tarjeta-listado {
+        width: 100%;
+    }
+
+    .tarjetas-usuarios .tarjeta-listado {
+        height: auto;
+        min-height: 420px;
     }
 }

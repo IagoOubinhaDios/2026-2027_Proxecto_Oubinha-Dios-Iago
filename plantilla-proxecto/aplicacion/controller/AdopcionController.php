@@ -36,16 +36,18 @@ class AdopcionController extends Controller
 
             if ($adopciones !== null) {
                 $this->vista->showView(
-                    "lista_adopciones",
+                    "listado",
                     [
+                        'tipo' => 'adopciones',
                         'adopciones' => $adopciones,
                         'estados' => EstadosAdopcionModel::get(),
                     ]
                 );
             } else {
                 $this->vista->showView(
-                    "lista_adopciones",
+                    "listado",
                     [
+                        'tipo' => 'adopciones',
                         'adopciones' => [],
                         'estados' => EstadosAdopcionModel::get(),
                         'errores' => [
@@ -59,8 +61,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->index() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => [],
                     'estados' => EstadosAdopcionModel::get(),
                     'errores' => [
@@ -78,8 +81,9 @@ class AdopcionController extends Controller
 
             if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id_refugio'] !== $animal->getIdRefugio()) {
                 $this->vista->showView(
-                    'lista_animales',
+                    'listado',
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAdopcionModel::get(),
@@ -94,8 +98,9 @@ class AdopcionController extends Controller
             $adopciones = AdopcionModel::getByIdAnimal($idAnimal);
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => $adopciones
                 ]
             );
@@ -104,8 +109,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->listarAdopcionesAnimal() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => [],
                     'errores' => [
                         'Error al cargar las solicitudes de adopción del animal'
@@ -120,8 +126,9 @@ class AdopcionController extends Controller
         try {
             if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id_refugio'] !== $idRefugio) {
                 $this->vista->showView(
-                    'lista_animales',
+                    'listado',
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAdopcionModel::get(),
@@ -136,16 +143,17 @@ class AdopcionController extends Controller
             $adopciones = AdopcionModel::getByIdRefugio($idRefugio);
 
             $this->vista->showView(
-                "lista_adopciones",
-                ['adopciones' => $adopciones]
+                "listado",
+                ['tipo' => 'adopciones', 'adopciones' => $adopciones]
             );
 
         } catch (\Throwable $th) {
             error_log("AdopcionController->listarAdopcionesRefugio() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => [],
                     'errores' => [
                         'Error al cargar las solicitudes de adopción del refugio'
@@ -162,8 +170,9 @@ class AdopcionController extends Controller
 
             if ($adopcion === null) {
                 $this->vista->showView(
-                    "lista_adopciones",
+                    "listado",
                     [
+                        'tipo' => 'adopciones',
                         'adopciones' => AdopcionModel::getFilter(),
                         'errores' => [
                             'Solicitud de adopción no encontrada'
@@ -192,8 +201,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->show() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => AdopcionModel::getFilter(),
                     'errores' => [
                         'Error al mostrar la solicitud de adopción'
@@ -210,8 +220,9 @@ class AdopcionController extends Controller
 
             if (!$animal) {
                 $this->vista->showView(
-                    "lista_animales",
+                    'listado',
                     [
+                        'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'errores' => [
                             'Animal no válido'
@@ -230,8 +241,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->create() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_animales",
+                'listado',
                 [
+                    'tipo' => 'animales',
                     'animales' => AnimalModel::getFilter(),
                     'errores' => [
                         'Error al cargar el formulario de adopción'
@@ -387,8 +399,9 @@ class AdopcionController extends Controller
 
             if (!$adopcion) {
                 $this->vista->showView(
-                    "lista_adopciones",
+                    "listado",
                     [
+                        'tipo' => 'adopciones',
                         'adopciones' => AdopcionModel::getFilter(),
                         'errores' => [
                             'La adopción no existe'
@@ -414,8 +427,9 @@ class AdopcionController extends Controller
                 return;
             } else {
                 $this->vista->showView(
-                    "lista_adopciones",
+                    "listado",
                     [
+                        'tipo' => 'adopciones',
                         'adopciones' => AdopcionModel::getByIdRefugio($animal->getIdRefugio()),
                         'success' => 'Adopción eliminada correctamente'
                     ]
@@ -426,8 +440,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->delete() " . $th->getMessage());
 
             $this->vista->showView(
-                "lista_adopciones",
+                "listado",
                 [
+                    'tipo' => 'adopciones',
                     'adopciones' => AdopcionModel::getFilter(),
                     'errores' => [
                         'Error al eliminar la adopción'

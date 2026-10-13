@@ -16,17 +16,6 @@ class EnfermedadController extends Controller
         $this->request = new Request();
     }
 
-    // public function index()
-    // {
-    //     try {
-    //         $enfermedades = EnfermedadModel::getFilter();
-    //         Response::json(array_map(fn($e) => $e->toArray(), $enfermedades), 200);
-    //     } catch (\Throwable $th) {
-    //         error_log("EnfermedadController->index() " . $th->getMessage());
-    //         Response::serverError();
-    //     }
-    // }
-
     public function index()
     {
         try {
@@ -41,8 +30,9 @@ class EnfermedadController extends Controller
                 EnfermedadModel::getFilter($filters);
 
             $this->vista->showView(
-                "lista_enfermedades",
+                "listado",
                 [
+                    'tipo' => 'enfermedades',
                     'enfermedades' => $enfermedades
                 ]
             );
@@ -55,8 +45,9 @@ class EnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                "lista_enfermedades",
+                "listado",
                 [
+                    'tipo' => 'enfermedades',
                     'enfermedades' => [],
                     'errores' => [
                         'Error al cargar enfermedades'
@@ -112,8 +103,9 @@ class EnfermedadController extends Controller
                 return;
             } else {
                 $this->vista->showView(
-                    "lista_enfermedades",
+                    "listado",
                     [
+                        'tipo' => 'enfermedades',
                         'enfermedades' =>
                             EnfermedadModel::getFilter(),
                         'success' =>
@@ -178,8 +170,9 @@ class EnfermedadController extends Controller
         }
 
         $this->vista->showView(
-            "lista_enfermedades",
+            "listado",
             [
+                'tipo' => 'enfermedades',
                 'enfermedades' =>
                     EnfermedadModel::getFilter(),
                 'success' =>
@@ -198,8 +191,9 @@ class EnfermedadController extends Controller
             if (!$enfermedad) {
 
                 $this->vista->showView(
-                    "lista_enfermedades",
+                    "listado",
                     [
+                        'tipo' => 'enfermedades',
                         'enfermedades' =>
                             EnfermedadModel::getFilter(),
                         'errores' => [
@@ -227,8 +221,9 @@ class EnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                "lista_enfermedades",
+                "listado",
                 [
+                    'tipo' => 'enfermedades',
                     'enfermedades' =>
                         EnfermedadModel::getFilter(),
                     'errores' => [
@@ -324,8 +319,9 @@ class EnfermedadController extends Controller
             }
 
             $this->vista->showView(
-                "lista_enfermedades",
+                "listado",
                 [
+                    'tipo' => 'enfermedades',
                     'enfermedades' =>
                         EnfermedadModel::getFilter(),
                     'success' =>

@@ -31,8 +31,9 @@ class AuthController extends Controller
         if (isset($_SESSION['usuario'])) {
 
             $this->vista->showView(
-                "lista_animales",
+                "listado",
                 [
+                    'tipo' => 'animales',
                     'animales' => AnimalModel::getFilter(),
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get()
@@ -164,8 +165,9 @@ class AuthController extends Controller
         $estados = EstadosAnimalModel::get();
 
         $this->vista->showView(
-            "lista_animales",
+            "listado",
             [
+                'tipo' => 'animales',
                 'animales' => $animales,
                 'refugios' => $refugios,
                 'estados' => $estados
