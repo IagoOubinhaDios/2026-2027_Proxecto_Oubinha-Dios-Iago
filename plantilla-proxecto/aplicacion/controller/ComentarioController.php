@@ -139,8 +139,9 @@ class ComentarioController extends Controller
                     AnimalModel::getById($id_animal);
 
                 $this->vista->showView(
-                    "formulario_add_comentario",
+                    "formulario",
                     [
+                        'tipo' => 'comentario',
                         'errores' => $errores,
                         'animal' => $animal
                     ]
@@ -163,8 +164,9 @@ class ComentarioController extends Controller
                 $animal = AnimalModel::getById($id_animal);
 
                 $this->vista->showView(
-                    "formulario_add_comentario",
+                    "formulario",
                     [
+                        'tipo' => 'comentario',
                         'animal' => $animal,
                         'errores' => [
                             'No se pudo añadir el comentario'
@@ -196,8 +198,9 @@ class ComentarioController extends Controller
                 AnimalModel::getById($id_animal);
 
             $this->vista->showView(
-                "formulario_add_comentario",
+                "formulario",
                 [
+                    'tipo' => 'comentario',
                     'animal' => $animal
                 ]
             );
@@ -225,8 +228,9 @@ class ComentarioController extends Controller
             if (!$ok) {
 
                 $this->vista->showView(
-                    "formulario_add_comentario",
+                    "formulario",
                     [
+                        'tipo' => 'comentario',
                         'animal' =>
                             AnimalModel::getById($idAnimal),
                         'errores' => [
@@ -259,8 +263,9 @@ class ComentarioController extends Controller
             );
 
             $this->vista->showView(
-                "formulario_add_comentario",
+                "formulario",
                 [
+                    'tipo' => 'comentario',
                     'animal' =>
                         AnimalModel::getById($idAnimal),
                     'errores' => [

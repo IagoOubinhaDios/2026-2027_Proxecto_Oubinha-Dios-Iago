@@ -109,7 +109,6 @@ switch ($tipo) {
         break;
 
     case 'refugio':
-        
         if (!$refugio) {
             header("Location: /refugios");
             exit();

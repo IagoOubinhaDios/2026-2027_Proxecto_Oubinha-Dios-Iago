@@ -6,6 +6,9 @@ use core\Request;
 use core\Response;
 use model\MensajeModel;
 use model\UsuarioModel;
+use model\AnimalModel;
+use model\RefugioModel;
+use model\EstadosAnimalModel;
 use model\vo\MensajeVo;
 use Exception;
 
@@ -30,12 +33,19 @@ class MensajeController extends Controller
     {
         try {
 
+            $registros =
+                MensajeModel::getByUsuarioRecibe(
+                    $id_usuario
+                );
+
             if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id'] !== $id_usuario) {
                 $this->vista->showView(
                     'listado',
                     [
-                        'tipo' => 'mensajes',
-                        'mensajes' => [],
+                        'tipo' => 'animales',
+                        'animales' => AnimalModel::getFilter(),
+                        'refugios' => RefugioModel::getFilter(),
+                        'estados' => EstadosAnimalModel::get(),
                         'errores' => [
                             'No tienes permitido ver los mensajes de otros usuarios'
                         ]
@@ -44,11 +54,6 @@ class MensajeController extends Controller
 
                 return;
             }
-
-            $registros =
-                MensajeModel::getByUsuarioRecibe(
-                    $id_usuario
-                );
 
             $this->vista->showView(
                 'listado',
@@ -269,8 +274,9 @@ class MensajeController extends Controller
                 'No puedes enviarte mensajes a ti mismo';
 
             $this->vista->showView(
-                "formulario_add_mensaje",
+                "formulario",
                 [
+                    'tipo' => 'mensaje',
                     'usuario_recibe' =>
                         $usuarioRecibe,
 
@@ -297,8 +303,9 @@ class MensajeController extends Controller
             if (!empty($errores)) {
 
                 $this->vista->showView(
-                    "formulario_add_mensaje",
+                    "formulario",
                     [
+                        'tipo' => 'mensaje',
                         'usuario_recibe' =>
                             $usuarioRecibe,
 
@@ -321,8 +328,9 @@ class MensajeController extends Controller
             if (!MensajeModel::add($mensaje)) {
 
                 $this->vista->showView(
-                    "formulario_add_mensaje",
+                    "formulario",
                     [
+                        'tipo' => 'mensaje',
                         'usuario_recibe' =>
                             $usuarioRecibe,
                         'errores' => [
@@ -353,8 +361,9 @@ class MensajeController extends Controller
         } else {
 
             $this->vista->showView(
-                "formulario_add_mensaje",
+                "formulario",
                 [
+                    'tipo' => 'mensaje',
                     'usuario_recibe' =>
                         $usuarioRecibe
                 ]

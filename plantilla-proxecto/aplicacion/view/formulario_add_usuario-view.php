@@ -33,8 +33,7 @@ $refugios = $data['refugios'] ?? [];
 
 <body>
 
-    <?php include "view/componentes/header.php"; ?>
-
+    <header class="cabecera"></header>
     <main class="contenedor">
 
         <h1 class="titulo-pagina">

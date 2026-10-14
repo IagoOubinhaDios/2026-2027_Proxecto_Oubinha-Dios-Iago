@@ -147,8 +147,9 @@ class AnimalController extends Controller
         try {
 
             $this->vista->showView(
-                "formulario_add_animal",
+                "formulario",
                 [
+                    'tipo' => 'animal',
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get()
                 ]
@@ -162,8 +163,9 @@ class AnimalController extends Controller
             );
 
             $this->vista->showView(
-                "formulario_add_animal",
+                "formulario",
                 [
+                    'tipo' => 'animal',
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get(),
                     'errores' => [
@@ -284,8 +286,9 @@ class AnimalController extends Controller
             if (!empty($errores)) {
 
                 $this->vista->showView(
-                    "formulario_add_animal",
+                    "formulario",
                     [
+                        'tipo' => 'animal',
                         'errores' => $errores,
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get()
@@ -325,7 +328,7 @@ class AnimalController extends Controller
 
             if (!AnimalModel::add($animal)) {
 
-                $this->vista->showView("formulario_add_animal", ['errores' => ['Error al añadir animal']]);
+                $this->vista->showView("formulario", ['tipo' => 'animal', 'errores' => ['Error al añadir animal']]);
 
             } else {
                 $this->vista->showView(
@@ -343,8 +346,9 @@ class AnimalController extends Controller
         } else {
 
             $this->vista->showView(
-                "formulario_add_animal",
+                "formulario",
                 [
+                    'tipo' => 'animal',
                     'refugios' => RefugioModel::getFilter(),
                     'estados' => EstadosAnimalModel::get()
                 ]

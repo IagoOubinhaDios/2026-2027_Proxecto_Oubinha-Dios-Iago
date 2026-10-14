@@ -112,7 +112,7 @@ class RefugioController extends Controller
         try {
 
             $this->vista->showView(
-                "formulario_add_refugio"
+                "formulario", ['tipo' => 'refugio']
             );
 
         } catch (\Throwable $th) {
@@ -123,8 +123,9 @@ class RefugioController extends Controller
             );
 
             $this->vista->showView(
-                "formulario_add_refugio",
+                "formulario",
                 [
+                    'tipo' => 'refugio',
                     'errores' => [
                         'Error al intentar abrir formulario'
                     ]
@@ -204,8 +205,8 @@ class RefugioController extends Controller
             if (!empty($errores)) {
 
                 $this->vista->showView(
-                    "formulario_add_refugio",
-                    ['errores' => $errores]
+                    "formulario",
+                    ['tipo' => 'refugio', 'errores' => $errores]
                 );
 
                 return;
@@ -245,8 +246,8 @@ class RefugioController extends Controller
             ) {
 
                 $this->vista->showView(
-                    "formulario_add_refugio",
-                    ['errores' => ['No se pudo añadir el refugio']]
+                    "formulario",
+                    ['tipo' => 'refugio', 'errores' => ['No se pudo añadir el refugio']]
                 );
 
             } else {
@@ -271,8 +272,8 @@ class RefugioController extends Controller
             );
 
             $this->vista->showView(
-                "formulario_add_refugio",
-                ['errores' => ['Error al añadir refugio']]
+                "formulario",
+                ['tipo' => 'refugio', 'errores' => ['Error al añadir refugio']]
             );
         }
     }

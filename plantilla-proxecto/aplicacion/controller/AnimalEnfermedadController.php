@@ -56,8 +56,9 @@ class AnimalEnfermedadController extends Controller
 
             if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id_refugio'] !== $animal->getIdRefugio()) {
                 $this->vista->showView(
-                    'animal',
+                    'detalle',
                     [
+                        'tipo' => 'animal',
                         'animal' => $animal,
                         'refugios' => RefugioModel::getFilter(),
                         'estados' => EstadosAnimalModel::get(),
@@ -139,8 +140,9 @@ class AnimalEnfermedadController extends Controller
             if (!empty($errores)) {
 
                 $this->vista->showView(
-                    'formulario_add_animal_enfermedad',
+                    "formulario",
                     [
+                        'tipo' => 'animal_enfermedad',
                         'errores' => $errores,
                         'enfermedades' => EnfermedadModel::getFilter(),
                         'id_animal' => $idAnimal
@@ -161,8 +163,9 @@ class AnimalEnfermedadController extends Controller
             if (!AnimalEnfermedadModel::add($vo)) {
 
                 $this->vista->showView(
-                    'formulario_add_animal_enfermedad',
+                    "formulario",
                     [
+                        'tipo' => 'animal_enfermedad',
                         'errores' => [
                             'No se pudo añadir la enfermedad'
                         ],
@@ -198,8 +201,9 @@ class AnimalEnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                'formulario_add_animal_enfermedad',
+                "formulario",
                 [
+                    'tipo' => 'animal_enfermedad',
                     'enfermedades' => EnfermedadModel::getFilter(),
                     'id_animal' => $idAnimal,
                     'errores' => [
@@ -219,8 +223,9 @@ class AnimalEnfermedadController extends Controller
             if ($id_animal <= 0) {
 
                 $this->vista->showView(
-                    "formulario_add_animal_enfermedad",
+                    "formulario",
                     [
+                        'tipo' => 'animal_enfermedad',
                         'errores' => [
                             'Animal inválido'
                         ],
@@ -303,8 +308,9 @@ class AnimalEnfermedadController extends Controller
                 if (!empty($errores)) {
 
                     $this->vista->showView(
-                        "formulario_add_animal_enfermedad",
+                        "formulario",
                         [
+                            'tipo' => 'animal_enfermedad',
                             'errores' => $errores,
                             'enfermedades' =>
                                 $enfermedadesDisponibles,
@@ -339,8 +345,9 @@ class AnimalEnfermedadController extends Controller
                 ) {
 
                     $this->vista->showView(
-                        "formulario_add_animal_enfermedad",
+                        "formulario",
                         [
+                            'tipo' => 'animal_enfermedad',
                             'errores' => [
                                 'No se pudo añadir la enfermedad'
                             ],
@@ -372,8 +379,9 @@ class AnimalEnfermedadController extends Controller
             } else {
 
                 $this->vista->showView(
-                    "formulario_add_animal_enfermedad",
+                    "formulario",
                     [
+                        'tipo' => 'animal_enfermedad',
                         'enfermedades' =>
                             $enfermedadesDisponibles,
                         'id_animal' =>
@@ -390,8 +398,9 @@ class AnimalEnfermedadController extends Controller
             );
 
             $this->vista->showView(
-                "formulario_add_animal_enfermedad",
+                "formulario",
                 [
+                    'tipo' => 'animal_enfermedad',
                     'enfermedades' =>
                         EnfermedadModel::getFilter(),
                     'id_animal' =>

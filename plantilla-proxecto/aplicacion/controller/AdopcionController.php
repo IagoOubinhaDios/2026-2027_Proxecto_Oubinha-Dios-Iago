@@ -6,7 +6,7 @@ use core\Request;
 use core\Response;
 use model\AdopcionModel;
 use model\AnimalModel;
-// use model\EstadosAnimalModel;
+use model\EstadosAnimalModel;
 use model\EstadosAdopcionModel;
 use model\RefugioModel;
 use model\UsuarioModel;
@@ -86,7 +86,7 @@ class AdopcionController extends Controller
                         'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
-                        'estados' => EstadosAdopcionModel::get(),
+                        'estados' => EstadosAnimalModel::get(),
                         'errores' => [
                             'No tienes permitido ver las solicitudes de adopción del animal solicitado'
                         ]
@@ -131,7 +131,7 @@ class AdopcionController extends Controller
                         'tipo' => 'animales',
                         'animales' => AnimalModel::getFilter(),
                         'refugios' => RefugioModel::getFilter(),
-                        'estados' => EstadosAdopcionModel::get(),
+                        'estados' => EstadosAnimalModel::get(),
                         'errores' => [
                             'No tienes permitido ver las solicitudes de adopción del refugio solicitado'
                         ]
@@ -233,8 +233,8 @@ class AdopcionController extends Controller
             }
 
             $this->vista->showView(
-                "formulario_add_adopcion",
-                ['animal' => $animal]
+                "formulario",
+                ['tipo' => 'adopcion', 'animal' => $animal]
             );
 
         } catch (\Throwable $th) {
@@ -278,8 +278,9 @@ class AdopcionController extends Controller
 
             if (!$resultado) {
                 $this->vista->showView(
-                    "formulario_add_adopcion",
+                    "formulario",
                     [
+                        'tipo' => 'adopcion',
                         'animal' => $animal,
                         'errores' => [
                             'No se pudo registrar la solicitud de adopción'
@@ -302,8 +303,9 @@ class AdopcionController extends Controller
             error_log("AdopcionController->store() " . $th->getMessage());
 
             $this->vista->showView(
-                "formulario_add_adopcion",
+                "formulario",
                 [
+                    'tipo' => 'adopcion',
                     'animal' => $animal ?? null,
                     'errores' => [
                         'Error al registrar la solicitud de adopción'

@@ -77,7 +77,10 @@ class EnfermedadController extends Controller
             }
 
             if (!empty($errores)) {
-                $this->vista->showView("formulario_add_enfermedad", $errores);
+                $this->vista->showView("formulario", [
+                    'tipo' => 'enfermedad',
+                    'errores' => $errores
+                ]);
                 return;
             }
 
@@ -92,8 +95,9 @@ class EnfermedadController extends Controller
             if (!EnfermedadModel::add($enfermedad)) {
 
                 $this->vista->showView(
-                    "formulario_add_enfermedad",
+                    "formulario",
                     [
+                        'tipo' => 'enfermedad',
                         'errores' => [
                             'No se pudo añadir la enfermedad'
                         ]
@@ -115,7 +119,7 @@ class EnfermedadController extends Controller
             }
 
         } else {
-            $this->vista->showView("formulario_add_enfermedad", []);
+            $this->vista->showView("formulario", ['tipo' => 'enfermedad']);
         }
     }
 
@@ -139,10 +143,10 @@ class EnfermedadController extends Controller
         }
 
         if (!empty($errores)) {
-            $this->vista->showView(
-                'formulario_add_enfermedad',
-                $errores
-            );
+            $this->vista->showView("formulario", [
+                'tipo' => 'enfermedad',
+                'errores' => $errores
+            ]);
 
             return;
         }
@@ -158,8 +162,9 @@ class EnfermedadController extends Controller
         if (!EnfermedadModel::add($enfermedad)) {
 
             $this->vista->showView(
-                "formulario_add_enfermedad",
+                "formulario",
                 [
+                    'tipo' => 'enfermedad',
                     'errores' => [
                         'No se pudo añadir la enfermedad'
                     ]
@@ -246,7 +251,7 @@ class EnfermedadController extends Controller
             $descripcion = trim($data['descripcion'] ?? '');
             $tratamiento = trim($data['tratamiento'] ?? '');
             $contagiosa = (int) ($data['contagiosa'] ?? 0);
-            
+
             $enfermedad->setNombre($nombre);
             $enfermedad->setDescripcion($descripcion);
             $enfermedad->setTratamiento($tratamiento);
