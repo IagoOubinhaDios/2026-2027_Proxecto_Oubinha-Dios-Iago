@@ -103,8 +103,9 @@ class UsuarioController extends Controller
         $refugios = RefugioModel::getRefugiosSinCuenta();
 
         $this->vista->showView(
-            "formulario_add_usuario",
+            "formulario",
             [
+                'tipo' => 'usuario',
                 "refugios" => $refugios
             ]
         );
@@ -119,7 +120,7 @@ class UsuarioController extends Controller
         $email = trim($_POST['email'] ?? '');
         $contrasena = trim($_POST['contrasena'] ?? '');
         $telefono = trim($_POST['telefono'] ?? '');
-        $localizacion = trim($_POST['localizacion'] ?? '');
+        $localizacion = trim($_POST['ubicacion'] ?? '');
         $id_tipo = (int) ($_POST['id_tipo'] ?? 0);
         $fotografia = null;
         $id_refugio = empty($_POST['id_refugio']) ? null : (int) $_POST['id_refugio'];
@@ -145,14 +146,15 @@ class UsuarioController extends Controller
         }
         if (!empty($errores)) {
             $refugios = RefugioModel::getRefugiosSinCuenta();
-            $this->vista->showView("formulario_add_usuario", ["errores" => $errores, "refugios" => $refugios]);
+            $this->vista->showView("formulario", ['tipo' => 'usuario', "errores" => $errores, "refugios" => $refugios]);
             return;
         }
         $usuario = new UsuarioVo(null, $nombre_usuario, $nombre, $apellidos, $email, $contrasena, $telefono, $localizacion, $id_tipo, 'Activo', $fotografia, date('Y-m-d H:i:s'), false, $id_refugio);
         if (!UsuarioModel::add($usuario)) {
             $this->vista->showView(
-                "formulario_add_usuario",
+                "formulario",
                 [
+                    'tipo' => 'usuario',
                     'refugios' => RefugioModel::getRefugiosSinCuenta(),
                     'errores' => [
                         'No se pudo crear el usuario'
