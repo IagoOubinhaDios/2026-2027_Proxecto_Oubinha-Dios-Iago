@@ -92,12 +92,13 @@ O texto completo da licenza está dispoñible no ficheiro `LICENSE` incluído na
 ## Índice
 
 1. [Anteproxecto](./templates/1_Anteproxecto.md)
-2. [Análise](./templates/2_Analise.md)
-3. [Deseño](./templates/3_Deseño.md)
-4. [Codificación e probas](./templates/4_Codificacion_e_probas.md)
-5. [Implantación](./templates/5_Implantación.md)
-6. [Referencias](./templates/6_Referencias.md)
-7. [Incidencias](./templates/7_Incidencias.md)
+2. [Empresa](./templates/2_Empresa.md)
+3. [Análise](./templates/3_Analise.md)
+4. [Deseño](./templates/4_Deseño.md)
+5. [Codificación e probas](./templates/5_Codificacion_e_probas.md)
+6. [Implantación](./templates/6_Implantación.md)
+7. [Referencias](./templates/7_Referencias.md)
+8. [Incidencias](./templates/8_Incidencias.md)
 
 ## Guía de contribución
 
