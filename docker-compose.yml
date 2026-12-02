@@ -1,0 +1,31 @@
+services:
+  web:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./aplicacion:/var/www/html
+    depends_on:
+      - mariadb
+
+  mariadb:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: pawtnersfurever
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ./bd.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    ports:
+      - "8000:80"
+    environment:
+      PMA_HOST: mariadb
+    depends_on:
+      - mariadb
+
+volumes:
+  mariadb_data:

@@ -1,0 +1,220 @@
+
+/* =========================
+   HEADER
+========================= */
+
+.cabecera {
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+    min-height: var(--altura-header);
+
+    background: var(--color-header);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: var(--z-header);
+}
+
+/* =========================
+   BRANDING
+========================= */
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    cursor: pointer;
+}
+
+/* LOGO */
+
+.logo {
+    width: var(--tam-logo);
+    height: var(--tam-logo);
+    object-fit: contain;
+}
+
+/* TÍTULO */
+
+.titulo-app {
+    color: white;
+    font-family: var(--fuente-marca);
+    font-size: clamp(1.3rem, 4vw, 2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* =========================
+   MENÚ USUARIO
+========================= */
+
+.menu-usuario {
+    font-family: var(--fuente-menu);
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+}
+
+/* BOTÓN */
+
+.boton-usuario {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* ICONO */
+
+.icono-usuario {
+    width: var(--tam-avatar);
+    height: var(--tam-avatar);
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid white;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown-usuario {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+
+    width: 15rem;
+
+    background: var(--color-dropdown-info);
+    color: var(--color-negro);
+
+    border-radius: var(--radio-dropdown);
+    overflow: hidden;
+
+    display: none;
+    flex-direction: column;
+
+    box-shadow: var(--sombra-media);
+}
+
+.dropdown-usuario.activo {
+    display: flex;
+}
+
+/* INFO */
+
+.dropdown-usuario .usuario-info {
+    padding: var(--espaciado-md);
+
+    background: var(--color-dropdown-info);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-xs);
+}
+
+/* LINKS */
+
+.dropdown-usuario a {
+    padding: 0.875rem 1rem;
+
+    text-decoration: none;
+    color: var(--color-negro);
+
+    transition: background var(--transicion-rapida);
+}
+
+.dropdown-usuario a:hover {
+    background: var(--color-dropdown-hover);
+}
+
+/* LOGOUT */
+
+.cerrar-sesion {
+    color: var(--color-cerrar-sesion) !important;
+    font-weight: 700;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-app {
+    position: sticky;
+    bottom: 0;
+
+    width: 100%;
+    min-height: var(--altura-header);
+
+    margin-top: auto;
+
+    background-color: var(--color-header);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 1.125rem;
+    padding: 0.5rem 1.25rem;
+
+    z-index: var(--z-header);
+}
+
+/* ICONOS */
+
+.social {
+    width: var(--tam-icono-social);
+    height: var(--tam-icono-social);
+    object-fit: contain;
+}
+
+.form-logout {
+    margin: 0;
+}
+
+.form-logout button {
+    width: 100%;
+    padding: 0.875rem 1rem;
+
+    background: none;
+    border: none;
+
+    text-align: left;
+    cursor: pointer;
+
+    font-size: inherit;
+    font-family: inherit;
+
+    transition: background var(--transicion-rapida);
+}
+
+.form-logout button:hover {
+    background: var(--color-dropdown-hover);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 30rem) {
+    .icono-usuario {
+        width: var(--tam-avatar-mobile);
+        height: var(--tam-avatar-mobile);
+    }
+
+    .social {
+        width: var(--tam-icono-social-mobile);
+        height: var(--tam-icono-social-mobile);
+    }
+
+    .titulo-app {
+        font-size: clamp(1rem, 4vw, 1.3rem);
+    }
+}

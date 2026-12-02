@@ -1,0 +1,6 @@
+{
+  "name": "pawtnersfurever-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend PHP MVC para la gestión de adopciones responsables de animales"
+}

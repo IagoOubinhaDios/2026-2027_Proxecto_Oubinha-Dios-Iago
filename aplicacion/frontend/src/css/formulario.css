@@ -1,0 +1,297 @@
+
+/* ========================================
+   CONTENEDORES
+======================================== */
+
+.contenedor {
+    width: 100%;
+    max-width: 43.75rem;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 5rem;
+}
+
+.contenedor .titulo-pagina {
+    margin: 2rem 0;
+    color: var(--color-titulo);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   TARJETAS
+======================================== */
+
+.tarjeta-animal {
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-grande);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.tarjeta-animal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espaciado-md);
+    margin-bottom: var(--espaciado-lg);
+    padding: var(--espaciado-md);
+}
+
+.info-animal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-sm);
+    min-width: 0;
+    text-align: left;
+}
+
+.nombre-animal {
+    color: var(--color-titulo);
+    font-weight: 700;
+}
+
+.nombre-animal {
+    font-size: 1.8rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   FORMULARIOS
+======================================== */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    min-width: 0;
+    padding: var(--espaciado-lg);
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-grande);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-xs);
+    width: 100%;
+    min-width: 0;
+}
+
+.grupo-formulario label {
+    color: var(--color-texto);
+    font-weight: 600;
+}
+
+.grupo-formulario small {
+    color: var(--color-texto-secundario);
+    font-size: 0.875rem;
+}
+
+/* CAMPOS */
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.9rem 1rem;
+    background: var(--color-blanco);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+    font-size: 1rem;
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.textarea {
+    min-height: 7.5rem;
+    resize: vertical;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 0.1875rem rgba(37, 99, 235, 0.15);
+}
+
+.input:focus-visible,
+.select:focus-visible,
+.textarea:focus-visible,
+.boton:focus-visible {
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+.input:disabled,
+.select:disabled,
+.textarea:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* SUBIDA DE ARCHIVOS */
+
+.input[type="file"] {
+    padding: 0.7rem;
+}
+
+.input[type="file"]::file-selector-button {
+    margin-right: 0.75rem;
+    padding: 0.55rem 0.8rem;
+    border: none;
+    border-radius: var(--radio-pequeno);
+    background: var(--color-secundario);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.input[type="file"]::file-selector-button:hover {
+    filter: brightness(0.92);
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 3.125rem;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: var(--radio-pequeno);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background var(--transicion-normal),
+        transform var(--transicion-rapida);
+}
+
+.boton:hover {
+    transform: translateY(-0.125rem);
+}
+
+.boton-primario {
+    background: var(--color-primario);
+    color: white;
+}
+
+.boton-primario:hover {
+    background: var(--color-primario-hover);
+}
+
+.boton-secundario {
+    background: var(--color-secundario);
+    color: white;
+}
+
+.boton-secundario:hover {
+    background: var(--color-secundario-hover);
+}
+
+.contenedor-boton {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-sm);
+    width: 100%;
+}
+
+/* ========================================
+   IMÁGENES ESPECÍFICAS
+======================================== */
+
+.imagen-animal-contenedor {
+    flex: 0 0 13.75rem;
+    width: 13.75rem;
+    height: 13.75rem;
+    overflow: hidden;
+}
+
+.imagen-animal-contenedor .imagen-animal {
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-mediano);
+    object-fit: cover;
+}
+
+/* ========================================
+   DISEÑO RESPONSIVE
+======================================== */
+
+@media (max-width: 48rem) {
+    .contenedor {
+        padding: 1rem 0.75rem 4rem;
+    }
+
+    .titulo-pagina {
+        margin: 1.5rem 0;
+    }
+
+    .formulario {
+        gap: 1rem;
+        padding: var(--espaciado-md);
+    }
+
+    .input,
+    .select,
+    .textarea {
+        font-size: 1rem;
+    }
+
+    .imagen-cuadrada {
+        width: 8.75rem;
+        height: 8.75rem;
+    }
+
+    .imagen-animal-contenedor {
+        flex-basis: 11.25rem;
+        width: 11.25rem;
+        height: 11.25rem;
+    }
+
+    .tarjeta-animal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-animal {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 26.25rem) {
+    .contenedor {
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
+    }
+
+    .formulario {
+        padding: 1rem;
+    }
+
+    .boton {
+        min-height: 2.875rem;
+    }
+}
+

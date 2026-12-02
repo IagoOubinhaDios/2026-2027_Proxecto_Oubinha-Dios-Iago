@@ -1,0 +1,182 @@
+
+/* CONTENEDOR PRINCIPAL */
+
+.login {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CABECERA */
+
+.login .cabecera {
+    width: 100%;
+    padding: 1.25rem;
+    background-color: var(--color-header);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cabecera-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1.25rem;
+}
+
+.vector {
+    width: 6.25rem;
+    max-width: 100%;
+    margin-bottom: 0.3125rem;
+}
+
+.nombre_aplicacion {
+    text-align: center;
+    font-size: 2.5rem;
+    font-family: var(--fuente-marca);
+    line-height: 1.1;
+}
+
+
+
+/* CONTENEDOR LOGIN */
+
+.login-box {
+    width: 100%;
+    max-width: 26.25rem;
+    margin: 3.125rem auto;
+    background: #ffffff;
+    border-radius: 1.5625rem;
+    border: 0.125rem solid #227cd0;
+    padding: 2.5rem 1.875rem;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* TITULO */
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 1.875rem;
+    font-size: 1.875rem;
+}
+
+
+/* FORM */
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9375rem;
+}
+
+
+/* LABELS */
+
+.login-box label {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+
+/* INPUTS */
+
+.login-box input {
+    background: #d9d9d9;
+    border: none;
+    border-radius: 0.9375rem;
+    padding: 0.9375rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+
+/* BOTON */
+
+.login-box button {
+    margin-top: 0.9375rem;
+    background: #227cd0;
+    border: none;
+    border-radius: 0.9375rem;
+    padding: 1rem;
+    color: white;
+    font-size: 1.125rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.login-box button:hover {
+    opacity: 0.85;
+    transform: scale(1.02);
+}
+
+/* LINK COMO BOTON */
+
+.login-box .btn-register {
+    margin-top: 0.3125rem;
+    background: #227cd0;
+    border: none;
+    border-radius: 0.9375rem;
+    padding: 1rem;
+    color: white;
+    font-size: 1.125rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+}
+
+.login-box .btn-register:hover {
+    opacity: 0.85;
+    transform: scale(1.02);
+}
+
+
+/* ERROR */
+
+.error {
+    margin-top: 1.25rem;
+    background: #d64545;
+    padding: 0.875rem;
+    border-radius: 0.75rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* ICONOS */
+
+.logos-twitter,
+.ic-outline-email,
+.group {
+    width: 2.625rem;
+    height: 2.625rem;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nombre_aplicacion {
+        font-size: 1.875rem;
+    }
+
+    .login-box {
+        margin: 1.875rem 1.25rem;
+        padding: 1.875rem 1.25rem;
+    }
+
+    .login-box h2 {
+        font-size: 1.625rem;
+    }
+
+}
