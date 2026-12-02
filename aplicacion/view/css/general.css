@@ -1,0 +1,182 @@
+@import url('variables.css');
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.listado-de-animales {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding: 2rem 1rem 8rem;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+}
+
+/* =========================
+   TITULO
+========================= */
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--color-negro);
+
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 800;
+
+    color: var(--color-primario);
+
+    margin: 2rem 0;
+
+    letter-spacing: 1px;
+
+    text-shadow: var(--sombra-suave);
+}
+
+/* ==========================
+   MENSAJES DE ÉXITO Y ERROR
+   ========================== */
+
+.success,
+.errors {
+    width: 100%;
+    max-width: var(--ancho-contenido);
+
+    margin: var(--espaciado-sm) auto;
+
+    padding:
+        var(--espaciado-sm)
+        calc(var(--espaciado-sm) + 0.25rem);
+
+    border-radius: var(--radio-pequeno);
+
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    box-sizing: border-box;
+
+    box-shadow: var(--sombra-suave);
+}
+
+/* ==========================
+   ÉXITO
+   ========================== */
+
+.success {
+    background: #dcfce7;
+    border: 1px solid var(--color-exito);
+    color: var(--color-exito);
+}
+
+.success::before {
+    content: "✓";
+
+    flex-shrink: 0;
+
+    width: 1.75rem;
+    height: 1.75rem;
+
+    border-radius: 50%;
+
+    background: var(--color-exito);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+}
+
+/* ==========================
+   ERROR
+   ========================== */
+
+.errors {
+    background: var(--color-error-fondo);
+    border: 1px solid var(--color-error-borde);
+    color: var(--color-error-texto);
+}
+
+.errors::before {
+    content: "✕";
+
+    flex-shrink: 0;
+
+    width: 1.75rem;
+    height: 1.75rem;
+
+    border-radius: 50%;
+
+    background: var(--color-peligro);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+}
+
+/* ==========================
+   RESPONSIVE
+   ========================== */
+
+@media (max-width: 768px) {
+
+    .success,
+    .errors {
+        font-size: 0.95rem;
+
+        padding:
+            calc(var(--espaciado-sm) * 0.9)
+            var(--espaciado-sm);
+
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .success,
+    .errors {
+        font-size: 0.9rem;
+
+        padding: 0.8rem;
+
+        gap: var(--espaciado-xs);
+    }
+
+    .success::before,
+    .errors::before {
+        width: 1.5rem;
+        height: 1.5rem;
+
+        font-size: 0.85rem;
+    }
+}

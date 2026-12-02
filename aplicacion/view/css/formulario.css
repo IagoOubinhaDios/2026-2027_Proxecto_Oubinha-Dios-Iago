@@ -1,0 +1,413 @@
+
+/* ========================================
+   CONFIGURACIÓN GENERAL
+   ======================================== */
+
+body {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding-bottom: 150px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+    font-family: var(--fuente-principal);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ========================================
+   CONTENEDORES
+   ======================================== */
+
+.contenedor {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.5rem 20px 5rem;
+}
+
+.titulo-pagina {
+    margin: 2rem 0;
+    color: var(--color-titulo);
+    font-family: var(--fuente-h1);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   TARJETAS
+   ======================================== */
+
+.tarjeta,
+.tarjeta-animal {
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-grande);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espaciado-sm);
+    margin-bottom: var(--espaciado-md);
+    padding: var(--espaciado-md);
+}
+
+.tarjeta-animal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espaciado-md);
+    margin-bottom: var(--espaciado-lg);
+    padding: var(--espaciado-md);
+}
+
+.info-animal {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-width: 0;
+    text-align: left;
+}
+
+.nombre,
+.nombre-animal {
+    color: var(--color-titulo);
+    font-family: var(--fuente-principal);
+    font-weight: 700;
+}
+
+.nombre {
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.nombre-animal {
+    font-family: var(--fuente-h1);
+    font-size: 1.8rem;
+    overflow-wrap: anywhere;
+}
+
+.detalle-animal {
+    color: var(--color-texto-secundario);
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   FORMULARIOS
+   ======================================== */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    min-width: 0;
+    padding: var(--espaciado-lg);
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-grande);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-xs);
+    width: 100%;
+    min-width: 0;
+}
+
+.grupo-formulario label {
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-weight: 600;
+}
+
+.grupo-formulario small,
+.texto-ayuda {
+    color: var(--color-texto-secundario);
+    font-size: 0.875rem;
+}
+
+/* Campos */
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.9rem 1rem;
+    background: var(--color-tarjeta);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    transition:
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.input:focus-visible,
+.select:focus-visible,
+.textarea:focus-visible,
+.boton:focus-visible {
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+.input:disabled,
+.select:disabled,
+.textarea:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Subida de archivos */
+
+.input[type="file"] {
+    padding: 0.7rem;
+}
+
+.input[type="file"]::file-selector-button {
+    margin-right: 0.75rem;
+    padding: 0.55rem 0.8rem;
+    border: none;
+    border-radius: var(--radio-pequeno);
+    background: var(--color-secundario);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.input[type="file"]::file-selector-button:hover {
+    filter: brightness(0.92);
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 50px;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: var(--radio-pequeno);
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background var(--transicion-normal),
+        transform var(--transicion-rapida);
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+}
+
+.boton-primario {
+    background: var(--color-primario);
+    color: white;
+}
+
+.boton-primario:hover {
+    background: var(--color-primario-hover);
+}
+
+.boton-secundario {
+    background: var(--color-secundario);
+    color: white;
+}
+
+.boton-secundario:hover {
+    background: var(--color-secundario-hover);
+}
+
+.contenedor-boton,
+.contenedor-boton-animal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaciado-sm);
+    width: 100%;
+}
+
+.contenedor-volver {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: var(--espaciado-md);
+}
+
+/* ========================================
+   ERRORES Y MENSAJES
+   ======================================== */
+
+.contenedor-errores {
+    width: 100%;
+    padding: var(--espaciado-sm);
+    background: var(--color-error-fondo);
+    border: 1px solid var(--color-error-borde);
+    border-radius: var(--radio-pequeno);
+}
+
+.texto-error {
+    margin: 0.3rem 0;
+    color: var(--color-error-texto);
+    font-family: var(--fuente-principal);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.contenedor-mensaje {
+    width: 100%;
+    padding: var(--espaciado-sm);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radio-pequeno);
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   IMÁGENES
+   ======================================== */
+
+.imagen-cuadrada {
+    width: 180px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: var(--radio-mediano);
+}
+
+.imagen-cuadrada img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.imagen-animal-contenedor {
+    flex: 0 0 220px;
+    width: 220px;
+    height: 220px;
+    overflow: hidden;
+}
+
+.imagen-animal {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--color-borde-suave);
+    border-radius: 18px;
+    object-fit: cover;
+}
+
+.imagen-formulario {
+    display: block;
+    width: min(100%, 220px);
+    max-height: 220px;
+    margin: 0 auto;
+    border-radius: var(--radio-mediano);
+    object-fit: cover;
+}
+
+/* ========================================
+   CAMPOS CONDICIONALES
+   ======================================== */
+
+.campo-oculto {
+    display: none;
+}
+
+/* ========================================
+   DISEÑO RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+    .contenedor{
+        padding: 1rem 12px 4rem;
+    }
+
+    .titulo-pagina {
+        margin: 1.5rem 0;
+    }
+
+    .formulario {
+        gap: 1rem;
+        padding: var(--espaciado-md);
+    }
+
+    .input,
+    .select,
+    .textarea {
+        font-size: 16px;
+    }
+
+    .imagen-cuadrada {
+        width: 140px;
+        height: 140px;
+    }
+
+    .imagen-animal-contenedor {
+        flex-basis: 180px;
+        width: 180px;
+        height: 180px;
+    }
+
+    .tarjeta-animal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-animal {
+        align-items: center;
+        text-align: center;
+    }
+
+    .contenedor-volver {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .contenedor {
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .formulario {
+        padding: 1rem;
+    }
+
+    .boton {
+        min-height: 46px;
+    }
+}

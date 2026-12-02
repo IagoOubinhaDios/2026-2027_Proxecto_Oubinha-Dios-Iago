@@ -1,0 +1,437 @@
+
+/* ================================
+   CONFIGURACIÓN GENERAL DEL LISTADO
+================================ */
+
+body {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding-bottom: 150px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+}
+
+.listado {
+    width: min(1200px, 95%);
+    margin: 0 auto;
+    padding: var(--espaciado-lg) var(--espaciado-sm) var(--padding-footer);
+    box-sizing: border-box;
+}
+
+.cabecera-listado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.titulo-pagina {
+    margin: 0;
+    color: var(--color-titulo);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    text-align: center;
+}
+
+p {
+    font-weight: 500px;
+}
+
+/* ================================
+   FORMULARIOS DE FILTROS
+================================ */
+
+.formulario-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.formulario-filtros .campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 150px;
+}
+
+.formulario-filtros label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--color-texto);
+}
+
+.formulario-filtros input,
+.formulario-filtros select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #333;
+    font: inherit;
+}
+
+.formulario-filtros input:focus,
+.formulario-filtros select:focus {
+    outline: 2px solid var(--color-principal, #3498db);
+    outline-offset: 2px;
+}
+
+.formulario-filtros button {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.formulario-filtros button:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   CUADRÍCULAS DE TARJETAS
+================================ */
+
+.grid-listado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 260px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+/* ================================
+   TARJETAS GENERALES
+================================ */
+
+.tarjeta-listado {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    min-height: 250px;
+    height: auto;
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    box-shadow: 0 3px 10px rgb(0 0 0 / 10%);
+    cursor: pointer;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.tarjeta-listado:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgb(0 0 0 / 15%);
+}
+
+.tarjeta-listado:focus-within {
+    outline: 2px solid var(--color-principal, #3498db);
+    outline-offset: 3px;
+}
+
+.tarjeta-listado.sin-imagen {
+    padding: 1.2rem;
+}
+
+.imagen-contenedor {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.imagen-contenedor img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tarjeta-listado .nombre,
+.nombre {
+    margin: 0.8rem 1rem 0.4rem;
+    color: var(--color-texto);
+    font-size: 1.3rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.detalle,
+.detalle-secundario {
+    margin: 0.25rem 1rem;
+    color: var(--color-texto-secundario, #666);
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+}
+
+.detalle:last-child,
+.detalle-secundario:last-child {
+    margin-bottom: 1rem;
+}
+
+/* Enlaces dentro de los listados */
+
+.listado p a {
+    color: var(--color-principal, #3498db);
+    text-decoration: none;
+}
+
+.listado p a:hover {
+    text-decoration: underline;
+}
+
+.enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.enlaces a,
+.boton-ver,
+.boton-mensaje {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.enlaces a:hover,
+.boton-ver:hover,
+.boton-mensaje:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   FORMULARIOS DE ACCIONES EN TARJETAS
+================================ */
+
+.formulario-accion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+    padding: 0 1rem;
+}
+
+.formulario-accion button {
+    padding: 0.6rem 0.9rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.formulario-accion button:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   TARJETAS DE MENSAJES Y COMENTARIOS
+================================ */
+
+.tarjetas-mensajes {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+}
+
+.tarjetas-mensajes .tarjeta-listado {
+    width: 100%;
+    max-width: none;
+    min-height: auto;
+    height: auto;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.tarjetas-mensajes .tarjeta-listado .nombre {
+    margin: 0 0 0.5rem;
+}
+
+.tarjetas-mensajes .detalle {
+    margin: 0.4rem 0;
+    line-height: 1.6;
+    color: var(--color-texto);
+    overflow-wrap: anywhere;
+}
+
+.tarjetas-mensajes .formulario-accion {
+    padding: 0;
+}
+
+/* ================================
+   TARJETAS DE USUARIOS
+================================ */
+
+.tarjetas-usuarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 260px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+.tarjetas-usuarios .tarjeta-listado {
+    width: 260px;
+    min-height: 420px;
+    height: 500px;
+}
+
+.tarjetas-usuarios .imagen-contenedor {
+    height: 220px;
+}
+
+.tarjetas-usuarios .nombre {
+    margin: 0.8rem 1rem 0.4rem;
+    font-size: 1.2rem;
+}
+
+.tarjetas-usuarios .usuario-info {
+    padding: 0 1rem;
+}
+
+.tarjetas-usuarios .usuario-info p {
+    margin: 0.35rem 0;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.acciones-usuario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: auto;
+    padding: 1rem;
+}
+
+.acciones-usuario a {
+    display: block;
+    padding: 0.65rem 0.8rem;
+    border-radius: 8px;
+    background-color: var(--color-principal, #3498db);
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.acciones-usuario a:hover {
+    filter: brightness(0.9);
+}
+
+/* ================================
+   MENSAJES DE LISTADO VACÍO
+================================ */
+
+.mensaje-vacio,
+.sin-resultados {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #fff;
+    color: var(--color-texto);
+    text-align: center;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+    .listado {
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
+    }
+
+    .formulario-filtros {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .formulario-filtros .campo-filtro {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tarjetas-grid,
+    .tarjetas-usuarios {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 260px));
+    }
+
+    .tarjeta-listado,
+    .tarjetas-usuarios .tarjeta-listado {
+        width: 100%;
+    }
+
+    .tarjeta-listado .imagen-contenedor {
+        height: 200px;
+    }
+
+    .tarjetas-mensajes .tarjeta-listado {
+        width: 100%;
+    }
+
+    .enlaces {
+        flex-direction: column;
+    }
+
+    .enlaces a {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 400px) {
+    .tarjetas-grid,
+    .tarjetas-usuarios {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tarjeta-listado,
+    .tarjetas-usuarios .tarjeta-listado {
+        width: 100%;
+    }
+
+    .tarjetas-usuarios .tarjeta-listado {
+        height: auto;
+        min-height: 420px;
+    }
+}
