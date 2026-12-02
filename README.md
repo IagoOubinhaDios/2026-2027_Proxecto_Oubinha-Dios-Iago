@@ -1,51 +1,97 @@
-# Proxecto fin de ciclo
+# PawtnersFurever
 
-- [Proxecto fin de ciclo](#proxecto-fin-de-ciclo)
-  - [Taboleiro do proyecto](#taboleiro-do-proyecto)
-  - [Descrición](#descrición)
-  - [Instalación / Posta en marcha](#instalación--posta-en-marcha)
-  - [Uso](#uso)
-  - [Sobre o autor](#sobre-o-autor)
-  - [Licenza](#licenza)
-  - [Índice](#índice)
-  - [Guía de contribución](#guía-de-contribución)
-  - [Links](#links)
+- [Taboleiro do proxecto](#taboleiro-do-proxecto)
+- [Descrición](#descrición)
+- [Instalación / Posta en marcha](#instalación--posta-en-marcha)
+- [Uso](#uso)
+- [Sobre o autor](#sobre-o-autor)
+- [Licenza](#licenza)
+- [Índice](#índice)
+- [Guía de contribución](#guía-de-contribución)
+- [Links](#links)
 
-> *EXPLICACIÓN*: Este documento será a "*páxina de aterrizaxe*" do teu proxecto. Será ou primeiro que vexan vos que se interesen por el. Cúida a sua redacción con todo ou mimo. Elimina posteriormente todas as lineas "EXPLICACIÓN*" cando creas finalizada a súa redacción.
-> Podes acompañar á redacción deste ficheiro con imaxes ou gifs, pero non abuses deles.
+## Taboleiro do proxecto
 
-## Taboleiro do proyecto
+**Estado: En desenvolvemento.**
 
-> *EXPLICACIÓN:* neste punto indica se o proyecto está en fase de desenrolo ou finalizado.
+PawtnersFurever é un proxecto en desenvolvemento como parte do Proxecto de Fin de Ciclo. As súas funcionalidades principais están implementadas, aínda que continúa o traballo de revisión, mellora e corrección de posibles erros.
 
 ## Descrición
 
-> *EXPLICACIÓN*: Realiza unha breve descrición do proxecto. Non menos de 100 palabras e non máis de 300. Resalta o fundamental *coas túas propias palabras**. Utiliza unha linguaxe correcta, *pero natural**, que o entenda todo o mundo, mesmo e en especial, as persoas que non teñan un coñecemento técnico avanzado. Pode ser un estracto ou resumo de apartados que xa contemples noutros ficheiros.
-> Descrición básica das ferramentas/tecnoloxías/linguaxes de programación,... empregados.
+PawtnersFurever é unha aplicación web destinada a facilitar a adopción de animais e poñer en contacto persoas interesadas en adoptar con refuxios e asociacións protectoras. O seu obxectivo principal é ofrecer un espazo no que os animais que buscan un fogar poidan ter maior visibilidade e no que os procesos de adopción resulten máis accesibles e organizados.
+
+A aplicación permite consultar animais dispoñibles, coñecer as súas características e información relevante sobre a súa saúde, así como solicitar a súa adopción. Tamén ofrece funcionalidades para que os refuxios poidan xestionar os seus animais, atender as solicitudes recibidas e manter actualizada a información dos seus perfís.
+
+O proxecto desenvolveuse empregando PHP para a lóxica da aplicación, seguindo unha arquitectura Modelo-Vista-Controlador (MVC), e MariaDB para almacenar a información. A interface utiliza HTML, CSS e JavaScript, con peticións AJAX para actualizar determinados contidos sen necesidade de recargar a páxina. Ademais, emprégase Docker para facilitar a configuración e execución do entorno de desenvolvemento.
 
 ## Instalación / Posta en marcha
 
-> *EXPLICACIÓN*: Neste apartado describe con toda precisión e a poder ser coa maior simplicidade/facilidade posible, como poñer en marcha a túa aplicación para probala (nun ambiente local). Valorarase moi positivamente que este proceso sexa o máis fácil posible, cunha simple instrución (p. e. un script de instalación, descarga e posta en marcha dun contedor,...).
->
+Para executar PawtnersFurever nun entorno local é necesario ter instalados:
+
+- Docker.
+- Docker Compose.
+
+### Pasos de instalación
+
+1. Clonar o repositorio:
+
+   `git clone https://github.com/IagoOubinhaDios/PawtnersFurever.git`
+
+2. Acceder ao directorio do proxecto:
+
+   `cd PawtnersFurever`
+
+3. Construír e iniciar os contedores:
+
+   `docker compose up -d --build`
+
+4. Acceder á aplicación desde o navegador:
+
+   - Aplicación web: http://localhost
+   - phpMyAdmin: http://localhost:8000
+
+A base de datos MariaDB configúrase automaticamente mediante Docker Compose. O ficheiro `bd.sql` contén a estrutura e os datos iniciais empregados para a súa inicialización.
+
+**Nota:** os scripts de inicialización da base de datos execútanse cando se crea por primeira vez o volume de datos de MariaDB. Se xa existe un volume anterior, os cambios realizados en `bd.sql` non se aplicarán automaticamente.
+
+Para deter os contedores:
+
+`docker compose down`
+
+Os datos da base de datos consérvanse no volume de Docker ao deter os contedores deste xeito.
 
 ## Uso
 
-> *EXPLICACIÓN*: É este apartado describe brevemente como se usará a aplicación Web do proxecto. Describe o uso da interface web *só o uso** (a modo de sumario) *dos aspectos máis relevantes do seu funcionamento** (máxima brevidade, coma se fose un anuncio reclamo ou comercial).
->
+PawtnersFurever ofrece diferentes funcionalidades segundo o tipo de usuario:
+
+- **Usuarios interesados en adoptar:** poden consultar os animais dispoñibles, acceder ás súas fichas, gardar favoritos, realizar solicitudes de adopción e comunicarse cos refuxios.
+- **Refuxios:** poden xestionar os seus animais, actualizar a súa información, consultar e tramitar solicitudes de adopción e atender as comunicacións recibidas.
+- **Administradores:** dispoñen de ferramentas para xestionar os usuarios, os refuxios e os distintos elementos da aplicación.
+
+A aplicación tamén permite consultar información sobre enfermidades dos animais, publicar comentarios e manter a comunicación entre os usuarios e os refuxios.
 
 ## Sobre o autor
 
-> *EXPLICACIÓN*: Realiza unha breve descrición de quen es (perfil profesional), os teus puntos fortes, ou tecnoloxías que máis dominas... a motivación do proxecto, tendo sobre todo en conta un nicho de mercado sen explotar.. *Non máis de 200 palabras**. Indica a forma fiable de contactar contigo durante o proceso de creación do proxecto.
+O proxecto foi desenvolvido por **Iago Oubiña Dios**, estudante do ciclo formativo de Desenvolvemento de Aplicacións Multiplataforma (DAM), con formación tamén en Desenvolvemento de Aplicacións Web (DAW).
+
+O meu interese polo desenvolvemento de software e pola creación de aplicacións web motivou a realización deste proxecto. A idea nace da intención de aplicar os coñecementos adquiridos durante a formación a unha problemática real, contribuíndo a facilitar a difusión dos animais que buscan un fogar e o contacto entre persoas adoptantes e refuxios.
+
+Para contactar comigo durante o desenvolvemento do proxecto:
+
+- Correo electrónico: **IagoOuDi@gmail.com**
+- GitHub: **https://github.com/IagoOubinhaDios/2026-2027_Proxecto_Oubinha-Dios-Iago.git**
 
 ## Licenza
 
-> *EXPLICACIÓN*: É requisito INDISPENSABLE o licenciar explicitamente o proxecto software. Recoméndase licenciar con GNU Free Documentation License Version 1.3*. Crear un ficheiro `LICENSE` na raiz do repo, co teu ficheiro de licenza. Lembra que se empregas unha licenza de software libre estás a autorizar a derivación da túa obra baixo a mesma licenza que elixas, podendo dar continuidade, p. e. outro alumno, para continuar o teu proxecto noutro curso.
+Este proxecto distribúese baixo os termos da **GNU Free Documentation License, versión 1.3 (GFDL 1.3)**.
+
+Esta licenza permite copiar, distribuír e modificar a documentación do proxecto, sempre que se respecten as condicións establecidas nela.
+
+O texto completo da licenza está dispoñible no ficheiro `LICENSE` incluído na raíz do repositorio e na [páxina oficial da Free Software Foundation](https://www.gnu.org/licenses/fdl-1.3.html).
 
 ## Índice
 
-> *EXPLICACIÓN*: Simplemente indexa ordenadamente todo o tey proxecto.
-
-1. [Anteproyecto](./templates/1_Anteproxecto.md)
+1. [Anteproxecto](./templates/1_Anteproxecto.md)
 2. [Análise](./templates/2_Analise.md)
 3. [Deseño](./templates/3_Deseño.md)
 4. [Codificación e probas](./templates/4_Codificacion_e_probas.md)
@@ -55,9 +101,16 @@
 
 ## Guía de contribución
 
-> EXPLICACIÓN*: Tratándose dun proxecto de software libre, é moi importante que expoñas como se pode contribuír co teu proxecto. Algúns exemplos disto son realizar novas funcionalidades, corrección e/o optimización do código, realización de tests automatizados, novas interfaces de integración, desenvolvemento de plugins etc. Se o máis conciso que poidas.
+Calquera persoa interesada en colaborar con PawtnersFurever pode propoñer melloras ou comunicar posibles erros.
+
+Algunhas formas de contribuír son:
+
+- Propoñer novas funcionalidades.
+- Identificar e comunicar erros da aplicación.
+- Mellorar a interface e a accesibilidade.
+- Optimizar e mellorar o código existente.
+- Ampliar a documentación do proxecto.
+
+As propostas e correccións poden realizarse mediante *Issues* e *Pull Requests* no repositorio de GitHub.
 
 ## Links
-
-> EXPLICACIÓN*: Ligazóns externas e descipciones destas ligazóns que creas conveniente indicar aquí. Xeralmente xa van estar integrados coa túa documentación, pero se requires realizar unha listaxe deles, leste é o lugar.
->
