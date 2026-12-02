@@ -109,7 +109,7 @@ A aplicación estará aloxada nun **servidor web con Apache**, incluído nun hos
 
 **Diagrama de casos de uso**
 
-![Diagrama de casos de uso](../doc/img/DiagramaCasosDeUso.PNG)
+![Diagrama de casos de uso](../doc/img/DiagramaCasosDeUso.jpg)
 
 
 
@@ -117,11 +117,11 @@ A aplicación estará aloxada nun **servidor web con Apache**, incluído nun hos
 
 **Modelo Entidad/Relación:**
 
-![Modelo Entidad/Relación](../doc/img/Entidad-Relacion.png)
+![Modelo Entidad/Relación](../doc/img/Entidad-Relacion.jpg)
 
 **Modelo relacional:**
 
-![Modelo relacional](../doc/img/Modelo_relacional.png)
+![Modelo relacional](../doc/img/Modelo_relacional.jpg)
 
 ## 4- Deseño de interface de usuarios
 

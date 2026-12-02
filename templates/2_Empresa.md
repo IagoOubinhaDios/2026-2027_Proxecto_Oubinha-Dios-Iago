@@ -47,7 +47,7 @@ Por este motivo, pódese considerar que o mercado non está totalmente desabaste
 
 **Gráfico DAFO:**
 
-![DAFO](../doc/img/DAFO.PNG)
+![DAFO](../doc/img/DAFO.jpg)
 
 
 

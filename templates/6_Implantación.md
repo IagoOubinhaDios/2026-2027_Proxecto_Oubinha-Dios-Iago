@@ -246,7 +246,7 @@ Para consultar animais non será necesario, pero si para publicar información o
 
 Cada perfil de animal e de refuxio incluirá a posibilidade de mandar mensaxes ao refuxio correspondente.
 
-### Usuarios para pruebas
+### Usuarios para probas
 
 Co fin de facilitar as probar da aplicación, púxose no código que se ao entrar ao login non hai mínimo un usuario creado de cada tipo (administrador, usuario e refuxio), crearase un automáticamente. Os datos destos usuarios para iniciar sesión son:
 

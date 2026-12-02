@@ -123,6 +123,6 @@ A duración total estimada do proxecto será de aproximadamente **3 meses**, ten
  | **Codificación e probas** | 13/04/2026 | 2 meses | Desenvolvemento da aplicación utilizando PHP, MySQL, HTML, CSS e JavaScript. Implementación das funcionalidades principais: rexistro de usuarios, xestión de animais, visualización de información e formularios de contacto. Realización de probas para detectar e corrixir erros antes do despregue final. |
 
  ### Diagrama do proxecto
-![Diagrama Gantt](../doc/img/Gantt.PNG)
+![Diagrama Gantt](../doc/img/Gantt.jpg)
 
 [**<-Anterior**](../README.md)
