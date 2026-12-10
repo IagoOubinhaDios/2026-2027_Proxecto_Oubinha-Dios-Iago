@@ -139,29 +139,6 @@
     transform: scale(1.02);
 }
 
-
-/* ERROR */
-
-.error {
-    margin-top: 1.25rem;
-    background: #d64545;
-    padding: 0.875rem;
-    border-radius: 0.75rem;
-    text-align: center;
-    font-weight: bold;
-}
-
-
-/* ICONOS */
-
-.logos-twitter,
-.ic-outline-email,
-.group {
-    width: 2.625rem;
-    height: 2.625rem;
-}
-
-
 /* RESPONSIVE */
 
 @media (max-width: 600px) {

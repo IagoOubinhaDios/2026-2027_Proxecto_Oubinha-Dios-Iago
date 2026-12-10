@@ -1,7 +1,7 @@
 <?php
+
 namespace controller;
 
-use core\Request;
 use core\Response;
 use model\AnimalEnfermedadModel;
 use model\EnfermedadModel;
@@ -12,70 +12,32 @@ use model\vo\AnimalEnfermedadVo;
 
 class AnimalEnfermedadController extends Controller
 {
-    private Request $request;
-
     public function __construct()
     {
         parent::__construct();
-        $this->request = new Request();
-    }
-
-    public function show_animal(int $idAnimal)
-    {
-        try {
-
-            $registros =
-                AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                    $idAnimal
-                );
-
-            Response::json(
-                array_map(
-                    fn($r) => $r->toArray(),
-                    $registros
-                ),
-                200
-            );
-
-        } catch (\Throwable $th) {
-
-            error_log(
-                "AnimalEnfermedadController->show_animal() "
-                . $th->getMessage()
-            );
-
-            Response::serverError();
-        }
     }
 
     public function index(int $idAnimal)
     {
         try {
-
             $animal = AnimalModel::getById($idAnimal);
 
-            if ($_SESSION['usuario']['tipo'] !== 1 && $_SESSION['usuario']['id_refugio'] !== $animal->getIdRefugio()) {
-                $this->vista->showView(
-                    'detalle',
-                    [
-                        'tipo' => 'animal',
-                        'animal' => $animal,
-                        'refugios' => RefugioModel::getFilter(),
-                        'estados' => EstadosAnimalModel::get(),
-                        'enfermedades' => EnfermedadModel::getFilter(),
-                        'enfermedades_animal' => AnimalEnfermedadModel::getEnfermedadesByAnimal($animal->getIdAnimal()),
-                        'errores' => [
-                            'No tienes permitido ver las enfermedades de este animal'
-                        ]
-                    ]
+            if (!$animal) {
+                $this->redirigirConError(
+                    'Animal no encontrado',
+                    '/animales'
                 );
-                return;
+            }
+
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->redirigirConError(
+                    'No tienes permitido ver las enfermedades de este animal',
+                    '/animales/' . $idAnimal
+                );
             }
 
             $registros =
-                AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                    $idAnimal
-                );
+                AnimalEnfermedadModel::getEnfermedadesByAnimal($idAnimal);
 
             $this->vista->showView(
                 'listado',
@@ -87,22 +49,135 @@ class AnimalEnfermedadController extends Controller
             );
 
         } catch (\Throwable $th) {
-
             error_log(
-                "AnimalEnfermedadController->index() "
+                'AnimalEnfermedadController->index(): '
                 . $th->getMessage()
             );
 
+            $this->redirigirConError(
+                'Error al cargar las enfermedades del animal',
+                '/animales/' . $idAnimal
+            );
+        }
+    }
+
+    public function show(int $id_animal, int $id_enfermedad)
+    {
+        try {
+            $animal = AnimalModel::getById($id_animal);
+
+            if (!$animal) {
+                $this->redirigirConError(
+                    'Animal no encontrado',
+                    '/animales'
+                );
+            }
+
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->redirigirConError(
+                    'No tienes permiso para modificar las enfermedades de este animal',
+                    '/animales/' . $id_animal . '/enfermedades'
+                );
+            }
+
+            $enfermedadAnimal = AnimalEnfermedadModel::getById(
+                $id_animal,
+                $id_enfermedad
+            );
+
+            if (!$enfermedadAnimal) {
+                $this->redirigirConError(
+                    'La enfermedad no existe o no está asociada a este animal',
+                    '/animales/' . $id_animal . '/enfermedades'
+                );
+            }
+
+            $enfermedad = EnfermedadModel::getById($id_enfermedad);
+
+            if (!$enfermedad) {
+                $this->redirigirConError(
+                    'No se ha encontrado la enfermedad',
+                    '/animales/' . $id_animal . '/enfermedades'
+                );
+            }
+
+            $enfermedadesDisponibles = $this->obtenerEnfermedadesDisponibles($id_animal);
+
+            // Añadimos la enfermedad que ya tiene asociada este registro.
+            $enfermedadesDisponibles[] = $enfermedad;
+
             $this->vista->showView(
-                'listado',
+                'detalle',
                 [
                     'tipo' => 'enfermedades_animal',
-                    'enfermedades' => [],
                     'animal' => $animal,
-                    'errores' => [
-                        $th->getMessage()
-                    ]
+                    'enfermedad_animal' => $enfermedadAnimal,
+                    'enfermedad' => $enfermedad,
+                    'enfermedades' => $enfermedadesDisponibles
                 ]
+            );
+
+        } catch (\Throwable $th) {
+            error_log(
+                'AnimalEnfermedadController->show(): '
+                . $th->getMessage()
+            );
+
+            $this->redirigirConError(
+                'Error al cargar la enfermedad del animal',
+                '/animales/' . $id_animal . '/enfermedades'
+            );
+        }
+    }
+
+    public function add(int $id_animal)
+    {
+        try {
+            if ($id_animal <= 0) {
+                $this->redirigirConError(
+                    'Animal inválido',
+                    '/animales'
+                );
+            }
+
+            $animal = AnimalModel::getById($id_animal);
+
+            if (!$animal) {
+                $this->redirigirConError(
+                    'Animal no encontrado',
+                    '/animales'
+                );
+            }
+
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->redirigirConError(
+                    'No tienes permiso para gestionar las enfermedades de este animal',
+                    '/animales/' . $id_animal
+                );
+            }
+
+            $enfermedadesDisponibles =
+                $this->obtenerEnfermedadesDisponibles($id_animal);
+
+            $this->vista->showView(
+                'formulario',
+                [
+                    'tipo' => 'enfermedades_animal',
+                    'enfermedades' => $enfermedadesDisponibles,
+                    'id_animal' => $id_animal,
+                    'animal' => $animal
+                ]
+            );
+
+        } catch (\Throwable $th) {
+            error_log(
+                'AnimalEnfermedadController->add(): '
+                . $th->getMessage()
+            );
+
+            $this->redirigirConError(
+                'Error al intentar acceder al formulario',
+                '/animales/' . $id_animal . '/enfermedades'
             );
         }
     }
@@ -112,46 +187,55 @@ class AnimalEnfermedadController extends Controller
         $esAjax = ($_POST['ajax'] ?? '') === '1';
 
         try {
-
-            $errores = [];
-
-            if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-                return;
-            }
-
             $animal = AnimalModel::getById($idAnimal);
 
             if (!$animal) {
-
-                $errores[] = 'Animal no encontrado';
-
-            } else {
-
-                $tipo = (int) ($_SESSION['usuario']['tipo'] ?? 0);
-                $idRefugioSesion = (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
-
-                $puedeGestionar = (
-                    $tipo === 1 ||
-                    (
-                        $tipo === 3 &&
-                        $idRefugioSesion === (int) $animal->getIdRefugio()
-                    )
+                $this->responderError(
+                    'Animal no encontrado',
+                    404,
+                    $esAjax,
+                    '/animales'
                 );
-
-                if (!$puedeGestionar) {
-                    $errores[] = 'No tienes permiso para gestionar las enfermedades de este animal';
-                }
             }
 
-            $id_enfermedad = trim($_POST['id_enfermedad'] ?? '');
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->responderError(
+                    'No tienes permiso para gestionar las enfermedades de este animal',
+                    403,
+                    $esAjax,
+                    '/animales/' . $idAnimal
+                );
+            }
+
+            $errores = [];
+
+            $idEnfermedad = filter_var(
+                trim($_POST['id_enfermedad'] ?? ''),
+                FILTER_VALIDATE_INT
+            );
+
             $estado = trim($_POST['estado'] ?? '');
             $observaciones = trim($_POST['observaciones'] ?? '');
 
+            $enfermedadesDisponibles =
+                $this->obtenerEnfermedadesDisponibles($idAnimal);
+
             if (
-                $id_enfermedad === '' ||
-                !is_numeric($id_enfermedad)
+                $idEnfermedad === false ||
+                $idEnfermedad <= 0
             ) {
                 $errores[] = 'Enfermedad inválida';
+            } else {
+                $idsDisponibles = array_map(
+                    fn($enfermedad) =>
+                        (int) $enfermedad->getIdEnfermedad(),
+                    $enfermedadesDisponibles
+                );
+
+                if (!in_array($idEnfermedad, $idsDisponibles, true)) {
+                    $errores[] =
+                        'La enfermedad no existe o ya está asociada a este animal';
+                }
             }
 
             if ($estado === '') {
@@ -159,18 +243,11 @@ class AnimalEnfermedadController extends Controller
             }
 
             if (!empty($errores)) {
-
                 if ($esAjax) {
-
-                    http_response_code(422);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'errors' => $errores
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 422);
                 }
 
                 $this->vista->showView(
@@ -178,8 +255,9 @@ class AnimalEnfermedadController extends Controller
                     [
                         'tipo' => 'enfermedades_animal',
                         'errores' => $errores,
-                        'enfermedades' => EnfermedadModel::getFilter(),
-                        'id_animal' => $idAnimal
+                        'enfermedades' => $enfermedadesDisponibles,
+                        'id_animal' => $idAnimal,
+                        'animal' => $animal
                     ]
                 );
 
@@ -188,25 +266,18 @@ class AnimalEnfermedadController extends Controller
 
             $vo = new AnimalEnfermedadVo(
                 $idAnimal,
-                (int) $id_enfermedad,
+                $idEnfermedad,
                 date('Y-m-d'),
                 $estado,
-                $observaciones
+                $observaciones !== '' ? $observaciones : null
             );
 
             if (!AnimalEnfermedadModel::add($vo)) {
-
                 if ($esAjax) {
-
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo añadir la enfermedad'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView(
@@ -216,547 +287,406 @@ class AnimalEnfermedadController extends Controller
                         'errores' => [
                             'No se pudo añadir la enfermedad'
                         ],
-                        'enfermedades' => EnfermedadModel::getFilter(),
-                        'id_animal' => $idAnimal
+                        'enfermedades' =>
+                            $this->obtenerEnfermedadesDisponibles($idAnimal),
+                        'id_animal' => $idAnimal,
+                        'animal' => $animal
                     ]
                 );
 
                 return;
             }
 
+            $mensaje = 'Enfermedad añadida correctamente';
+
             if ($esAjax) {
-
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => true,
-                    'message' => 'Enfermedad añadida correctamente'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                    'message' => $mensaje,
+                    'redirect' => '/animales/' . $idAnimal . '/enfermedades'
+                ]);
             }
 
-            $this->vista->showView(
-                'listado',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' =>
-                        AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                            $idAnimal
-                        ),
-                    'animal' => $animal,
-                    'success' => 'Enfermedad añadida correctamente'
-                ]
+            $_SESSION['flash_success'] = $mensaje;
+
+            header(
+                'Location: /animales/' . $idAnimal . '/enfermedades'
             );
+            exit;
 
         } catch (\Throwable $th) {
-
             error_log(
-                'AnimalEnfermedadController->store() '
+                'AnimalEnfermedadController->store(): '
                 . $th->getMessage()
             );
 
             if ($esAjax) {
-
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al añadir la enfermedad'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ], 500);
             }
 
-            $this->vista->showView(
-                'formulario',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' => EnfermedadModel::getFilter(),
-                    'id_animal' => $idAnimal,
-                    'errores' => [
-                        'Error al añadir la enfermedad'
-                    ]
-                ]
+            $this->redirigirConError(
+                'Error al añadir la enfermedad',
+                '/animales/' . $idAnimal . '/enfermedades'
             );
         }
     }
 
-    public function add(int $id_animal)
+
+    public function update(int $id_animal, int $id_enfermedad)
     {
         $esAjax = ($_POST['ajax'] ?? '') === '1';
 
         try {
-
-            if ($id_animal <= 0) {
-
-                if ($esAjax) {
-
-                    http_response_code(422);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'Animal inválido'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'formulario',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'errores' => ['Animal inválido'],
-                        'enfermedades' => []
-                    ]
-                );
-
-                return;
-            }
-
             $animal = AnimalModel::getById($id_animal);
 
             if (!$animal) {
-
-                if ($esAjax) {
-
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'Animal no encontrado'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'formulario',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'errores' => ['Animal no encontrado'],
-                        'enfermedades' => [],
-                        'id_animal' => $id_animal
-                    ]
+                $this->responderError(
+                    'Animal no encontrado',
+                    404,
+                    $esAjax,
+                    '/animales'
                 );
-
-                return;
             }
 
-            $tipo = (int) ($_SESSION['usuario']['tipo'] ?? 0);
-            $idRefugioSesion = (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
-
-            $puedeGestionar = (
-                $tipo === 1 ||
-                (
-                    $tipo === 3 &&
-                    $idRefugioSesion === (int) $animal->getIdRefugio()
-                )
-            );
-
-            if (!$puedeGestionar) {
-
-                if ($esAjax) {
-
-                    http_response_code(403);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'No tienes permiso para gestionar las enfermedades de este animal'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'formulario',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'errores' => [
-                            'No tienes permiso para gestionar las enfermedades de este animal'
-                        ],
-                        'enfermedades' => [],
-                        'id_animal' => $id_animal
-                    ]
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->responderError(
+                    'No tienes permiso para modificar las enfermedades de este animal',
+                    403,
+                    $esAjax,
+                    '/animales/' . $id_animal . '/enfermedades'
                 );
-
-                return;
             }
 
-            $enfermedadesAnimal =
-                AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                    $id_animal
-                );
-
-            $idsEnfermedadesAnimal = array_map(
-                fn($ae) => $ae->getIdEnfermedad(),
-                $enfermedadesAnimal
+            // Recuperamos la asociación original.
+            $enfermedadAnimal = AnimalEnfermedadModel::getById(
+                $id_animal,
+                $id_enfermedad
             );
 
-            $todasEnfermedades = EnfermedadModel::getFilter();
+            if (!$enfermedadAnimal) {
+                $this->responderError(
+                    'La enfermedad no existe o no está asociada a este animal',
+                    404,
+                    $esAjax,
+                    '/animales/' . $id_animal . '/enfermedades'
+                );
+            }
 
-            $enfermedadesDisponibles = array_filter(
-                $todasEnfermedades,
-                fn($enfermedad) =>
-                    !in_array(
-                        $enfermedad->getIdEnfermedad(),
-                        $idsEnfermedadesAnimal
-                    )
+            // Recuperamos la enfermedad original.
+            $enfermedadOriginal = EnfermedadModel::getById(
+                $id_enfermedad
             );
 
-            if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            if (!$enfermedadOriginal) {
+                $this->responderError(
+                    'No se ha encontrado la enfermedad',
+                    404,
+                    $esAjax,
+                    '/animales/' . $id_animal . '/enfermedades'
+                );
+            }
 
-                $errores = [];
+            // Recogemos los datos enviados.
+            $idEnfermedadNueva = filter_var(
+                trim($_POST['id_enfermedad'] ?? ''),
+                FILTER_VALIDATE_INT
+            );
 
-                $id_enfermedad = trim(
-                    $_POST['id_enfermedad'] ?? ''
+            $estado = trim($_POST['estado'] ?? '');
+            $observaciones = trim($_POST['observaciones'] ?? '');
+
+            $errores = [];
+
+            // Validamos el identificador de la nueva enfermedad.
+            if (
+                $idEnfermedadNueva === false ||
+                $idEnfermedadNueva <= 0
+            ) {
+                $errores[] = 'Enfermedad inválida';
+            } else {
+                // Comprobamos que exista.
+                $enfermedadNueva = EnfermedadModel::getById(
+                    $idEnfermedadNueva
                 );
 
-                $fecha_diagnostico = trim(
-                    $_POST['fecha_diagnostico'] ?? ''
-                );
+                if (!$enfermedadNueva) {
+                    $errores[] = 'La enfermedad seleccionada no existe';
+                } else {
+                    // Enfermedades que todavía no tiene el animal.
+                    $enfermedadesDisponibles =
+                        $this->obtenerEnfermedadesDisponibles($id_animal);
 
-                $estado = trim(
-                    $_POST['estado'] ?? ''
-                );
-
-                $observaciones = trim(
-                    $_POST['observaciones'] ?? ''
-                );
-
-                if (
-                    $id_enfermedad === '' ||
-                    !is_numeric($id_enfermedad)
-                ) {
-                    $errores[] = 'Enfermedad inválida';
-                }
-
-                if ($estado === '') {
-                    $errores[] = 'Estado vacío';
-                }
-
-                if (!empty($errores)) {
-
-                    if ($esAjax) {
-
-                        http_response_code(422);
-                        header('Content-Type: application/json; charset=utf-8');
-
-                        echo json_encode([
-                            'success' => false,
-                            'errors' => $errores
-                        ], JSON_UNESCAPED_UNICODE);
-
-                        return;
-                    }
-
-                    $this->vista->showView(
-                        'formulario',
-                        [
-                            'tipo' => 'enfermedades_animal',
-                            'errores' => $errores,
-                            'enfermedades' => $enfermedadesDisponibles,
-                            'id_animal' => $id_animal
-                        ]
+                    $idsDisponibles = array_map(
+                        fn($enfermedad) =>
+                            (int) $enfermedad->getIdEnfermedad(),
+                        $enfermedadesDisponibles
                     );
 
-                    return;
-                }
+                    // También permitimos conservar la enfermedad original.
+                    $idsDisponibles[] = $id_enfermedad;
 
-                $animalEnfermedad = new AnimalEnfermedadVo(
-                    $id_animal,
-                    (int) $id_enfermedad,
-                    $fecha_diagnostico !== ''
-                    ? $fecha_diagnostico
-                    : date('Y-m-d'),
-                    $estado,
-                    $observaciones
-                );
-
-                if (!AnimalEnfermedadModel::add($animalEnfermedad)) {
-
-                    if ($esAjax) {
-
-                        http_response_code(500);
-                        header('Content-Type: application/json; charset=utf-8');
-
-                        echo json_encode([
-                            'success' => false,
-                            'error' => 'No se pudo añadir la enfermedad'
-                        ], JSON_UNESCAPED_UNICODE);
-
-                        return;
+                    if (
+                        !in_array(
+                            (int) $idEnfermedadNueva,
+                            $idsDisponibles,
+                            true
+                        )
+                    ) {
+                        $errores[] =
+                            'La enfermedad seleccionada ya está asociada a este animal';
                     }
-
-                    $this->vista->showView(
-                        'formulario',
-                        [
-                            'tipo' => 'enfermedades_animal',
-                            'errores' => [
-                                'No se pudo añadir la enfermedad'
-                            ],
-                            'enfermedades' => $enfermedadesDisponibles,
-                            'id_animal' => $id_animal
-                        ]
-                    );
-
-                    return;
                 }
+            }
 
+            if ($estado === '') {
+                $errores[] = 'El estado es obligatorio';
+            }
+
+            // Si hay errores, volvemos a mostrar el formulario.
+            if (!empty($errores)) {
                 if ($esAjax) {
-
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => true,
-                        'message' => 'Enfermedad añadida correctamente'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    Response::json([
+                        'success' => false,
+                        'errors' => $errores
+                    ], 422);
                 }
+
+                $enfermedadesDisponibles =
+                    $this->obtenerEnfermedadesDisponibles($id_animal);
+
+                // Añadimos la enfermedad original para mantenerla seleccionable.
+                $enfermedadesDisponibles[] = $enfermedadOriginal;
 
                 $this->vista->showView(
-                    'listado',
+                    'detalle',
                     [
                         'tipo' => 'enfermedades_animal',
-                        'enfermedades' =>
-                            AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                                $id_animal
-                            ),
                         'animal' => $animal,
-                        'success' => 'Enfermedad añadida correctamente'
+                        'enfermedad_animal' => $enfermedadAnimal,
+                        'enfermedad' => $enfermedadOriginal,
+                        'enfermedades' => $enfermedadesDisponibles,
+                        'refugios' => RefugioModel::getFilter(),
+                        'estados' => EstadosAnimalModel::get(),
+                        'errores' => $errores
                     ]
                 );
 
                 return;
             }
 
-            // GET: mostrar el formulario.
-            $this->vista->showView(
-                'formulario',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' => $enfermedadesDisponibles,
-                    'id_animal' => $id_animal
-                ]
+            // Actualizamos el objeto con los nuevos valores.
+            $enfermedadAnimal
+                ->setIdEnfermedad((int) $idEnfermedadNueva)
+                ->setEstado($estado)
+                ->setObservaciones(
+                    $observaciones !== '' ? $observaciones : null
+                );
+
+            // Actualizamos usando los identificadores originales.
+            $actualizado = AnimalEnfermedadModel::update(
+                $enfermedadAnimal,
+                $id_animal,
+                $id_enfermedad
             );
+
+            if (!$actualizado) {
+                $this->responderError(
+                    'No se pudo actualizar la enfermedad del animal',
+                    500,
+                    $esAjax,
+                    '/animales/' . $id_animal . '/enfermedades/' . $id_enfermedad
+                );
+            }
+
+            $mensaje =
+                'Enfermedad del animal actualizada correctamente';
+
+            if ($esAjax) {
+                Response::json([
+                    'success' => true,
+                    'message' => $mensaje,
+                    'id_enfermedad' => (int) $idEnfermedadNueva
+                ]);
+            }
+
+            $_SESSION['flash_success'] = $mensaje;
+
+            header(
+                'Location: /animales/' . $id_animal . '/enfermedades'
+            );
+            exit;
 
         } catch (\Throwable $th) {
-
             error_log(
-                'AnimalEnfermedadController->add() '
+                'AnimalEnfermedadController->update(): '
                 . $th->getMessage()
             );
 
             if ($esAjax) {
-
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
-                    'error' => 'Error al añadir la enfermedad'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                    'error' => 'Error al actualizar la enfermedad del animal'
+                ], 500);
             }
 
-            $this->vista->showView(
-                'formulario',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' => EnfermedadModel::getFilter(),
-                    'id_animal' => $id_animal,
-                    'errores' => [
-                        'Error al intentar acceder al formulario'
-                    ]
-                ]
+            $this->redirigirConError(
+                'Error al actualizar la enfermedad del animal',
+                '/animales/' . $id_animal . '/enfermedades'
             );
         }
     }
 
-    public function destroy(
-        int $idAnimal,
-        int $idEnfermedad
-    ) {
+
+    public function destroy(int $idAnimal, int $idEnfermedad)
+    {
         $esAjax = ($_POST['ajax'] ?? '') === '1';
 
         try {
-
             $animal = AnimalModel::getById($idAnimal);
 
             if (!$animal) {
-
-                if ($esAjax) {
-
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'Animal no encontrado'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'listado',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'enfermedades' => [],
-                        'errores' => ['Animal no encontrado']
-                    ]
+                $this->responderError(
+                    'Animal no encontrado',
+                    404,
+                    $esAjax,
+                    '/animales'
                 );
-
-                return;
             }
 
-            $tipo = (int) ($_SESSION['usuario']['tipo'] ?? 0);
-            $idRefugioSesion = (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
+            if (!$this->puedeGestionarEnfermedades($animal)) {
+                $this->responderError(
+                    'No tienes permiso para gestionar las enfermedades de este animal',
+                    403,
+                    $esAjax,
+                    '/animales/' . $idAnimal
+                );
+            }
 
-            $puedeGestionar = (
-                $tipo === 1 ||
-                (
-                    $tipo === 3 &&
-                    $idRefugioSesion === (int) $animal->getIdRefugio()
-                )
+            $enfermedadAnimal = AnimalEnfermedadModel::getById(
+                $idAnimal,
+                $idEnfermedad
             );
 
-            if (!$puedeGestionar) {
-
-                if ($esAjax) {
-
-                    http_response_code(403);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'No tienes permiso para gestionar las enfermedades de este animal'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'listado',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'enfermedades' =>
-                            AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                                $idAnimal
-                            ),
-                        'animal' => $animal,
-                        'errores' => [
-                            'No tienes permiso para gestionar las enfermedades de este animal'
-                        ]
-                    ]
+            if (!$enfermedadAnimal) {
+                $this->responderError(
+                    'La enfermedad no existe o no está asociada a este animal',
+                    404,
+                    $esAjax,
+                    '/animales/' . $idAnimal . '/enfermedades'
                 );
-
-                return;
             }
 
-            if (
-                AnimalEnfermedadModel::delete(
-                    $idAnimal,
-                    $idEnfermedad
-                )
-            ) {
-
-                if ($esAjax) {
-
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => true,
-                        'message' => 'Enfermedad eliminada correctamente'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
-                }
-
-                $this->vista->showView(
-                    'listado',
-                    [
-                        'tipo' => 'enfermedades_animal',
-                        'enfermedades' =>
-                            AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                                $idAnimal
-                            ),
-                        'animal' => $animal,
-                        'success' => 'Enfermedad eliminada correctamente'
-                    ]
+            if (!AnimalEnfermedadModel::delete($idAnimal, $idEnfermedad)) {
+                $this->responderError(
+                    'No se pudo eliminar la enfermedad',
+                    500,
+                    $esAjax,
+                    '/animales/' . $idAnimal . '/enfermedades'
                 );
-
-                return;
             }
+
+            $mensaje = 'Enfermedad eliminada correctamente';
 
             if ($esAjax) {
-
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'success' => false,
-                    'error' => 'No se pudo eliminar la enfermedad'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                Response::json([
+                    'success' => true,
+                    'message' => $mensaje
+                ]);
             }
 
-            $this->vista->showView(
-                'listado',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' =>
-                        AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                            $idAnimal
-                        ),
-                    'animal' => $animal,
-                    'errores' => [
-                        'No se pudo eliminar la enfermedad'
-                    ]
-                ]
+            $_SESSION['flash_success'] = $mensaje;
+
+            header(
+                'Location: /animales/' . $idAnimal . '/enfermedades'
             );
+            exit;
 
         } catch (\Throwable $th) {
-
             error_log(
-                'AnimalEnfermedadController->destroy() '
+                'AnimalEnfermedadController->destroy(): '
                 . $th->getMessage()
             );
 
             if ($esAjax) {
-
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
-                    'error' => 'Error al eliminar enfermedad de animal'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                    'error' => 'Error al eliminar la enfermedad del animal'
+                ], 500);
             }
 
-            $this->vista->showView(
-                'listado',
-                [
-                    'tipo' => 'enfermedades_animal',
-                    'enfermedades' =>
-                        AnimalEnfermedadModel::getEnfermedadesByAnimal(
-                            $idAnimal
-                        ),
-                    'animal' => $animal ?? null,
-                    'errores' => [
-                        'Error al eliminar enfermedad de animal'
-                    ]
-                ]
+            $this->redirigirConError(
+                'Error al eliminar la enfermedad del animal',
+                '/animales/' . $idAnimal . '/enfermedades'
             );
         }
+    }
+
+    private function puedeGestionarEnfermedades($animal): bool
+    {
+        $tipo = (int) ($_SESSION['usuario']['tipo'] ?? 0);
+        $idRefugioSesion = (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
+
+        return (
+            $tipo === 1 ||
+            (
+                $tipo === 3 &&
+                $idRefugioSesion === (int) $animal->getIdRefugio()
+            )
+        );
+    }
+
+    private function obtenerEnfermedadesDisponibles(int $idAnimal): array
+    {
+        $enfermedadesAnimal =
+            AnimalEnfermedadModel::getEnfermedadesByAnimal($idAnimal);
+
+        $idsEnfermedadesAnimal = array_map(
+            fn($enfermedad) =>
+                (int) $enfermedad->getIdEnfermedad(),
+            $enfermedadesAnimal
+        );
+
+        $todasLasEnfermedades = EnfermedadModel::getFilter();
+
+        return array_values(
+            array_filter(
+                $todasLasEnfermedades,
+                fn($enfermedad) =>
+                    !in_array(
+                        (int) $enfermedad->getIdEnfermedad(),
+                        $idsEnfermedadesAnimal,
+                        true
+                    )
+            )
+        );
+    }
+
+    private function redirigirConError(
+        string $mensaje,
+        string $url
+    ): void {
+        $_SESSION['flash_error'] = $mensaje;
+        header('Location: ' . $url);
+        exit;
+    }
+
+    private function responderError(
+        string $mensaje,
+        int $codigo,
+        bool $esAjax,
+        string $url
+    ): void {
+        if ($esAjax) {
+            Response::json([
+                'success' => false,
+                'error' => $mensaje,
+                'redirect' => $url
+            ], $codigo);
+        }
+
+        $this->redirigirConError($mensaje, $url);
     }
 }

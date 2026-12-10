@@ -2,7 +2,13 @@
 // MOSTRAR MENSAJES
 // --------------------------------------------------
 
+let redirigiendoPorSesionCaducada = false;
+
 function mostrarMensaje(tipo, texto) {
+
+    if (redirigiendoPorSesionCaducada) {
+        return;
+    }
 
     const contenedor = document.getElementById('mensajes-pagina');
 
@@ -58,14 +64,11 @@ async function realizarPeticion(url, opciones = {}) {
 
     }
 
+    // Declarar resultado antes de utilizarlo.
+
+    let resultado = null;
+
     const respuesta = await fetch(url, configuracion);
-
-    if (respuesta.status === 401) {
-        window.location.href = resultado.redirect || '/login';
-        return;
-    }
-
-    let resultado;
 
     try {
 
@@ -73,8 +76,27 @@ async function realizarPeticion(url, opciones = {}) {
 
     } catch (error) {
 
+        if (respuesta.status === 401) {
+            window.location.href = '/login';
+            return null;
+        }
+
         throw new Error('El servidor no devolvió una respuesta JSON válida');
 
+    }
+
+    // Sesión caducada.
+
+    if (respuesta.status === 401) {
+        redirigiendoPorSesionCaducada = true;
+
+        window.location.href = resultado.redirect || '/login';
+
+        return {
+            success: false,
+            error: resultado.error || 'Tu sesión ha caducado.',
+            sessionExpired: true
+        };
     }
 
     if (!respuesta.ok) {

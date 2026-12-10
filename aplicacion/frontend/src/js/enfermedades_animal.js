@@ -92,4 +92,86 @@ document.addEventListener('DOMContentLoaded', () => {
 
     });
 
+
+    const formularioEnfermedadAnimal = document.querySelector('form.enfermedad-animal-card');
+
+    if (formularioEnfermedadAnimal) {
+
+        formularioEnfermedadAnimal.addEventListener('submit', async (event) => {
+
+            event.preventDefault();
+
+            const parametros = new FormData(formularioEnfermedadAnimal);
+
+            const boton = formularioEnfermedadAnimal.querySelector(
+                'button[type="submit"]'
+            );
+
+            if (boton) {
+                boton.disabled = true;
+                boton.textContent = 'Guardando...';
+            }
+
+            try {
+
+                const resultado = await realizarPeticion(
+                    formularioEnfermedadAnimal.action,
+                    {
+                        method: 'POST',
+                        body: parametros
+                    }
+                );
+
+                if (!resultado.success) {
+                    throw new Error(
+                        resultado.error || 'No se pudo actualizar la enfermedad'
+                    );
+                }
+
+                // Actualizar la URL con el nuevo ID de enfermedad
+
+                const nuevaUrl = new URL(
+                    formularioEnfermedadAnimal.action,
+                    window.location.origin
+                );
+
+                nuevaUrl.pathname = nuevaUrl.pathname.replace(
+                    /\/\d+$/,
+                    '/' + resultado.id_enfermedad
+                );
+
+                formularioEnfermedadAnimal.action = nuevaUrl.pathname;
+
+                window.history.replaceState(
+                    null,
+                    '',
+                    nuevaUrl.pathname
+                );
+
+                // Mostrar confirmación
+
+                mostrarMensaje(
+                    'success',
+                    resultado.message || 'Enfermedad actualizada correctamente'
+                );
+
+            } catch (error) {
+
+                console.error(error);
+                mostrarMensaje('errors', error.message);
+
+            } finally {
+
+                if (boton) {
+                    boton.disabled = false;
+                    boton.textContent = 'Modificar';
+                }
+
+            }
+
+        });
+
+    }
+
+
 });

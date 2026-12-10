@@ -115,9 +115,9 @@ As ferramentas necesarias para executar a aplicación son:
 7. Configurar os parámetros de conexión á base de datos no ficheiro de configuración da aplicación:
    Host: localhost
    Usuario: root
-   Contrasinal:
+   Contrasinal: root
    Base de datos: pawtnersfurever
-8. Acceder á aplicación desde o navegador: http://localhost/pawtnersfurever
+8. Acceder á aplicación desde o navegador: http://localhost
 
 ### Usuarios da aplicación
 
@@ -258,7 +258,7 @@ Co fin de facilitar as probar da aplicación, púxose no código que se ao entra
   - __Nome de usuario__: **ioubina**
   - __Contrasinal__: **abc**
 
-- Administrador:
+- Refuxio:
   - __Nome de usuario__: **pfelices**
   - __Contrasinal__: **abc**
   - __Refuxio asociado__: **Patas Felices** (co documento SQL pra crear a base de datos adxuntado xunto ao proxecto, créanse varios refuxios pra axilizar o proceso de probas, sendo este refuxio un deles)

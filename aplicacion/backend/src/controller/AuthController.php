@@ -83,7 +83,7 @@ class AuthController extends Controller
             return;
         }
 
-        $token = self::createJwt($user, 3600);
+        $token = self::createJwt($user, 10);
 
         $_SESSION['usuario'] = [
             'id' => $user->getIdUsuario(),
@@ -99,7 +99,7 @@ class AuthController extends Controller
         setcookie(
             "token",
             $token,
-            time() + 3600,
+            time() + 10,
             "/",
             "",
             false,

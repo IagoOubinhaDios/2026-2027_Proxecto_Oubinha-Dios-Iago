@@ -1,14 +1,17 @@
 <?php
+
 namespace controller;
+
 use core\Request;
 use core\Response;
 use model\UsuarioModel;
 use model\RefugioModel;
 use model\vo\UsuarioVo;
-use Exception;
+
 class UsuarioController extends Controller
 {
     private Request $request;
+
     public function __construct()
     {
         parent::__construct();
@@ -17,6 +20,14 @@ class UsuarioController extends Controller
 
     public function index(): void
     {
+        $tipoSesion = (int) ($_SESSION['usuario']['tipo'] ?? 0);
+
+        if ($tipoSesion !== 1) {
+            $_SESSION['flash_error'] = 'No tienes permitido ver los usuarios';
+            header('Location: /animales');
+            exit;
+        }
+
         $filters = [
             'nombre' => $_GET['nombre'] ?? '',
             'apellidos' => $_GET['apellidos'] ?? '',
@@ -32,14 +43,10 @@ class UsuarioController extends Controller
         // Petición AJAX
         if (($_GET['ajax'] ?? '') === '1') {
 
-            header('Content-Type: application/json; charset=utf-8');
-
             if ($usuarios === null) {
-                http_response_code(500);
-                echo json_encode([
+                Response::json([
                     'error' => 'No se pudieron obtener los usuarios'
-                ]);
-                return;
+                ], 500);
             }
 
             $datos = [];
@@ -55,30 +62,34 @@ class UsuarioController extends Controller
                 ];
             }
 
-            echo json_encode($datos, JSON_UNESCAPED_UNICODE);
-            return;
+            Response::json($datos);
         }
 
         // Navegación normal
         $this->vista->showView(
-        'listado', 
-        [
-            'tipo' => 'usuario',
-            'usuarios' => $usuarios ?? [],
-            'error' => $usuarios === null
-                ? 'No se pudieron obtener los usuarios'
-                : null
-        ]);
+            'listado',
+            [
+                'tipo' => 'usuario',
+                'usuarios' => $usuarios ?? [],
+                'error' => $usuarios === null
+                    ? 'No se pudieron obtener los usuarios'
+                    : null
+            ]
+        );
     }
 
-
-    public function show(int $id_usuario)
+    public function show(int $id_usuario): void
     {
         try {
+            $idSesion = (int) ($_SESSION['usuario']['id'] ?? 0);
+            $tipoSesion = (int) ($_SESSION['usuario']['tipo'] ?? 0);
+
+            // Comprobar si el usuario existe
             $usuario = UsuarioModel::get($id_usuario);
+
             if (!$usuario) {
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'usuario',
                         'usuarios' => UsuarioModel::getFilter(),
@@ -87,13 +98,30 @@ class UsuarioController extends Controller
                         ]
                     ]
                 );
+
                 return;
             }
-            $this->vista->showView("detalle", ['tipo' => 'usuario', 'usuario' => $usuario]);
-        } catch (\Throwable $th) {
-            error_log("UsuarioController->show() " . $th->getMessage());
+
+            // Solo el administrador o el propio usuario pueden consultar el detalle
+            if ($tipoSesion !== 1 && $idSesion !== $id_usuario) {
+                header('Location: /animales');
+                exit;
+            }
+
+            // Mostrar el detalle
             $this->vista->showView(
-                "listado",
+                'detalle',
+                [
+                    'tipo' => 'usuario',
+                    'usuario' => $usuario
+                ]
+            );
+
+        } catch (\Throwable $th) {
+            error_log('UsuarioController->show() ' . $th->getMessage());
+
+            $this->vista->showView(
+                'listado',
                 [
                     'tipo' => 'usuario',
                     'usuarios' => UsuarioModel::getFilter(),
@@ -110,95 +138,13 @@ class UsuarioController extends Controller
         $refugios = RefugioModel::getRefugiosSinCuenta();
 
         $this->vista->showView(
-            "formulario",
+            'formulario',
             [
                 'tipo' => 'usuario',
-                "refugios" => $refugios
+                'refugios' => $refugios
             ]
         );
     }
-
-    // public function store()
-    // {
-    //     $errores = [];
-    //     $nombre_usuario = trim($_POST['nombre_usuario'] ?? '');
-    //     $nombre = trim($_POST['nombre'] ?? '');
-    //     $apellidos = trim($_POST['apellidos'] ?? '');
-    //     $email = trim($_POST['email'] ?? '');
-    //     $contrasena = trim($_POST['contrasena'] ?? '');
-    //     $telefono = trim($_POST['telefono'] ?? '');
-    //     $localizacion = trim($_POST['ubicacion'] ?? '');
-    //     $id_tipo = (int) ($_POST['id_tipo'] ?? 0);
-    //     $id_refugio = empty($_POST['id_refugio']) ? null : (int) $_POST['id_refugio'];
-    //     if ($nombre_usuario === '') {
-    //         $errores[] = "Nombre usuario vacío";
-    //     }
-    //     if ($email === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    //         $errores[] = "Email inválido";
-    //     }
-    //     if ($contrasena === '') {
-    //         $errores[] = "Contraseña vacía";
-    //     }
-    //     if ($id_tipo <= 0) {
-    //         $errores[] = "Tipo usuario inválido";
-    //     }
-
-
-    //     $fotografia = null;
-
-    //     if (
-    //         isset($_FILES['fotografia']) &&
-    //         $_FILES['fotografia']['error'] === UPLOAD_ERR_OK
-    //     ) {
-    //         $nombreTmp = $_FILES['fotografia']['tmp_name'];
-
-    //         $nombreArchivo =
-    //             time() . "_" .
-    //             basename($_FILES['fotografia']['name']);
-
-    //         // Ruta física: backend/uploads/usuarios/
-    //         $directorio =
-    //             dirname(__DIR__, 2) . "/uploads/usuarios/";
-
-    //         if (!is_dir($directorio)) {
-    //             mkdir($directorio, 0755, true);
-    //         }
-
-    //         $rutaDestino = $directorio . $nombreArchivo;
-
-    //         if (move_uploaded_file($nombreTmp, $rutaDestino)) {
-    //             $fotografia = $nombreArchivo;
-    //         }
-    //     }
-
-    //     if (!empty($errores)) {
-    //         $refugios = RefugioModel::getRefugiosSinCuenta();
-    //         $this->vista->showView("formulario", ['tipo' => 'usuario', "errores" => $errores, "refugios" => $refugios]);
-    //         return;
-    //     }
-    //     $usuario = new UsuarioVo(null, $nombre_usuario, $nombre, $apellidos, $email, $contrasena, $telefono, $localizacion, $id_tipo, 'Activo', date('Y-m-d H:i:s'), false, $id_refugio);
-    //     $usuario->setFotografia($fotografia);
-    //     if (!UsuarioModel::add($usuario)) {
-    //         $this->vista->showView(
-    //             "formulario",
-    //             [
-    //                 'tipo' => 'usuario',
-    //                 'refugios' => RefugioModel::getRefugiosSinCuenta(),
-    //                 'errores' => [
-    //                     'No se pudo crear el usuario'
-    //                 ]
-    //             ]
-    //         );
-    //     } else {
-    //         $this->vista->showView(
-    //             "login",
-    //             [
-    //                 'success' => 'Usuario creado correctamente'
-    //             ]
-    //         );
-    //     }
-
-    // }
 
     public function store(): void
     {
@@ -214,6 +160,7 @@ class UsuarioController extends Controller
             $telefono = trim($_POST['telefono'] ?? '');
             $localizacion = trim($_POST['ubicacion'] ?? '');
             $id_tipo = (int) ($_POST['id_tipo'] ?? 0);
+
             $id_refugio = empty($_POST['id_refugio'])
                 ? null
                 : (int) $_POST['id_refugio'];
@@ -236,15 +183,10 @@ class UsuarioController extends Controller
 
             if (!empty($errores)) {
                 if ($esAjax) {
-                    http_response_code(422);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'errors' => $errores
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 422);
                 }
 
                 $this->vista->showView('formulario', [
@@ -298,19 +240,12 @@ class UsuarioController extends Controller
                 $id_refugio
             );
 
-            // $usuario->setFotografia($fotografia);
-
             if (!UsuarioModel::add($usuario)) {
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo crear el usuario'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView('formulario', [
@@ -322,18 +257,13 @@ class UsuarioController extends Controller
                 return;
             }
 
-            // Mensaje temporal que se mostrará en la página de destino
             $_SESSION['flash_success'] = 'Usuario creado correctamente';
 
             if ($esAjax) {
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'redirect' => '/login'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ]);
             }
 
             // Envío tradicional
@@ -343,15 +273,10 @@ class UsuarioController extends Controller
             error_log('UsuarioController->store() ' . $th->getMessage());
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al crear el usuario'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ], 500);
             }
 
             $this->vista->showView('formulario', [
@@ -368,25 +293,18 @@ class UsuarioController extends Controller
         $esAjax = ($_POST['ajax'] ?? '') === '1';
 
         try {
-
             $usuarioActual = UsuarioModel::get($id_usuario);
 
             if (!$usuarioActual) {
-
                 if ($esAjax) {
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'Usuario no encontrado'
-                    ]);
-
-                    return;
+                    ], 404);
                 }
 
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'usuario',
                         'usuarios' => UsuarioModel::getFilter(),
@@ -409,12 +327,11 @@ class UsuarioController extends Controller
                 $nombreTmp = $_FILES['fotografia']['tmp_name'];
 
                 $nombreArchivo =
-                    time() . "_" .
+                    time() . '_' .
                     basename($_FILES['fotografia']['name']);
 
-                // Ruta física: backend/uploads/usuarios/
                 $directorio =
-                    dirname(__DIR__, 2) . "/uploads/usuarios/";
+                    dirname(__DIR__, 2) . '/uploads/usuarios/';
 
                 if (!is_dir($directorio)) {
                     mkdir($directorio, 0755, true);
@@ -441,37 +358,31 @@ class UsuarioController extends Controller
                 $usuarioActual->getIdTipo(),
 
                 $esAdmin
-                ? trim($_POST['estado'] ?? 'activo')
-                : $usuarioActual->getEstado(),
+                    ? trim($_POST['estado'] ?? 'activo')
+                    : $usuarioActual->getEstado(),
 
                 $fotografia,
 
                 $usuarioActual->getFechaRegistro(),
 
                 $esAdmin
-                ? (bool) ($_POST['premium'] ?? 0)
-                : $usuarioActual->getPremium(),
+                    ? (bool) ($_POST['premium'] ?? 0)
+                    : $usuarioActual->getPremium(),
 
                 $usuarioActual->getIdRefugio()
             );
 
             // Actualizar usuario en la base de datos
             if (!UsuarioModel::update($usuario)) {
-
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo actualizar el usuario'
-                    ]);
-
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'usuario',
                         'usuario' => $usuarioActual,
@@ -486,7 +397,6 @@ class UsuarioController extends Controller
 
             // Actualizar los datos de sesión si se modifica el usuario conectado
             if ($_SESSION['usuario']['id'] == $id_usuario) {
-
                 $_SESSION['usuario']['nombre_usuario'] =
                     $usuario->getNombreUsuario();
 
@@ -505,48 +415,35 @@ class UsuarioController extends Controller
 
             // Respuesta AJAX
             if ($esAjax) {
-
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'message' => 'Usuario actualizado correctamente',
                     'nombre_usuario' => $usuario->getNombreUsuario(),
                     'fotografia' => $usuario->getFotografia()
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ]);
             }
 
             // Respuesta normal
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'usuario',
-                    'usuario' => UsuarioModel::get($id_usuario),
-                    'success' => 'Usuario actualizado correctamente'
+                    'usuario' => UsuarioModel::get($id_usuario)
                 ]
             );
 
         } catch (\Throwable $th) {
-
-            error_log("UsuarioController->update() " . $th->getMessage());
+            error_log('UsuarioController->update() ' . $th->getMessage());
 
             if ($esAjax) {
-
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al actualizar el usuario'
-                ]);
-
-                return;
+                ], 500);
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'usuario',
                     'usuario' => $usuarioActual,
@@ -568,17 +465,11 @@ class UsuarioController extends Controller
 
             // Solo el administrador o el propio usuario pueden eliminar la cuenta
             if ($tipoSesion !== 1 && $idSesion !== $id_usuario) {
-                http_response_code(403);
-
                 if ($esAjax) {
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No tienes permiso para eliminar este usuario'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 403);
                 }
 
                 $this->vista->showView('detalle', [
@@ -594,15 +485,10 @@ class UsuarioController extends Controller
 
             if (!UsuarioModel::delete($id_usuario)) {
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo eliminar el usuario'
-                    ], JSON_UNESCAPED_UNICODE);
-
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView('detalle', [
@@ -648,14 +534,10 @@ class UsuarioController extends Controller
             }
 
             if ($esAjax) {
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'redirect' => $redirect
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ]);
             }
 
             // Navegación tradicional
@@ -666,15 +548,10 @@ class UsuarioController extends Controller
             error_log('UsuarioController->destroy() ' . $th->getMessage());
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al eliminar el usuario'
-                ], JSON_UNESCAPED_UNICODE);
-
-                return;
+                ], 500);
             }
 
             $this->vista->showView('detalle', [

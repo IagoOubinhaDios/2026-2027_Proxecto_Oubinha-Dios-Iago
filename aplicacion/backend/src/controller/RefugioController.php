@@ -3,6 +3,7 @@
 namespace controller;
 
 use core\Request;
+use core\Response;
 use model\RefugioModel;
 use model\vo\RefugioVo;
 
@@ -25,7 +26,6 @@ class RefugioController extends Controller
     public function index()
     {
         try {
-
             $filters = [
                 'nombre' => $_GET['nombre'] ?? null,
                 'ciudad' => $_GET['ciudad'] ?? null,
@@ -40,8 +40,7 @@ class RefugioController extends Controller
             }
 
             // Respuesta AJAX
-            if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-
+            if (($_GET['ajax'] ?? '') === '1') {
                 $resultado = [];
 
                 foreach ($refugios as $refugio) {
@@ -57,13 +56,11 @@ class RefugioController extends Controller
                     ];
                 }
 
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode($resultado);
-                exit;
+                Response::json($resultado);
             }
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'refugio',
                     'refugios' => $refugios
@@ -71,21 +68,18 @@ class RefugioController extends Controller
             );
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->index(): "
+                'RefugioController->index(): '
                 . $th->getMessage()
             );
 
-            if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'error' => 'Error al filtrar los refugios'
-                ]);
-
-                exit;
+            if (($_GET['ajax'] ?? '') === '1') {
+                Response::json(
+                    [
+                        'error' => 'Error al filtrar los refugios'
+                    ],
+                    500
+                );
             }
         }
     }
@@ -99,13 +93,11 @@ class RefugioController extends Controller
     public function show(int $id_refugio)
     {
         try {
-
             $data = RefugioModel::get($id_refugio);
 
             if ($data !== null) {
-
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'refugio',
                         'refugio' => $data['refugio'],
@@ -114,9 +106,8 @@ class RefugioController extends Controller
                 );
 
             } else {
-
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'refugio',
                         'refugios' => RefugioModel::getFilter(),
@@ -126,9 +117,8 @@ class RefugioController extends Controller
             }
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->show(): "
+                'RefugioController->show(): '
                 . $th->getMessage()
             );
         }
@@ -143,21 +133,19 @@ class RefugioController extends Controller
     public function add()
     {
         try {
-
             $this->vista->showView(
-                "formulario",
+                'formulario',
                 ['tipo' => 'refugio']
             );
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->add(): "
+                'RefugioController->add(): '
                 . $th->getMessage()
             );
 
             $this->vista->showView(
-                "formulario",
+                'formulario',
                 [
                     'tipo' => 'refugio',
                     'errores' => [
@@ -177,8 +165,7 @@ class RefugioController extends Controller
     public function store()
     {
         try {
-
-            $ajax = isset($_POST['ajax']) && $_POST['ajax'] === '1';
+            $ajax = ($_POST['ajax'] ?? '') === '1';
 
             $errores = [];
 
@@ -223,12 +210,12 @@ class RefugioController extends Controller
                 $nombreTmp = $_FILES['fotografia']['tmp_name'];
 
                 $nombreArchivo =
-                    time() . "_" .
+                    time() . '_' .
                     basename($_FILES['fotografia']['name']);
 
                 // Ruta física: backend/uploads/refugios/
                 $directorio =
-                    dirname(__DIR__, 2) . "/uploads/refugios/";
+                    dirname(__DIR__, 2) . '/uploads/refugios/';
 
                 if (!is_dir($directorio)) {
                     mkdir($directorio, 0755, true);
@@ -248,21 +235,18 @@ class RefugioController extends Controller
             */
 
             if (!empty($errores)) {
-
                 if ($ajax) {
-                    http_response_code(400);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'errors' => $errores
-                    ]);
-
-                    exit;
+                    Response::json(
+                        [
+                            'success' => false,
+                            'errors' => $errores
+                        ],
+                        400
+                    );
                 }
 
                 $this->vista->showView(
-                    "formulario",
+                    'formulario',
                     [
                         'tipo' => 'refugio',
                         'errores' => $errores
@@ -300,21 +284,18 @@ class RefugioController extends Controller
             */
 
             if (!RefugioModel::add($refugio)) {
-
                 if ($ajax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'No se pudo añadir el refugio'
-                    ]);
-
-                    exit;
+                    Response::json(
+                        [
+                            'success' => false,
+                            'error' => 'No se pudo añadir el refugio'
+                        ],
+                        500
+                    );
                 }
 
                 $this->vista->showView(
-                    "formulario",
+                    'formulario',
                     [
                         'tipo' => 'refugio',
                         'errores' => ['No se pudo añadir el refugio']
@@ -322,20 +303,15 @@ class RefugioController extends Controller
                 );
 
             } else {
-
                 if ($ajax) {
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => true,
                         'redirect' => '/refugios'
                     ]);
-
-                    exit;
                 }
 
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'refugio',
                         'refugios' => RefugioModel::getFilter(),
@@ -347,26 +323,23 @@ class RefugioController extends Controller
             }
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->store(): "
+                'RefugioController->store(): '
                 . $th->getMessage()
             );
 
-            if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'success' => false,
-                    'error' => 'Error al añadir refugio'
-                ]);
-
-                exit;
+            if (($_POST['ajax'] ?? '') === '1') {
+                Response::json(
+                    [
+                        'success' => false,
+                        'error' => 'Error al añadir refugio'
+                    ],
+                    500
+                );
             }
 
             $this->vista->showView(
-                "formulario",
+                'formulario',
                 [
                     'tipo' => 'refugio',
                     'errores' => ['Error al añadir refugio']
@@ -384,27 +357,23 @@ class RefugioController extends Controller
     public function update(int $id_refugio)
     {
         try {
-
-            $ajax = isset($_POST['ajax']) && $_POST['ajax'] === '1';
+            $ajax = ($_POST['ajax'] ?? '') === '1';
 
             $refugioActual = RefugioModel::getById($id_refugio);
 
             if (!$refugioActual) {
-
                 if ($ajax) {
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'Refugio no encontrado'
-                    ]);
-
-                    exit;
+                    Response::json(
+                        [
+                            'success' => false,
+                            'error' => 'Refugio no encontrado'
+                        ],
+                        404
+                    );
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'refugio',
                         'errores' => ['Refugio no encontrado']
@@ -429,12 +398,12 @@ class RefugioController extends Controller
                 $nombreTmp = $_FILES['fotografia']['tmp_name'];
 
                 $nombreArchivo =
-                    time() . "_" .
+                    time() . '_' .
                     basename($_FILES['fotografia']['name']);
 
                 // Ruta física: backend/uploads/refugios/
                 $directorio =
-                    dirname(__DIR__, 2) . "/uploads/refugios/";
+                    dirname(__DIR__, 2) . '/uploads/refugios/';
 
                 if (!is_dir($directorio)) {
                     mkdir($directorio, 0755, true);
@@ -476,18 +445,13 @@ class RefugioController extends Controller
             $ok = RefugioModel::update($refugio);
 
             if ($ok) {
-
                 if ($ajax) {
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => true,
                         'message' => 'Refugio modificado correctamente',
                         'nombre' => $refugio->getNombre(),
                         'fotografia' => $refugio->getFotografia()
                     ]);
-
-                    exit;
                 }
 
                 $data = RefugioModel::get($id_refugio);
@@ -497,8 +461,7 @@ class RefugioController extends Controller
                     [
                         'tipo' => 'refugio',
                         'refugio' => $data['refugio'],
-                        'total_animales' => $data['total_animales'],
-                        'success' => 'Refugio modificado correctamente'
+                        'total_animales' => $data['total_animales']
                     ]
                 );
 
@@ -506,19 +469,17 @@ class RefugioController extends Controller
             }
 
             if ($ajax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'success' => false,
-                    'error' => 'No se pudo modificar el refugio'
-                ]);
-
-                exit;
+                Response::json(
+                    [
+                        'success' => false,
+                        'error' => 'No se pudo modificar el refugio'
+                    ],
+                    500
+                );
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'refugio',
                     'errores' => ['No se pudo modificar refugio']
@@ -526,22 +487,19 @@ class RefugioController extends Controller
             );
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->update(): "
+                'RefugioController->update(): '
                 . $th->getMessage()
             );
 
-            if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'success' => false,
-                    'error' => 'Error al modificar refugio'
-                ]);
-
-                exit;
+            if (($_POST['ajax'] ?? '') === '1') {
+                Response::json(
+                    [
+                        'success' => false,
+                        'error' => 'Error al modificar refugio'
+                    ],
+                    500
+                );
             }
 
             $this->vista->showView(
@@ -563,78 +521,66 @@ class RefugioController extends Controller
     public function destroy(int $id_refugio)
     {
         try {
-
-            $ajax = isset($_GET['ajax']) && $_GET['ajax'] === '1';
+            $ajax = ($_GET['ajax'] ?? '') === '1';
 
             if (!RefugioModel::delete($id_refugio)) {
-
                 if ($ajax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
-                        'success' => false,
-                        'error' => 'No se pudo eliminar el refugio'
-                    ]);
-
-                    exit;
+                    Response::json(
+                        [
+                            'success' => false,
+                            'error' => 'No se pudo eliminar el refugio'
+                        ],
+                        500
+                    );
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'refugio',
-                        'errores' => ["No se pudo eliminar"]
+                        'errores' => ['No se pudo eliminar']
                     ]
                 );
 
             } else {
-
                 if ($ajax) {
-                    header('Content-Type: application/json; charset=utf-8');
-
-                    echo json_encode([
+                    Response::json([
                         'success' => true,
                         'redirect' => '/refugios'
                     ]);
-
-                    exit;
                 }
 
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'refugio',
                         'refugios' => RefugioModel::getFilter(),
-                        "success" => 'Refugio eliminado correctamente'
+                        'success' => 'Refugio eliminado correctamente'
                     ]
                 );
             }
 
         } catch (\Throwable $th) {
-
             error_log(
-                "RefugioController->destroy(): "
+                'RefugioController->destroy(): '
                 . $th->getMessage()
             );
 
-            if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-
-                echo json_encode([
-                    'success' => false,
-                    'error' => 'Error al eliminar refugio'
-                ]);
-
-                exit;
+            if (($_GET['ajax'] ?? '') === '1') {
+                Response::json(
+                    [
+                        'success' => false,
+                        'error' => 'Error al eliminar refugio'
+                    ],
+                    500
+                );
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'refugio',
-                    'errores' => ["Error al eliminar"]
+                    'errores' => ['Error al eliminar']
                 ]
             );
         }

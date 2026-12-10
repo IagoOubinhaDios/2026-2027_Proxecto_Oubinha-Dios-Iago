@@ -416,11 +416,12 @@ $campoUsuario = static function ($usuario, string $clave, string $metodo, $porDe
 
                 </div>
 
-                <?php if (in_array($tipoUsuario, [1, 3], true)): ?>
-                    <div class="enlaces">
+                <div class="enlaces">
+                    <a href="/refugios">Ver refugios</a>
+                    <?php if (in_array($tipoUsuario, [1, 3], true)): ?>
                         <a href="/animales/add">Añadir animal</a>
-                    </div>
-                <?php endif; ?>
+                    <?php endif; ?>
+                </div>
 
                 <?php break; ?>
 
@@ -599,6 +600,11 @@ $campoUsuario = static function ($usuario, string $clave, string $metodo, $porDe
                                     <form
                                         action="/animales/<?= (int) $animal->getIdAnimal() ?>/enfermedades/<?= (int) $row->getIdEnfermedad() ?>"
                                         method="POST" class="formulario-accion formulario-quitar-enfermedad">
+
+                                        <a href="/animales/<?= (int) $animal->getIdAnimal() ?>/enfermedades/<?= (int) $row->getIdEnfermedad() ?>"
+                                            class="boton-ver">
+                                            Modificar
+                                        </a>
 
                                         <input type="hidden" name="_method" value="DELETE">
 
@@ -948,11 +954,12 @@ $campoUsuario = static function ($usuario, string $clave, string $metodo, $porDe
 
                 </div>
 
-                <?php if ($tipoUsuario === 1): ?>
-                    <div class="enlaces">
+                <div class="enlaces">
+                    <a href="/animales">Ver animales</a>
+                     <?php if ($tipoUsuario === 1): ?>
                         <a href="/refugios/add">Añadir refugio</a>
-                    </div>
-                <?php endif; ?>
+                    <?php endif; ?>
+                </div>
 
                 <?php break; ?>
 
@@ -1138,7 +1145,7 @@ $campoUsuario = static function ($usuario, string $clave, string $metodo, $porDe
 <script src="/js/funciones.js"></script>
 
 <?php if ($tipo !== 'mensaje'): ?>
-    <script src="/js/<?= $esc($tipo)?>.js" ></script>
+    <script src="/js/<?= $esc($tipo) ?>.js"></script>
 <?php endif; ?>
 
 <?php if ($tipo === 'animal'): ?>

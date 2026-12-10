@@ -1,6 +1,6 @@
 <header class="cabecera">
 
-    <div class="branding" onclick="window.location.href='/'">
+    <div class="branding" onclick="window.location.href='/animales'">
 
         <img class="logo" src="/assets/img/LogoPawtnersFurever.png" alt="Logo PawtnersFurever">
 

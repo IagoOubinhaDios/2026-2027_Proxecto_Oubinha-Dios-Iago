@@ -3,6 +3,7 @@
 namespace controller;
 
 use core\Request;
+use core\Response;
 use model\EnfermedadModel;
 use model\vo\EnfermedadVo;
 
@@ -16,19 +17,22 @@ class EnfermedadController extends Controller
         $this->request = new Request();
     }
 
-    /**
-     * Envía una respuesta JSON y termina la ejecución.
-     */
-    private function responderJson(array $datos, int $codigo = 200): void
+    private function puedeAcceder(): bool
     {
-        http_response_code($codigo);
-        header('Content-Type: application/json; charset=utf-8');
+        $tipoSesion = (int) ($_SESSION['usuario']['tipo'] ?? 0);
 
-        echo json_encode(
-            $datos,
-            JSON_UNESCAPED_UNICODE
-        );
+        return in_array($tipoSesion, [1, 3], true);
+    }
 
+    private function comprobarAcceso(): void
+    {
+        if ($this->puedeAcceder()) {
+            return;
+        }
+
+        $_SESSION['flash_error'] = 'No tienes permitido acceder a la gestión de enfermedades.';
+
+        header('Location: /animales');
         exit;
     }
 
@@ -37,6 +41,8 @@ class EnfermedadController extends Controller
      */
     public function index()
     {
+        $this->comprobarAcceso();
+
         try {
 
             $filters = [
@@ -67,7 +73,7 @@ class EnfermedadController extends Controller
                     ];
                 }
 
-                $this->responderJson($resultado);
+                Response::json($resultado);
             }
 
             $this->vista->showView(
@@ -86,7 +92,7 @@ class EnfermedadController extends Controller
             );
 
             if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'error' => 'Error al cargar las enfermedades'
                 ], 500);
             }
@@ -107,8 +113,10 @@ class EnfermedadController extends Controller
     /**
      * Mostrar formulario de creación.
      */
-    public function addEnfermedad()
+    public function add()
     {
+        $this->comprobarAcceso();
+
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $this->store();
             return;
@@ -127,6 +135,8 @@ class EnfermedadController extends Controller
      */
     public function store()
     {
+        $this->comprobarAcceso();
+
         $errores = [];
 
         $nombre = trim($_POST['nombre'] ?? '');
@@ -149,7 +159,7 @@ class EnfermedadController extends Controller
         if (!empty($errores)) {
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'errors' => $errores
                 ], 422);
@@ -181,7 +191,7 @@ class EnfermedadController extends Controller
             if (!$resultado) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo añadir la enfermedad'
                     ], 500);
@@ -204,7 +214,7 @@ class EnfermedadController extends Controller
 
                 $_SESSION['flash_success'] = 'Enfermedad añadida correctamente';
 
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'redirect' => '/enfermedades'
                 ]);
@@ -226,7 +236,7 @@ class EnfermedadController extends Controller
             );
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al crear la enfermedad'
                 ], 500);
@@ -249,6 +259,8 @@ class EnfermedadController extends Controller
      */
     public function show(int $id)
     {
+        $this->comprobarAcceso();
+
         try {
 
             $enfermedad = EnfermedadModel::getById($id);
@@ -302,6 +314,8 @@ class EnfermedadController extends Controller
      */
     public function update(int $id)
     {
+        $this->comprobarAcceso();
+
         $enfermedad = null;
 
         try {
@@ -311,7 +325,7 @@ class EnfermedadController extends Controller
             if (!$enfermedad) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Enfermedad no encontrada'
                     ], 404);
@@ -341,7 +355,7 @@ class EnfermedadController extends Controller
             if (!empty($errores)) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'errors' => $errores
                     ], 422);
@@ -367,7 +381,7 @@ class EnfermedadController extends Controller
             if (!EnfermedadModel::update($enfermedad)) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo modificar la enfermedad'
                     ], 500);
@@ -391,7 +405,7 @@ class EnfermedadController extends Controller
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
 
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'nombre' => $enfermedadActualizada->getNombre(),
                     'descripcion' => $enfermedadActualizada->getDescripcion(),
@@ -417,7 +431,7 @@ class EnfermedadController extends Controller
             );
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al modificar la enfermedad'
                 ], 500);
@@ -441,6 +455,8 @@ class EnfermedadController extends Controller
      */
     public function destroy(int $id)
     {
+        $this->comprobarAcceso();
+
         try {
 
             $enfermedad = EnfermedadModel::getById($id);
@@ -448,7 +464,7 @@ class EnfermedadController extends Controller
             if (!$enfermedad) {
 
                 if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Enfermedad no encontrada'
                     ], 404);
@@ -460,7 +476,7 @@ class EnfermedadController extends Controller
             if (!EnfermedadModel::delete($id)) {
 
                 if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo eliminar la enfermedad'
                     ], 500);
@@ -484,7 +500,7 @@ class EnfermedadController extends Controller
 
                 $_SESSION['flash_success'] = 'Enfermedad eliminada correctamente';
 
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'redirect' => '/enfermedades'
                 ]);
@@ -506,7 +522,7 @@ class EnfermedadController extends Controller
             );
 
             if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al eliminar la enfermedad'
                 ], 500);

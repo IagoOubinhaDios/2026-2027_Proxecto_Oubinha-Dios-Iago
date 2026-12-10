@@ -20,29 +20,12 @@ class FavoritoController extends Controller
         $this->request = new Request();
     }
 
-    // =========================
-    // AUXILIARES AJAX
-    // =========================
-
     private function esAjax(): bool
     {
         return (
             ($_GET['ajax'] ?? '') === '1' ||
             ($_POST['ajax'] ?? '') === '1'
         );
-    }
-
-    private function responderJson(array $datos, int $codigo = 200): void
-    {
-        http_response_code($codigo);
-        header('Content-Type: application/json; charset=utf-8');
-
-        echo json_encode(
-            $datos,
-            JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE
-        );
-
-        exit;
     }
 
     /**
@@ -94,7 +77,7 @@ class FavoritoController extends Controller
             if (!$this->puedeVerFavoritos($idUsuario)) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No tienes permiso para consultar estos favoritos'
                     ], 403);
@@ -119,7 +102,7 @@ class FavoritoController extends Controller
             $favoritos = FavoritoModel::getByUsuarioId($idUsuario);
 
             if ($this->esAjax()) {
-                $this->responderJson(
+                Response::json(
                     $this->datosFavoritos($favoritos)
                 );
             }
@@ -140,7 +123,7 @@ class FavoritoController extends Controller
             );
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al cargar favoritos'
                 ], 500);
@@ -240,7 +223,7 @@ class FavoritoController extends Controller
             if (!isset($_SESSION['usuario'])) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Debes iniciar sesión'
                     ], 401);
@@ -255,7 +238,7 @@ class FavoritoController extends Controller
             $registros = FavoritoModel::getByUsuarioId($idUsuario);
 
             if ($this->esAjax()) {
-                $this->responderJson(
+                Response::json(
                     $this->datosFavoritos($registros)
                 );
             }
@@ -276,7 +259,7 @@ class FavoritoController extends Controller
             );
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al mostrar favoritos'
                 ], 500);
@@ -299,14 +282,14 @@ class FavoritoController extends Controller
     // AÑADIR FAVORITO
     // =========================
 
-    public function addFavorito(int $idAnimal)
+    public function add(int $idAnimal)
     {
         try {
 
             if (!isset($_SESSION['usuario'])) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Debes iniciar sesión'
                     ], 401);
@@ -323,7 +306,7 @@ class FavoritoController extends Controller
             if (!$animal) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Animal no encontrado'
                     ], 404);
@@ -345,7 +328,7 @@ class FavoritoController extends Controller
             if (FavoritoModel::existe($idUsuario, $idAnimal)) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => true,
                         'already_exists' => true,
                         'message' => 'El animal ya está en favoritos'
@@ -374,7 +357,7 @@ class FavoritoController extends Controller
             if (!FavoritoModel::add($favorito)) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo añadir a favoritos'
                     ], 500);
@@ -395,7 +378,7 @@ class FavoritoController extends Controller
             }
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'already_exists' => false,
                     'message' => 'Añadido a favoritos correctamente'
@@ -406,20 +389,19 @@ class FavoritoController extends Controller
                 'detalle',
                 [
                     'tipo' => 'animal',
-                    'animal' => $animal,
-                    'success' => 'Añadido a favoritos correctamente'
+                    'animal' => $animal
                 ]
             );
 
         } catch (\Throwable $th) {
 
             error_log(
-                'FavoritoController->addFavorito(): '
+                'FavoritoController->add(): '
                 . $th->getMessage()
             );
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al añadir a favoritos'
                 ], 500);
@@ -440,14 +422,14 @@ class FavoritoController extends Controller
     // ELIMINAR FAVORITO
     // =========================
 
-    public function deleteFavorito(int $idAnimal)
+    public function destroy(int $idAnimal)
     {
         try {
 
             if (!isset($_SESSION['usuario'])) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Debes iniciar sesión'
                     ], 401);
@@ -462,7 +444,7 @@ class FavoritoController extends Controller
             if (!FavoritoModel::existe($idUsuario, $idAnimal)) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Este animal no está en tus favoritos'
                     ], 404);
@@ -485,7 +467,7 @@ class FavoritoController extends Controller
             if (!FavoritoModel::delete($idUsuario, $idAnimal)) {
 
                 if ($this->esAjax()) {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo eliminar de favoritos'
                     ], 500);
@@ -506,7 +488,7 @@ class FavoritoController extends Controller
             }
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'message' => 'Favorito eliminado correctamente',
                     'id_animal' => $idAnimal
@@ -517,20 +499,19 @@ class FavoritoController extends Controller
                 'listado',
                 [
                     'tipo' => 'favorito',
-                    'animales' => FavoritoModel::getByUsuarioId($idUsuario),
-                    'success' => 'Favorito eliminado correctamente'
+                    'animales' => FavoritoModel::getByUsuarioId($idUsuario)
                 ]
             );
 
         } catch (\Throwable $th) {
 
             error_log(
-                'FavoritoController->deleteFavorito(): '
+                'FavoritoController->destroy(): '
                 . $th->getMessage()
             );
 
             if ($this->esAjax()) {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al eliminar de favoritos'
                 ], 500);

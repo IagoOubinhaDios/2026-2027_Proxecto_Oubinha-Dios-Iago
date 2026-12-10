@@ -3,6 +3,7 @@
 namespace controller;
 
 use core\Request;
+use core\Response;
 use model\AdopcionModel;
 use model\AnimalModel;
 use model\EstadosAnimalModel;
@@ -21,7 +22,6 @@ class AdopcionController extends Controller
         $this->request = new Request();
     }
 
-
     public function index()
     {
         $esAjax = ($_GET['ajax'] ?? '') === '1';
@@ -39,23 +39,18 @@ class AdopcionController extends Controller
 
             if ($esAjax) {
                 if ($adopciones === null) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudieron cargar las solicitudes de adopción'
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 500);
                 }
 
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode($adopciones, JSON_UNESCAPED_UNICODE);
-                return;
+                Response::json($adopciones);
             }
 
             if ($adopciones !== null) {
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'adopcion',
                         'adopciones' => $adopciones,
@@ -64,7 +59,7 @@ class AdopcionController extends Controller
                 );
             } else {
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'adopcion',
                         'adopciones' => [],
@@ -77,20 +72,17 @@ class AdopcionController extends Controller
             }
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->index() " . $th->getMessage());
+            error_log('AdopcionController->index() ' . $th->getMessage());
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al mostrar las solicitudes de adopción'
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ], 500);
             }
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => [],
@@ -128,13 +120,14 @@ class AdopcionController extends Controller
                         ]
                     ]
                 );
+
                 return;
             }
 
             $adopciones = AdopcionModel::getByIdAnimal($idAnimal);
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => $adopciones ?? [],
@@ -143,10 +136,10 @@ class AdopcionController extends Controller
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->listarAdopcionesAnimal() " . $th->getMessage());
+            error_log('AdopcionController->listarAdopcionesAnimal() ' . $th->getMessage());
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => [],
@@ -179,13 +172,14 @@ class AdopcionController extends Controller
                         ]
                     ]
                 );
+
                 return;
             }
 
             $adopciones = AdopcionModel::getByIdRefugio($idRefugio);
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => $adopciones ?? [],
@@ -194,10 +188,10 @@ class AdopcionController extends Controller
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->listarAdopcionesRefugio() " . $th->getMessage());
+            error_log('AdopcionController->listarAdopcionesRefugio() ' . $th->getMessage());
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => [],
@@ -217,7 +211,7 @@ class AdopcionController extends Controller
 
             if ($adopcion === null) {
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'adopcion',
                         'adopciones' => AdopcionModel::getFilter() ?? [],
@@ -227,6 +221,7 @@ class AdopcionController extends Controller
                         ]
                     ]
                 );
+
                 return;
             }
 
@@ -236,20 +231,23 @@ class AdopcionController extends Controller
             $usuario = UsuarioModel::getById($adopcion->getIdUsuario());
             $estado = EstadosAdopcionModel::getById($adopcion->getIdEstado());
 
-            $this->vista->showView("detalle", [
-                'tipo' => 'adopcion',
-                'adopcion' => $adopcion,
-                'animal' => $animal,
-                'refugio' => $refugio,
-                'usuario' => $usuario,
-                'estado' => $estado
-            ]);
+            $this->vista->showView(
+                'detalle',
+                [
+                    'tipo' => 'adopcion',
+                    'adopcion' => $adopcion,
+                    'animal' => $animal,
+                    'refugio' => $refugio,
+                    'usuario' => $usuario,
+                    'estado' => $estado
+                ]
+            );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->show() " . $th->getMessage());
+            error_log('AdopcionController->show() ' . $th->getMessage());
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => AdopcionModel::getFilter() ?? [],
@@ -262,7 +260,7 @@ class AdopcionController extends Controller
         }
     }
 
-    public function create(int $idAnimal)
+    public function add(int $idAnimal)
     {
         try {
             $animal = AnimalModel::getById($idAnimal);
@@ -278,16 +276,20 @@ class AdopcionController extends Controller
                         ]
                     ]
                 );
+
                 return;
             }
 
             $this->vista->showView(
-                "formulario",
-                ['tipo' => 'adopcion', 'animal' => $animal]
+                'formulario',
+                [
+                    'tipo' => 'adopcion',
+                    'animal' => $animal
+                ]
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->create() " . $th->getMessage());
+            error_log('AdopcionController->add() ' . $th->getMessage());
 
             $this->vista->showView(
                 'listado',
@@ -317,23 +319,21 @@ class AdopcionController extends Controller
                 $mensaje = 'El animal seleccionado no es válido';
 
                 if ($esAjax) {
-                    http_response_code(422);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'errors' => [$mensaje]
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 422);
                 }
 
                 $this->vista->showView(
-                    "formulario",
+                    'formulario',
                     [
                         'tipo' => 'adopcion',
                         'animal' => null,
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -358,23 +358,21 @@ class AdopcionController extends Controller
                 $mensaje = 'No se pudo registrar la solicitud de adopción';
 
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'errors' => [$mensaje]
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView(
-                    "formulario",
+                    'formulario',
                     [
                         'tipo' => 'adopcion',
                         'animal' => $animal,
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -383,17 +381,15 @@ class AdopcionController extends Controller
             if ($esAjax) {
                 $_SESSION['flash_success'] = $mensaje;
 
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'message' => $mensaje,
                     'redirect' => '/animales/' . $idAnimal
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ]);
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'animal',
                     'animal' => $animal
@@ -401,22 +397,19 @@ class AdopcionController extends Controller
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->store() " . $th->getMessage());
+            error_log('AdopcionController->store() ' . $th->getMessage());
 
             $mensaje = 'Error al registrar la solicitud de adopción';
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'errors' => [$mensaje]
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ], 500);
             }
 
             $this->vista->showView(
-                "formulario",
+                'formulario',
                 [
                     'tipo' => 'adopcion',
                     'animal' => $animal,
@@ -437,22 +430,20 @@ class AdopcionController extends Controller
                 $mensaje = 'La adopción no existe';
 
                 if ($esAjax) {
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => $mensaje
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 404);
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'adopcion',
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -462,23 +453,21 @@ class AdopcionController extends Controller
                 $mensaje = 'No se pudo actualizar la adopción';
 
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => $mensaje
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'adopcion',
                         'adopcion' => $adopcion,
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -502,46 +491,40 @@ class AdopcionController extends Controller
             $estado = EstadosAdopcionModel::getById($adopcionActualizada->getIdEstado());
 
             if ($esAjax) {
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'message' => $mensaje,
                     'id_estado' => $adopcionActualizada->getIdEstado(),
                     'estado_nombre' => $estado->getNombre()
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ]);
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'adopcion',
                     'adopcion' => $adopcionActualizada,
                     'animal' => $animal,
                     'refugio' => RefugioModel::getById($animal->getIdRefugio()),
                     'usuario' => UsuarioModel::getById($adopcionActualizada->getIdUsuario()),
-                    'estado' => $estado,
-                    'success' => $mensaje
+                    'estado' => $estado
                 ]
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->update() " . $th->getMessage());
+            error_log('AdopcionController->update() ' . $th->getMessage());
 
             $mensaje = 'Error al actualizar la adopción';
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => $mensaje
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ], 500);
             }
 
             $this->vista->showView(
-                "detalle",
+                'detalle',
                 [
                     'tipo' => 'adopcion',
                     'errores' => [$mensaje]
@@ -550,9 +533,10 @@ class AdopcionController extends Controller
         }
     }
 
-    public function delete(int $id)
+    public function destroy(int $id)
     {
-        $esAjax = ($_POST['ajax'] ?? '') === '1';
+        // DELETE añade ajax a la URL, por eso se comprueba GET primero.
+        $esAjax = ($_GET['ajax'] ?? $_POST['ajax'] ?? '') === '1';
 
         try {
             $adopcion = AdopcionModel::getById($id);
@@ -561,17 +545,14 @@ class AdopcionController extends Controller
                 $mensaje = 'La adopción no existe';
 
                 if ($esAjax) {
-                    http_response_code(404);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => $mensaje
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 404);
                 }
 
                 $this->vista->showView(
-                    "listado",
+                    'listado',
                     [
                         'tipo' => 'adopcion',
                         'adopciones' => AdopcionModel::getFilter() ?? [],
@@ -579,6 +560,7 @@ class AdopcionController extends Controller
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -588,23 +570,21 @@ class AdopcionController extends Controller
                 $mensaje = 'No se pudo eliminar la adopción';
 
                 if ($esAjax) {
-                    http_response_code(500);
-                    header('Content-Type: application/json; charset=utf-8');
-                    echo json_encode([
+                    Response::json([
                         'success' => false,
                         'error' => $mensaje
-                    ], JSON_UNESCAPED_UNICODE);
-                    return;
+                    ], 500);
                 }
 
                 $this->vista->showView(
-                    "detalle",
+                    'detalle',
                     [
                         'tipo' => 'adopcion',
                         'adopcion' => $adopcion,
                         'errores' => [$mensaje]
                     ]
                 );
+
                 return;
             }
 
@@ -614,17 +594,15 @@ class AdopcionController extends Controller
             if ($esAjax) {
                 $_SESSION['flash_success'] = $mensaje;
 
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => true,
                     'message' => $mensaje,
                     'redirect' => $redirect
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ]);
             }
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => AdopcionModel::getByIdRefugio($animal->getIdRefugio()) ?? [],
@@ -633,22 +611,19 @@ class AdopcionController extends Controller
             );
 
         } catch (\Throwable $th) {
-            error_log("AdopcionController->delete() " . $th->getMessage());
+            error_log('AdopcionController->destroy() ' . $th->getMessage());
 
             $mensaje = 'Error al eliminar la adopción';
 
             if ($esAjax) {
-                http_response_code(500);
-                header('Content-Type: application/json; charset=utf-8');
-                echo json_encode([
+                Response::json([
                     'success' => false,
                     'error' => $mensaje
-                ], JSON_UNESCAPED_UNICODE);
-                return;
+                ], 500);
             }
 
             $this->vista->showView(
-                "listado",
+                'listado',
                 [
                     'tipo' => 'adopcion',
                     'adopciones' => AdopcionModel::getFilter() ?? [],

@@ -79,7 +79,7 @@ O meu interese polo desenvolvemento de software e pola creación de aplicacións
 Para contactar comigo durante o desenvolvemento do proxecto:
 
 - Correo electrónico: **IagoOuDi@gmail.com**
-- GitHub: **https://github.com/IagoOubinhaDios/2026-2027_Proxecto_Oubinha-Dios-Iago.git**
+- GitHub: **https://github.com/IagoOubinhaDios/Proxecto-DAW-25-26-Iago-Oubi-a-Dios.git**
 
 ## Licenza
 
@@ -115,3 +115,4 @@ Algunhas formas de contribuír son:
 As propostas e correccións poden realizarse mediante *Issues* e *Pull Requests* no repositorio de GitHub.
 
 ## Links
+

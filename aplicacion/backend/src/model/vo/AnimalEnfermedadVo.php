@@ -28,13 +28,13 @@ class AnimalEnfermedadVo implements Vo
         $this->estado = $vo->estado; $this->observaciones = $vo->observaciones;
     }
 
-    public function getIdAnimal(): int { return $this->idAnimal; }
+    public function getIdAnimal(): ?int { return $this->idAnimal; }
     public function setIdAnimal(int $id): self { $this->idAnimal = $id; return $this; }
-    public function getIdEnfermedad(): int { return $this->idEnfermedad; }
+    public function getIdEnfermedad(): ?int { return $this->idEnfermedad; }
     public function setIdEnfermedad(int $id): self { $this->idEnfermedad = $id; return $this; }
     public function getFechaDiagnostico(): ?string { return $this->fechaDiagnostico; }
     public function setFechaDiagnostico(?string $f): self { $this->fechaDiagnostico = $f; return $this; }
-    public function getEstado(): string { return $this->estado; }
+    public function getEstado(): ?string { return $this->estado; }
     public function setEstado(string $e): self { $this->estado = $e; return $this; }
     public function getObservaciones(): ?string { return $this->observaciones; }
     public function setObservaciones(?string $o): self { $this->observaciones = $o; return $this; }

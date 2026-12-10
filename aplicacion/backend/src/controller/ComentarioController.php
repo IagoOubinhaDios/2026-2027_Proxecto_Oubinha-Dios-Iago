@@ -3,6 +3,7 @@
 namespace controller;
 
 use core\Request;
+use core\Response;
 use model\ComentarioModel;
 use model\AnimalModel;
 use model\UsuarioModel;
@@ -16,18 +17,6 @@ class ComentarioController extends Controller
     {
         parent::__construct();
         $this->request = new Request();
-    }
-
-    /**
-     * Respuesta JSON.
-     */
-    private function responderJson(array $datos, int $codigo = 200): void
-    {
-        http_response_code($codigo);
-        header('Content-Type: application/json; charset=utf-8');
-
-        echo json_encode($datos, JSON_UNESCAPED_UNICODE);
-        exit;
     }
 
     /**
@@ -98,7 +87,7 @@ class ComentarioController extends Controller
                     $resultado[] = $this->datosComentario($comentario);
                 }
 
-                $this->responderJson($resultado);
+                Response::json($resultado);
             }
 
             $this->vista->showView(
@@ -118,7 +107,7 @@ class ComentarioController extends Controller
             );
 
             if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'error' => 'Error al cargar los comentarios'
                 ], 500);
             }
@@ -141,7 +130,7 @@ class ComentarioController extends Controller
     |--------------------------------------------------------------------------
     */
 
-    public function addComentario(int $id_animal)
+    public function add(int $id_animal)
     {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $this->store($id_animal);
@@ -201,7 +190,7 @@ class ComentarioController extends Controller
         if (!empty($errores)) {
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'errors' => $errores
                 ], 422);
@@ -236,7 +225,7 @@ class ComentarioController extends Controller
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
 
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo añadir el comentario'
                     ], 500);
@@ -258,7 +247,7 @@ class ComentarioController extends Controller
 
                 $_SESSION['flash_success'] = 'Comentario añadido correctamente';
 
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'redirect' => '/animales/' . $idAnimal . '/comentarios'
                 ]);
@@ -281,7 +270,7 @@ class ComentarioController extends Controller
             );
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al añadir el comentario'
                 ], 500);
@@ -374,7 +363,7 @@ class ComentarioController extends Controller
             if (!$comentarioActual || (int) $comentarioActual->getIdAnimal() !== $idAnimal) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Comentario no encontrado'
                     ], 404);
@@ -405,7 +394,7 @@ class ComentarioController extends Controller
             if (!empty($errores)) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'errors' => $errores
                     ], 422);
@@ -440,7 +429,7 @@ class ComentarioController extends Controller
             if (!ComentarioModel::update($comentario)) {
 
                 if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo modificar el comentario'
                     ], 500);
@@ -465,7 +454,7 @@ class ComentarioController extends Controller
             $comentarioActualizado = ComentarioModel::getById($idComentario);
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'contenido' => $comentarioActualizado->getContenido(),
                     'puntuacion' => $comentarioActualizado->getPuntuacion()
@@ -493,7 +482,7 @@ class ComentarioController extends Controller
             );
 
             if (isset($_POST['ajax']) && $_POST['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al modificar el comentario'
                 ], 500);
@@ -529,7 +518,7 @@ class ComentarioController extends Controller
             if (!$comentario || (int) $comentario->getIdAnimal() !== $idAnimal) {
 
                 if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'Comentario no encontrado'
                     ], 404);
@@ -541,7 +530,7 @@ class ComentarioController extends Controller
             if (!ComentarioModel::delete($idComentario)) {
 
                 if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                    $this->responderJson([
+                    Response::json([
                         'success' => false,
                         'error' => 'No se pudo eliminar el comentario'
                     ], 500);
@@ -567,7 +556,7 @@ class ComentarioController extends Controller
 
                 $_SESSION['flash_success'] = 'Comentario eliminado correctamente';
 
-                $this->responderJson([
+                Response::json([
                     'success' => true,
                     'redirect' => '/animales/' . $idAnimal . '/comentarios'
                 ]);
@@ -590,7 +579,7 @@ class ComentarioController extends Controller
             );
 
             if (isset($_GET['ajax']) && $_GET['ajax'] === '1') {
-                $this->responderJson([
+                Response::json([
                     'success' => false,
                     'error' => 'Error al eliminar el comentario'
                 ], 500);
