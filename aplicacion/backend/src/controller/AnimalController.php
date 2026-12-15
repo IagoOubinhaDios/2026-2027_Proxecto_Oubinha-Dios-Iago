@@ -177,30 +177,40 @@ class AnimalController extends Controller
     {
         try {
 
-            $this->vista->showView(
-                'formulario',
-                [
-                    'tipo' => 'animal',
-                    'refugios' => RefugioModel::getFilter(),
-                    'estados' => EstadosAnimalModel::get()
-                ]
-            );
+            $tipoUsuario = (int) ($_SESSION['usuario']['tipo'] ?? 0);
+
+            $data = [
+                'tipo' => 'animal',
+                'refugios' => RefugioModel::getFilter(),
+                'estados' => EstadosAnimalModel::get()
+            ];
+
+            if ($tipoUsuario === 3) {
+                $data['id_refugio'] =
+                    (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
+            }
+
+            $this->vista->showView('formulario', $data);
 
         } catch (\Throwable $th) {
 
             error_log('AnimalController->add(): ' . $th->getMessage());
 
-            $this->vista->showView(
-                'formulario',
-                [
-                    'tipo' => 'animal',
-                    'refugios' => RefugioModel::getFilter(),
-                    'estados' => EstadosAnimalModel::get(),
-                    'errores' => [
-                        $th->getMessage()
-                    ]
+            $data = [
+                'tipo' => 'animal',
+                'refugios' => RefugioModel::getFilter(),
+                'estados' => EstadosAnimalModel::get(),
+                'errores' => [
+                    $th->getMessage()
                 ]
-            );
+            ];
+
+            if ((int) ($_SESSION['usuario']['tipo'] ?? 0) === 3) {
+                $data['id_refugio'] =
+                    (int) ($_SESSION['usuario']['id_refugio'] ?? 0);
+            }
+
+            $this->vista->showView('formulario', $data);
         }
     }
 

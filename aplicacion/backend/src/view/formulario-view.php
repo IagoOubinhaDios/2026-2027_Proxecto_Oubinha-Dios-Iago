@@ -157,13 +157,29 @@ switch ($tipo) {
          * Para cuentas de refugio, el controlador debe pasar
          * id_refugio y evitar que se pueda seleccionar otro.
          */
-        if (!empty($data['id_refugio'])) {
+        if (isset($data['id_refugio'])) {
             $campos[] = [
                 'name' => 'id_refugio',
                 'label' => 'Refugio',
+                'type' => 'select',
+                'required' => true,
+                'value' => $data['id_refugio'],
+                'disabled' => true,
+                'options' => array_values(
+                    array_filter(
+                        $opcionesRefugios,
+                        fn($opcion) =>
+                            (int) $opcion['value'] === (int) $data['id_refugio']
+                    )
+                )
+            ];
+
+            $campos[] = [
+                'name' => 'id_refugio',
                 'type' => 'hidden',
                 'value' => $data['id_refugio']
             ];
+
         } elseif (!empty($opcionesRefugios)) {
             $campos[] = [
                 'name' => 'id_refugio',
@@ -725,6 +741,7 @@ $boton = $data['boton'] ?? $boton;
                             id="<?= $esc($id) ?>"
                             name="<?= $esc($nombre) ?>"
                             <?php if ($obligatorio): ?>required<?php endif; ?>
+                            <?php if (!empty($campo['disabled'])): ?>disabled<?php endif; ?>
                         >
 
                             <?php if (!empty($campo['placeholder'])): ?>
