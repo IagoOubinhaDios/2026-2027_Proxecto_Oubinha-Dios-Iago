@@ -63,6 +63,12 @@ $router->get(
 );
 
 $router->post(
+    '/animales/{id_animal}/favorito',
+    [FavoritoController::class, 'add'],
+    [JwtUserMiddleware::class]
+);
+
+$router->post(
     '/usuarios/{id_usuario}/favoritos',
     [FavoritoController::class, 'store'],
     [JwtUserMiddleware::class]
@@ -71,12 +77,6 @@ $router->post(
 $router->delete(
     '/usuarios/{id_usuario}/favoritos/{id_animal}',
     [FavoritoController::class, 'destroy'],
-    [JwtUserMiddleware::class]
-);
-
-$router->post(
-    '/animales/{id_animal}/favorito',
-    [FavoritoController::class, 'add'],
     [JwtUserMiddleware::class]
 );
 
@@ -181,14 +181,14 @@ $router->get(
 );
 
 $router->get(
-    '/animales/{id_animal}/enfermedades/{id_enfermedad}',
-    [AnimalEnfermedadController::class, 'show'],
+    '/animales/{id_animal}/enfermedades/add',
+    [AnimalEnfermedadController::class, 'add'],
     [JwtUserMiddleware::class]
 );
 
 $router->get(
-    '/animales/{id_animal}/enfermedades/add',
-    [AnimalEnfermedadController::class, 'add'],
+    '/animales/{id_animal}/enfermedades/{id_enfermedad}',
+    [AnimalEnfermedadController::class, 'show'],
     [JwtUserMiddleware::class]
 );
 
@@ -218,14 +218,14 @@ $router->get(
 );
 
 $router->get(
-    '/adopciones/{id}',
-    [AdopcionController::class, 'show'],
+    '/adopciones/add/{id_animal}',
+    [AdopcionController::class, 'add'],
     [JwtUserMiddleware::class]
 );
 
 $router->get(
-    '/adopciones/add/{id_animal}',
-    [AdopcionController::class, 'add'],
+    '/adopciones/{id}',
+    [AdopcionController::class, 'show'],
     [JwtUserMiddleware::class]
 );
 
